@@ -1,0 +1,142 @@
+[
+  {
+    "id": "kyoto",
+    "name": "京都",
+    "country": "日本",
+    "lat": 35.0116,
+    "lng": 135.7681,
+    "date": "2024-04",
+    "text": "春の京都。ここにその旅の思い出を書きます。例えば、朝早くに歩いた路地のこと、食べたもの、一緒にいた人のことなど。",
+    "photos": [
+      {
+        "src": "photos/kyoto-1.svg",
+        "caption": "京都の写真 1(仮)"
+      },
+      {
+        "src": "photos/kyoto-2.svg",
+        "caption": "京都の写真 2(仮)"
+      }
+    ],
+    "sample": true
+  },
+  {
+    "id": "sapporo",
+    "name": "札幌",
+    "country": "日本",
+    "lat": 43.0618,
+    "lng": 141.3545,
+    "date": "2023-02",
+    "text": "冬の札幌。雪まつりや食べ歩きなど、印象に残ったことをここに書きます。",
+    "photos": [
+      {
+        "src": "photos/sapporo-1.svg",
+        "caption": "札幌の写真 1(仮)"
+      },
+      {
+        "src": "photos/sapporo-2.svg",
+        "caption": "札幌の写真 2(仮)"
+      }
+    ],
+    "sample": true
+  },
+  {
+    "id": "taipei",
+    "name": "台北",
+    "country": "台湾",
+    "lat": 25.033,
+    "lng": 121.5654,
+    "date": "2023-10",
+    "text": "夜市の熱気。ここにその旅で見たもの、感じたことを書きます。",
+    "photos": [
+      {
+        "src": "photos/taipei-1.svg",
+        "caption": "台北の写真 1(仮)"
+      },
+      {
+        "src": "photos/taipei-2.svg",
+        "caption": "台北の写真 2(仮)"
+      }
+    ],
+    "sample": true
+  },
+  {
+    "id": "bangkok",
+    "name": "バンコク",
+    "country": "タイ",
+    "lat": 13.7563,
+    "lng": 100.5018,
+    "date": "2024-08",
+    "text": "川沿いの寺院と屋台。ここにその旅の思い出を書きます。",
+    "photos": [
+      {
+        "src": "photos/bangkok-1.svg",
+        "caption": "バンコクの写真 1(仮)"
+      },
+      {
+        "src": "photos/bangkok-2.svg",
+        "caption": "バンコクの写真 2(仮)"
+      }
+    ],
+    "sample": true
+  },
+  {
+    "id": "paris",
+    "name": "パリ",
+    "country": "フランス",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "date": "2022-09",
+    "text": "セーヌ川の散歩。ここにその旅で心に残った場面を書きます。",
+    "photos": [
+      {
+        "src": "photos/paris-1.svg",
+        "caption": "パリの写真 1(仮)"
+      },
+      {
+        "src": "photos/paris-2.svg",
+        "caption": "パリの写真 2(仮)"
+      }
+    ],
+    "sample": true
+  },
+  {
+    "id": "newyork",
+    "name": "ニューヨーク",
+    "country": "アメリカ",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "date": "2019-12",
+    "text": "年末の街。ここにその旅の思い出を書きます。",
+    "photos": [
+      {
+        "src": "photos/newyork-1.svg",
+        "caption": "ニューヨークの写真 1(仮)"
+      },
+      {
+        "src": "photos/newyork-2.svg",
+        "caption": "ニューヨークの写真 2(仮)"
+      }
+    ],
+    "sample": true
+  },
+  {
+    "id": "sydney",
+    "name": "シドニー",
+    "country": "オーストラリア",
+    "lat": -33.8688,
+    "lng": 151.2093,
+    "date": "2018-01",
+    "text": "真夏のお正月。ここにその旅の思い出を書きます。",
+    "photos": [
+      {
+        "src": "photos/sydney-1.svg",
+        "caption": "シドニーの写真 1(仮)"
+      },
+      {
+        "src": "photos/sydney-2.svg",
+        "caption": "シドニーの写真 2(仮)"
+      }
+    ],
+    "sample": true
+  }
+]

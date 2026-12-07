@@ -1,1 +1,547 @@
-[]
+[
+ {
+  "id": "20260807-kashima",
+  "date": "2026-08-07",
+  "competition": "明治安田J1リーグ 第1節",
+  "competition_en": "J1 League, Matchday 1",
+  "home": "横浜F・マリノス",
+  "home_en": "Yokohama F·Marinos",
+  "away": "鹿島アントラーズ",
+  "away_en": "Kashima Antlers",
+  "score": "3 - 4",
+  "stadium": "MUFGスタジアム(国立競技場)",
+  "stadium_en": "MUFG Stadium (Japan National Stadium)",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.6778,
+  "lng": 139.7145,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20260807-kashima-1.jpg",
+    "caption": "街なかに「8.7 新開幕」の看板",
+    "caption_en": "“New season starts 8.7” billboard in town"
+   },
+   {
+    "src": "photos/match-20260807-kashima-2.jpg",
+    "caption": "開幕戦、夕方の国立",
+    "caption_en": "Opening day at the National Stadium"
+   },
+   {
+    "src": "photos/match-20260807-kashima-3.jpg",
+    "caption": "大型ビジョンに第1節 横浜FM vs 鹿島",
+    "caption_en": "Matchday 1 on the big screen"
+   },
+   {
+    "src": "photos/match-20260807-kashima-4.jpg",
+    "caption": "キックオフ前の演出",
+    "caption_en": "Pre-match light show"
+   }
+  ]
+ },
+ {
+  "id": "20260822-kobe",
+  "date": "2026-08-22",
+  "competition": "明治安田J1リーグ 第3節",
+  "competition_en": "J1 League, Matchday 3",
+  "home": "横浜F・マリノス",
+  "home_en": "Yokohama F·Marinos",
+  "away": "ヴィッセル神戸",
+  "away_en": "Vissel Kobe",
+  "score": "1 - 0",
+  "stadium": "日産スタジアム",
+  "stadium_en": "Nissan Stadium",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.51,
+  "lng": 139.6063,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20260822-kobe-1.jpg",
+    "caption": "日産スタジアムの入場ゲート",
+    "caption_en": "Entrance gates at Nissan Stadium"
+   },
+   {
+    "src": "photos/match-20260822-kobe-2.jpg",
+    "caption": "スタジアムグルメで腹ごしらえ",
+    "caption_en": "Stadium food before kick-off"
+   },
+   {
+    "src": "photos/match-20260822-kobe-3.jpg",
+    "caption": "キックオフ前の円陣",
+    "caption_en": "Team huddle before kick-off"
+   },
+   {
+    "src": "photos/match-20260822-kobe-4.jpg",
+    "caption": "スタンドに手をたたく41番",
+    "caption_en": "No. 41 applauding the fans"
+   },
+   {
+    "src": "photos/match-20260822-kobe-5.jpg",
+    "caption": "キニョネス選手のサイン入りパネル",
+    "caption_en": "Signed panel of Jeisson Quiñones"
+   },
+   {
+    "src": "photos/match-20260822-kobe-6.jpg",
+    "caption": "17番キニョネスのユニフォームで",
+    "caption_en": "Wearing No. 17 Quiñones"
+   }
+  ]
+ },
+ {
+  "id": "20260826-fukushima",
+  "date": "2026-08-26",
+  "competition": "天皇杯 2回戦",
+  "competition_en": "Emperor’s Cup, Round 2",
+  "home": "横浜F・マリノス",
+  "home_en": "Yokohama F·Marinos",
+  "away": "福島ユナイテッドFC",
+  "away_en": "Fukushima United FC",
+  "score": "1 - 0",
+  "stadium": "日産スタジアム",
+  "stadium_en": "Nissan Stadium",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.51,
+  "lng": 139.6063,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20260826-fukushima-1.jpg",
+    "caption": "西ゲートから入場",
+    "caption_en": "In through the West Gate"
+   },
+   {
+    "src": "photos/match-20260826-fukushima-2.jpg",
+    "caption": "ナイターの日産スタジアム",
+    "caption_en": "Nissan Stadium under the lights"
+   },
+   {
+    "src": "photos/match-20260826-fukushima-3.jpg",
+    "caption": "福島のカズ(三浦知良)がアップ中",
+    "caption_en": "Kazu (Kazuyoshi Miura) warming up for Fukushima"
+   },
+   {
+    "src": "photos/match-20260826-fukushima-4.jpg",
+    "caption": "カズを囲むカメラマン",
+    "caption_en": "Photographers around Kazu"
+   },
+   {
+    "src": "photos/match-20260826-fukushima-5.jpg",
+    "caption": "天皇杯の看板の前でプレー",
+    "caption_en": "Emperor’s Cup action"
+   },
+   {
+    "src": "photos/match-20260826-fukushima-6.jpg",
+    "caption": "セットプレーを待つ",
+    "caption_en": "Waiting for a set piece"
+   },
+   {
+    "src": "photos/match-20260826-fukushima-7.jpg",
+    "caption": "スローインの準備",
+    "caption_en": "Getting ready for a throw-in"
+   }
+  ]
+ },
+ {
+  "id": "20260902-kyoto",
+  "date": "2026-09-02",
+  "competition": "明治安田J1リーグ 第5節",
+  "competition_en": "J1 League, Matchday 5",
+  "home": "横浜F・マリノス",
+  "home_en": "Yokohama F·Marinos",
+  "away": "京都サンガF.C.",
+  "away_en": "Kyoto Sanga FC",
+  "score": "1 - 1",
+  "stadium": "日産スタジアム",
+  "stadium_en": "Nissan Stadium",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.51,
+  "lng": 139.6063,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20260902-kyoto-1.jpg",
+    "caption": "フラッグを掲げて入場前",
+    "caption_en": "Flag up outside the stadium"
+   },
+   {
+    "src": "photos/match-20260902-kyoto-2.jpg",
+    "caption": "ドリンク片手にスタジアムへ",
+    "caption_en": "Drink in hand, heading in"
+   },
+   {
+    "src": "photos/match-20260902-kyoto-3.jpg",
+    "caption": "夕焼け空と第5節の表示",
+    "caption_en": "Sunset sky and the Matchday 5 screen"
+   },
+   {
+    "src": "photos/match-20260902-kyoto-4.jpg",
+    "caption": "コーナーキックの準備",
+    "caption_en": "Setting up a corner kick"
+   }
+  ]
+ },
+ {
+  "id": "20260906-kawasaki-shimizu",
+  "date": "2026-09-06",
+  "competition": "明治安田J1リーグ 第6節",
+  "competition_en": "J1 League, Matchday 6",
+  "home": "川崎フロンターレ",
+  "home_en": "Kawasaki Frontale",
+  "away": "清水エスパルス",
+  "away_en": "Shimizu S-Pulse",
+  "score": "3 - 1",
+  "stadium": "MUFGスタジアム(国立競技場)",
+  "stadium_en": "MUFG Stadium (Japan National Stadium)",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.6778,
+  "lng": 139.7145,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20260906-kawasaki-shimizu-1.jpg",
+    "caption": "雨の国立競技場",
+    "caption_en": "A rainy day at the National Stadium"
+   },
+   {
+    "src": "photos/match-20260906-kawasaki-shimizu-2.jpg",
+    "caption": "川崎F vs 清水、キックオフ前",
+    "caption_en": "Kawasaki vs Shimizu before kick-off"
+   }
+  ]
+ },
+ {
+  "id": "20260919-mito",
+  "date": "2026-09-19",
+  "competition": "明治安田J1リーグ 第8節",
+  "competition_en": "J1 League, Matchday 8",
+  "home": "横浜F・マリノス",
+  "home_en": "Yokohama F·Marinos",
+  "away": "水戸ホーリーホック",
+  "away_en": "Mito HollyHock",
+  "score": "2 - 0",
+  "stadium": "日産スタジアム",
+  "stadium_en": "Nissan Stadium",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.51,
+  "lng": 139.6063,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20260919-mito-1.jpg",
+    "caption": "17番のユニフォームで席へ",
+    "caption_en": "Finding our seats in No. 17"
+   },
+   {
+    "src": "photos/match-20260919-mito-2.jpg",
+    "caption": "ナイターのスタンド",
+    "caption_en": "The stands at night"
+   },
+   {
+    "src": "photos/match-20260919-mito-3.jpg",
+    "caption": "雨のトラックでマスコットがごあいさつ",
+    "caption_en": "Mascots greeting fans on the wet track"
+   },
+   {
+    "src": "photos/match-20260919-mito-4.jpg",
+    "caption": "試合後、ライトアップされたスタジアム",
+    "caption_en": "The stadium lit up after the match"
+   }
+  ]
+ },
+ {
+  "id": "20261007-kyoto-sangyo",
+  "date": "2026-10-07",
+  "competition": "天皇杯 3回戦",
+  "competition_en": "Emperor’s Cup, Round 3",
+  "home": "横浜F・マリノス",
+  "home_en": "Yokohama F·Marinos",
+  "away": "京都産業大学",
+  "away_en": "Kyoto Sangyo University",
+  "score": "2 - 1",
+  "stadium": "日産スタジアム",
+  "stadium_en": "Nissan Stadium",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.51,
+  "lng": 139.6063,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20261007-kyoto-sangyo-1.jpg",
+    "caption": "青空の日産スタジアム",
+    "caption_en": "Nissan Stadium under blue skies"
+   },
+   {
+    "src": "photos/match-20261007-kyoto-sangyo-2.jpg",
+    "caption": "ショップで見かけたユニフォーム",
+    "caption_en": "A kit spotted in the club shop"
+   }
+  ]
+ },
+ {
+  "id": "20261021-verdy",
+  "date": "2026-10-21",
+  "competition": "明治安田J1リーグ 第11節",
+  "competition_en": "J1 League, Matchday 11",
+  "home": "横浜F・マリノス",
+  "home_en": "Yokohama F·Marinos",
+  "away": "東京ヴェルディ",
+  "away_en": "Tokyo Verdy",
+  "score": "2 - 2",
+  "stadium": "MUFGスタジアム(国立競技場)",
+  "stadium_en": "MUFG Stadium (Japan National Stadium)",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.6778,
+  "lng": 139.7145,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20261021-verdy-1.jpg",
+    "caption": "クラシコの大きな看板",
+    "caption_en": "The big Clásico banner"
+   },
+   {
+    "src": "photos/match-20261021-verdy-2.jpg",
+    "caption": "国立でウォーミングアップ",
+    "caption_en": "Warm-ups at the National Stadium"
+   },
+   {
+    "src": "photos/match-20261021-verdy-3.jpg",
+    "caption": "フラッグが揺れるゴール裏",
+    "caption_en": "Flags waving behind the goal"
+   },
+   {
+    "src": "photos/match-20261021-verdy-4.jpg",
+    "caption": "ピッチの選手たち",
+    "caption_en": "Players on the pitch"
+   },
+   {
+    "src": "photos/match-20261021-verdy-5.jpg",
+    "caption": "倒れた選手のまわりに集まる",
+    "caption_en": "Players gather around a teammate on the ground"
+   }
+  ]
+ },
+ {
+  "id": "20261028-hiroshima",
+  "date": "2026-10-28",
+  "competition": "ルヴァンカップ 1stラウンド 4回戦",
+  "competition_en": "Levain Cup, 1st Round, Round 4",
+  "home": "横浜F・マリノス",
+  "home_en": "Yokohama F·Marinos",
+  "away": "サンフレッチェ広島",
+  "away_en": "Sanfrecce Hiroshima",
+  "score": "4 - 3",
+  "stadium": "ニッパツ三ツ沢球技場",
+  "stadium_en": "NHK Spring Mitsuzawa Football Stadium",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.4694,
+  "lng": 139.6034,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20261028-hiroshima-1.jpg",
+    "caption": "ナイターの三ツ沢球技場",
+    "caption_en": "Mitsuzawa under the lights"
+   },
+   {
+    "src": "photos/match-20261028-hiroshima-2.jpg",
+    "caption": "三ツ沢でマスコットに遭遇",
+    "caption_en": "Bumping into the mascots at Mitsuzawa"
+   },
+   {
+    "src": "photos/match-20261028-hiroshima-3.jpg",
+    "caption": "マスコットと集合写真",
+    "caption_en": "Team photo with the mascots"
+   },
+   {
+    "src": "photos/match-20261028-hiroshima-4.jpg",
+    "caption": "勝利後のゴール裏",
+    "caption_en": "Fans celebrating after the win"
+   }
+  ]
+ },
+ {
+  "id": "20261101-kawasaki",
+  "date": "2026-11-01",
+  "competition": "明治安田J1リーグ 第13節",
+  "competition_en": "J1 League, Matchday 13",
+  "home": "横浜F・マリノス",
+  "home_en": "Yokohama F·Marinos",
+  "away": "川崎フロンターレ",
+  "away_en": "Kawasaki Frontale",
+  "score": "4 - 2",
+  "stadium": "日産スタジアム",
+  "stadium_en": "Nissan Stadium",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.51,
+  "lng": 139.6063,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20261101-kawasaki-1.jpg",
+    "caption": "選手入場",
+    "caption_en": "The teams walking out"
+   },
+   {
+    "src": "photos/match-20261101-kawasaki-2.jpg",
+    "caption": "青く染まったスタンド",
+    "caption_en": "Stands awash in blue"
+   },
+   {
+    "src": "photos/match-20261101-kawasaki-3.jpg",
+    "caption": "ゴールを喜ぶ選手たち",
+    "caption_en": "Players celebrating a goal"
+   },
+   {
+    "src": "photos/match-20261101-kawasaki-4.jpg",
+    "caption": "ボールを追う13番",
+    "caption_en": "No. 13 chasing the ball"
+   },
+   {
+    "src": "photos/match-20261101-kawasaki-5.jpg",
+    "caption": "ベンチ前の様子",
+    "caption_en": "By the bench"
+   }
+  ]
+ },
+ {
+  "id": "20261107-okayama",
+  "date": "2026-11-07",
+  "competition": "明治安田J1リーグ 第14節",
+  "competition_en": "J1 League, Matchday 14",
+  "home": "横浜F・マリノス",
+  "home_en": "Yokohama F·Marinos",
+  "away": "ファジアーノ岡山",
+  "away_en": "Fagiano Okayama",
+  "score": "1 - 1",
+  "stadium": "日産スタジアム",
+  "stadium_en": "Nissan Stadium",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.51,
+  "lng": 139.6063,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20261107-okayama-1.jpg",
+    "caption": "上の段から見た試合",
+    "caption_en": "The match from the upper tier"
+   },
+   {
+    "src": "photos/match-20261107-okayama-2.jpg",
+    "caption": "ピッチの24番と41番",
+    "caption_en": "Nos. 24 and 41 on the pitch"
+   }
+  ]
+ },
+ {
+  "id": "20261108-kobe-urawa",
+  "date": "2026-11-08",
+  "competition": "明治安田J1リーグ 第14節",
+  "competition_en": "J1 League, Matchday 14",
+  "home": "ヴィッセル神戸",
+  "home_en": "Vissel Kobe",
+  "away": "浦和レッズ",
+  "away_en": "Urawa Red Diamonds",
+  "score": "2 - 2",
+  "stadium": "MUFGスタジアム(国立競技場)",
+  "stadium_en": "MUFG Stadium (Japan National Stadium)",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.6778,
+  "lng": 139.7145,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20261108-kobe-urawa-1.jpg",
+    "caption": "神戸 vs 浦和、晴れた国立",
+    "caption_en": "Kobe vs Urawa on a sunny day at the National Stadium"
+   },
+   {
+    "src": "photos/match-20261108-kobe-urawa-2.jpg",
+    "caption": "神宮外苑のいちょう並木",
+    "caption_en": "The ginkgo avenue at Jingu Gaien"
+   }
+  ]
+ },
+ {
+  "id": "20261111-kashima",
+  "date": "2026-11-11",
+  "competition": "ルヴァンカップ 準々決勝 第1戦",
+  "competition_en": "Levain Cup, Quarter-final 1st leg",
+  "home": "横浜F・マリノス",
+  "home_en": "Yokohama F·Marinos",
+  "away": "鹿島アントラーズ",
+  "away_en": "Kashima Antlers",
+  "score": "2 - 3",
+  "stadium": "日産スタジアム",
+  "stadium_en": "Nissan Stadium",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.51,
+  "lng": 139.6063,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20261111-kashima-1.jpg",
+    "caption": "ウォーミングアップへ向かう選手",
+    "caption_en": "Players heading out to warm up"
+   },
+   {
+    "src": "photos/match-20261111-kashima-2.jpg",
+    "caption": "子どもたちとハイタッチ",
+    "caption_en": "High-fives with the kids"
+   }
+  ]
+ },
+ {
+  "id": "20261129-fctokyo",
+  "date": "2026-11-29",
+  "competition": "明治安田J1リーグ 第17節",
+  "competition_en": "J1 League, Matchday 17",
+  "home": "横浜F・マリノス",
+  "home_en": "Yokohama F·Marinos",
+  "away": "FC東京",
+  "away_en": "FC Tokyo",
+  "score": "1 - 1",
+  "stadium": "日産スタジアム",
+  "stadium_en": "Nissan Stadium",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.51,
+  "lng": 139.6063,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20261129-fctokyo-1.jpg",
+    "caption": "晴天の日産スタジアム",
+    "caption_en": "Clear skies over Nissan Stadium"
+   },
+   {
+    "src": "photos/match-20261129-fctokyo-2.jpg",
+    "caption": "スタンドから見たピッチ",
+    "caption_en": "The pitch from the stands"
+   },
+   {
+    "src": "photos/match-20261129-fctokyo-3.jpg",
+    "caption": "キックオフを待つ",
+    "caption_en": "Waiting for kick-off"
+   },
+   {
+    "src": "photos/match-20261129-fctokyo-4.jpg",
+    "caption": "円陣を組む選手たち",
+    "caption_en": "Players in a huddle"
+   }
+  ]
+ }
+]

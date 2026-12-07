@@ -54,6 +54,13 @@ h1{font-size:clamp(32px,4vw,48px);line-height:1.15;margin:0 0 14px;text-wrap:bal
 .pin:hover .lab,.pin:focus-visible .lab,.pin.on .lab{opacity:1}
 .pin.on .dot{background:#fff;border-color:var(--been);border-width:4px}
 @keyframes pulse{from{transform:scale(1);opacity:.9}to{transform:scale(2.6);opacity:0}}
+.zbar{position:absolute;z-index:4;right:max(4vw,16px);bottom:14px;display:none;gap:2px;padding:3px;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:rgba(16,22,43,.8)}
+.soccer .zbar{display:flex}
+.zbar button{min-height:40px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:#eceef4;font-size:14px;font-weight:700}
+.zbar button[aria-pressed=true]{background:var(--acc);color:#10162b}
+.tcredit{position:absolute;z-index:3;right:max(4vw,16px);bottom:66px;margin:0;font-size:11px;color:#c3c8d6;text-shadow:0 0 3px #000;display:none}
+.tiles .tcredit{display:block}
+.tiles .intro,.tiles .hint{text-shadow:0 0 4px #000,0 0 10px #000,0 0 18px #000}
 .hint{position:absolute;z-index:3;left:max(4vw,16px);bottom:18px;font-size:13px;color:#a5abba;margin:0}
 .loading{position:absolute;inset:0;display:grid;place-items:center;color:#a5abba;font-size:15px}
 .sheet{position:absolute;z-index:6;top:76px;right:max(2vw,12px);bottom:20px;width:min(400px,92vw);background:var(--card);color:var(--ink);border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.45);overflow-y:auto;transform:translateX(30px);opacity:0;pointer-events:none;transition:transform .35s,opacity .35s}
@@ -95,6 +102,7 @@ footer{padding:26px max(5vw,16px);font-size:13px;color:var(--mute);border-top:1p
  .top{position:relative;background:var(--space)}
  .intro{position:relative;top:auto;left:auto;max-width:none;padding:8px max(4vw,16px) 0}
  .fig{position:relative;height:min(100vw,560px)}
+ .zbar{bottom:10px;right:10px}.tcredit{bottom:62px;right:12px}
  .hint{position:relative;left:auto;bottom:auto;padding:0 max(4vw,16px) 18px}
  .sheet{position:fixed;top:auto;left:0;right:0;bottom:0;width:auto;max-height:78vh;border-radius:18px 18px 0 0;transform:translateY(40px)}
 }
@@ -121,6 +129,8 @@ footer{padding:26px max(5vw,16px);font-size:13px;color:var(--mute);border-top:1p
  <div class="fig" id="fig">
   <div class="cbar" id="cbar" aria-live="polite"><button id="back" data-i18n="back">← 地球全体へ</button><b id="cName"></b><small id="cPlaces"></small></div>
   <div class="loading" id="loading" data-i18n="loading">地球儀を読み込んでいます…</div>
+  <div class="zbar" id="zbar" role="group" data-i18n-aria="zoomGroup" aria-label="拡大"><button type="button" data-stage="earth" data-i18n="zEarth" aria-pressed="true">地球</button><button type="button" data-stage="japan" data-i18n="zJapan" aria-pressed="false">日本</button><button type="button" data-stage="kanto" data-i18n="zKanto" aria-pressed="false">関東</button><button type="button" data-stage="close" data-i18n="zClose" aria-pressed="false">スタジアム</button></div>
+  <p class="tcredit"><a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener" data-i18n="tCredit">地図: 国土地理院</a></p>
   <div id="globe" role="img" data-i18n-aria="globeAria" aria-label="回転する地球儀。行った場所にピンが立っています"></div>
  </div>
  <p class="hint" data-i18n="hint">ドラッグで回転 ・ 色のついた国を押すと拡大 ・ ピンを押すと詳細</p>
@@ -174,7 +184,7 @@ const T={
   noPhotos:'写真はまだありません',sample:'仮',nIn:n=>n+'か所:',sep:'、',noGL:'この端末では地球儀を表示できませんでした(WebGL が必要です)。',
   loadErr:'データを読み込めませんでした。再読み込みしてください。',
   date:(y,m,d)=>m?(d?`${y}年${m}月${d}日`:`${y}年${m}月`):`${y}年`,
-  units:(a,b)=>['か所','か国'],modeGroup:'表示の切り替え',modeTravel:'旅',modeSoccer:'サッカー観戦',
+  units:(a,b)=>['か所','か国'],zoomGroup:'拡大',zEarth:'地球',zJapan:'日本',zKanto:'関東',zClose:'スタジアム',tCredit:'地図: 国土地理院',modeGroup:'表示の切り替え',modeTravel:'旅',modeSoccer:'サッカー観戦',
   // サッカー表示のときは s_ 付きの文言が優先される
   s_navPlaces:'観た試合',s_h1:'観た試合を、地球儀で。',s_intro:'緑のピンはスタジアムです。押すと、その試合のスコアと写真、観戦の思い出が開きます。',
   s_units:(a,b)=>['試合','スタジアム'],s_globeAria:'回転する地球儀。サッカーを観たスタジアムにピンが立っています',
@@ -191,7 +201,7 @@ const T={
   noPhotos:'No photos yet',sample:'Draft',nIn:n=>n+(n===1?' place: ':' places: '),sep:', ',noGL:'This device can’t show the globe (WebGL is required).',
   loadErr:'Couldn’t load the data. Please reload the page.',
   date:(y,m,d)=>m?new Date(Date.UTC(y,m-1,d||1)).toLocaleDateString('en-US',{year:'numeric',month:'short',day:d?'numeric':undefined,timeZone:'UTC'}):String(y),
-  units:(a,b)=>[a===1?'place':'places',b===1?'country':'countries'],modeGroup:'View',modeTravel:'Travel',modeSoccer:'Football',
+  units:(a,b)=>[a===1?'place':'places',b===1?'country':'countries'],zoomGroup:'Zoom',zEarth:'Globe',zJapan:'Japan',zKanto:'Kanto',zClose:'Stadiums',tCredit:'Imagery: GSI Japan',modeGroup:'View',modeTravel:'Travel',modeSoccer:'Football',
   s_navPlaces:'Matches',s_h1:'Matches I’ve watched, on a globe.',s_intro:'Green pins are stadiums. Tap one to open the score, photos and memories from the match.',
   s_units:(a,b)=>[a===1?'match':'matches',b===1?'stadium':'stadiums'],s_globeAria:'A spinning globe with pins on stadiums where I’ve watched football',
   s_hint:'Drag to spin · Tap a coloured country to zoom in · Tap a pin for the match',s_sheet:'Match details',
@@ -246,7 +256,8 @@ try{
   .htmlElementVisibilityModifier((e,v)=>{e.style.opacity=v?1:0;e.style.pointerEvents=v?'auto':'none'})
   .onGlobeReady(()=>{const l=$('loading');if(l)l.remove()});
  world.pointOfView({lat:30,lng:135,altitude:FAR});
- const c=world.controls();c.autoRotate=!reduce;c.autoRotateSpeed=.35;c.enableZoom=false;c.minDistance=101;
+ const c=world.controls();c.autoRotate=!reduce;c.autoRotateSpeed=.35;c.enableZoom=false;c.minDistance=100.4;c.zoomSpeed=.6;
+ world.onZoom(onZoom);
  c.addEventListener('start',()=>{c.autoRotate=false;clearTimeout(resumeT)});
  c.addEventListener('end',scheduleResume);
 }catch(err){const l=$('loading');l.removeAttribute('data-i18n');l.dataset.i18n='noGL';l.textContent=t('noGL')}
@@ -260,7 +271,34 @@ const hashOf=p=>isMatch(p)?'match-'+p.id:p.id;
 
 function labelPin(g){if(!g._el)return;const p=g.items[0];g._el.setAttribute('aria-label',`${pinName(p)}(${L(p,'country')})`);g._el.querySelector('.lab').textContent=pinName(p)}
 function repaint(){if(world)world.polygonCapColor(world.polygonCapColor()).polygonSideColor(world.polygonSideColor()).polygonStrokeColor(world.polygonStrokeColor()).polygonAltitude(world.polygonAltitude())}
-function scheduleResume(){clearTimeout(resumeT);if(reduce||!world)return;resumeT=setTimeout(()=>{if(cur<0&&!zc)world.controls().autoRotate=true},3000)}
+function scheduleResume(){clearTimeout(resumeT);if(reduce||!world)return;resumeT=setTimeout(()=>{if(cur<0&&!zc&&stage==='earth')world.controls().autoRotate=true},3000)}
+// 近づいたら国土地理院の航空写真タイルに切り替える(遠いときは同梱の衛星画像)
+const GSI=(x,y,l)=>`https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/${l}/${x}/${y}.jpg`;
+let tiles=false,stage='earth';
+function onZoom(v){
+ const near=v.altitude<.3;
+ if(near!==tiles){tiles=near;world.globeTileEngineUrl(near?GSI:null).polygonsData(near?[]:been[mode]);fig.closest('.hero').classList.toggle('tiles',near)}
+ fig.classList.toggle('zoomed',(!!zc&&mode!=='soccer')||v.altitude<.12);
+}
+function setStage(k){
+ stage=k;for(const b of document.querySelectorAll('.zbar button'))b.setAttribute('aria-pressed',b.dataset.stage===k);
+ const c=world&&world.controls();if(c)c.enableZoom=k!=='earth';
+}
+function goStage(k){
+ if(!world)return;
+ if(k==='earth'){if(zc)zoomOut();else{setStage('earth');const v=world.pointOfView();world.pointOfView({lat:Math.max(-30,Math.min(30,v.lat)),lng:v.lng,altitude:FAR},MS);scheduleResume()}return}
+ const jp=been[mode].find(f=>f.id===(items[0]||{}).cid);
+ if(k==='japan'){if(jp)zoomCountry(jp);setStage('japan');return}
+ if(jp&&!zc){zc=jp;repaint()}
+ $('cbar').classList.remove('open');
+ const asp=Math.max(1,fig.clientHeight/Math.max(1,fig.clientWidth)*1.3);
+ if(k==='kanto')flyTo({lat:35.72,lng:139.65},.05*asp);
+ else{const ps=pins[mode];const la=ps.map(g=>g.lat),ln=ps.map(g=>g.lng);
+  const span=Math.max(d3.max(la)-d3.min(la),(d3.max(ln)-d3.min(ln))*Math.cos(35*Math.PI/180),.05);
+  flyTo({lat:(d3.max(la)+d3.min(la))/2,lng:(d3.max(ln)+d3.min(ln))/2+span*.35},Math.max(.008,span*Math.PI/180*2.6*asp))}
+ setStage(k);
+}
+for(const b of document.querySelectorAll('.zbar button'))b.onclick=()=>goStage(b.dataset.stage);
 function stopRotate(){if(world){world.controls().autoRotate=false;clearTimeout(resumeT)}}
 
 function size(){
@@ -289,8 +327,8 @@ function zoomCountry(f){
  const w=fig.clientWidth-(innerWidth>900&&cur>=0?420:0),h=fig.clientHeight,t=Math.tan(25*Math.PI/180);
  const alt=Math.max(.12,Math.min(FAR,1.5*Math.max(spanV/(2*t),spanH/(2*t*w/h))));
  flyTo({lat,lng},alt);
- cbarText();
- $('cbar').classList.add('open');fig.classList.add('zoomed');
+ cbarText();setStage('japan');
+ $('cbar').classList.add('open');fig.classList.toggle('zoomed',mode!=='soccer');
  repaint();
 }
 function cbarText(){
@@ -298,7 +336,7 @@ function cbarText(){
  $('cName').textContent=list[0]?L(list[0],'country'):'';
  $('cPlaces').textContent=t('nIn')(list.length)+[...new Set(list.map(pinName))].join(t('sep'));
 }
-function clearZoom(){zc=null;$('cbar').classList.remove('open');fig.classList.remove('zoomed');repaint()}
+function clearZoom(){zc=null;setStage('earth');$('cbar').classList.remove('open');fig.classList.remove('zoomed');repaint()}
 function zoomOut(){
  if(!zc||!world)return;clearZoom();
  const v=world.pointOfView();world.pointOfView({lat:Math.max(-30,Math.min(30,v.lat)),lng:v.lng,altitude:FAR},MS);
@@ -362,7 +400,7 @@ function render(){
  const n1=items.length,n2=mode==='soccer'?pins.soccer.length:new Set(items.map(p=>p.country)).size,[u1,u2]=t('units')(n1,n2);
  $('nPlaces').textContent=n1;$('nCountries').textContent=n2;
  document.querySelector('[data-i18n=unitPlaces]').textContent=u1;document.querySelector('[data-i18n=unitCountries]').textContent=u2;
- if(world){world.htmlElementsData(pins[mode]).htmlAltitude(.01).polygonsData(been[mode]);repaint()}
+ if(world){world.htmlElementsData(pins[mode]).htmlAltitude(.0004).polygonsData(tiles?[]:been[mode]);repaint()}
  $('grid').innerHTML=n1?items.map((p,i)=>{const f=(p.photos||[])[0];return `<button class="card" data-i="${i}">${f?`<img src="${esc(f.src)}" alt="" loading="lazy">`:''}<div><h3>${esc(title(p))}${p.sample?`<span class="tag">${esc(t('sample'))}</span>`:''}</h3><p>${esc([isMatch(p)?p.score:'',meta(p)].filter(Boolean).join(' ・ '))}</p></div></button>`}).join(''):`<p class="lead">${esc(t('none'))}</p>`;
 }
 $('grid').addEventListener('click',e=>{const b=e.target.closest('.card');if(!b)return;open(+b.dataset.i);fig.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})});

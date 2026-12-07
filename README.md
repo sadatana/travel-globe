@@ -23,6 +23,25 @@
 - 場所の英語は `_en` を付けた項目(`name_en`・`country_en`・`text_en`・写真の `caption_en`)に書く。無い項目は日本語がそのまま出る。
 - 画面の決まり文句は `index.html` の `const T={ ja:{…}, en:{…} }` に両方の言語で書き、HTML 側は `data-i18n="キー"`(文字)/ `data-i18n-aria="キー"`(読み上げ用ラベル)で指定する。
 
+## サッカー観戦記録
+右上の「旅 / サッカー観戦」で切り替える。試合は `matches.json` に1試合 = 1ブロックで書く。同じスタジアムの試合は1本のピンにまとまる(`stadium` の名前が同じもの)。
+
+```json
+{
+  "id": "frontale-20250810",       // 半角英数字。URL(#match-frontale-20250810)にも使う
+  "date": "2025-08-10",            // 年-月-日。新しい順に並ぶ
+  "competition": "J1リーグ",
+  "home": "川崎フロンターレ", "away": "横浜F・マリノス",
+  "score": "2 - 1",                // 省略可
+  "stadium": "Uvanceとどろきスタジアム",
+  "country": "日本",
+  "lat": 35.5856, "lng": 139.6527, // スタジアムの緯度・経度
+  "text": "観戦の思い出",
+  "photos": [ { "src": "photos/frontale-20250810-1.jpg", "caption": "説明" } ]
+}
+```
+英語は旅と同じく `_en` を付けて書く(`home_en`・`away_en`・`stadium_en`・`competition_en`・`country_en`・`text_en`・`caption_en`)。サッカー表示だけの文言は辞書 `T` の `s_` 付きのキー(例 `s_h1`)に書くと、サッカー表示のときに優先される。
+
 写真は `photos/` に JPG / PNG / WebP で置きます(長辺 1600px 程度が目安)。
 
 ## 公開のしくみ

@@ -16,6 +16,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#f7f6f3,#0c1020);--ink:light-dark(#1b1d24,#eceef4);--mute:light-dark(#5c606b,#a5abba);--card:light-dark(#ffffff,#161b2e);--line:light-dark(#e3e1dc,#262c44);--space:#10162b;--ocean:#2563a8;--land:#efe2c4;--been:#ff7a59;--acc:#ff7a59}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer}
@@ -26,6 +27,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .lang{display:flex;border:1px solid rgba(255,255,255,.3);border-radius:999px;overflow:hidden}.lang button{min-height:36px;min-width:44px;padding:0 12px;border:0;background:transparent;color:#eceef4;font-size:14px}.lang button[aria-pressed=true]{background:#eceef4;color:#10162b;font-weight:700}.top .right{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px}
 .mode{display:flex;gap:2px;padding:3px;border:1px solid rgba(255,255,255,.3);border-radius:999px;background:rgba(16,22,43,.6)}.mode button{min-height:38px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:#eceef4;font-size:14px;font-weight:700}.mode button[aria-pressed=true]{background:var(--acc);color:#10162b}
 .soccer{--been:#3fd28b;--acc:#3fd28b}
+.food{--been:#ffc23d;--acc:#ffc23d}
+.dish{margin:10px 0 12px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font-size:14px;color:var(--mute)}.dish strong{display:block;font-size:18px;line-height:1.4;color:var(--ink)}
 .score{display:flex;align-items:center;gap:12px;margin:10px 0 12px;padding:12px 14px;border:1px solid var(--line);border-radius:12px}.score span{flex:1;font-weight:700;font-size:15px;line-height:1.35}.score span:last-child{text-align:end}.score strong{font-size:30px;line-height:1;letter-spacing:.04em;white-space:nowrap}
 .also{margin:14px 0 0;font-size:14px;color:var(--mute)}.also button{display:block;width:100%;text-align:start;min-height:44px;margin-top:6px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:transparent;font-size:14px}.also button:hover{border-color:var(--acc)}
 .top nav a{text-decoration:none;opacity:.85;padding:10px 0}.top nav a:hover{opacity:1;text-decoration:underline}
@@ -55,7 +58,7 @@ h1{font-size:clamp(32px,4vw,48px);line-height:1.15;margin:0 0 14px;text-wrap:bal
 .pin.on .dot{background:#fff;border-color:var(--been);border-width:4px}
 @keyframes pulse{from{transform:scale(1);opacity:.9}to{transform:scale(2.6);opacity:0}}
 .zbar{position:absolute;z-index:4;right:max(4vw,16px);bottom:14px;display:none;gap:2px;padding:3px;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:rgba(16,22,43,.8)}
-.soccer .zbar{display:flex}
+.soccer .zbar,.food .zbar{display:flex}
 .zbar button{min-height:40px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:#eceef4;font-size:14px;font-weight:700}
 .zbar button[aria-pressed=true]{background:var(--acc);color:#10162b}
 .tcredit{position:absolute;z-index:3;right:max(4vw,16px);bottom:66px;margin:0;font-size:11px;color:#c3c8d6;text-shadow:0 0 3px #000;display:none}
@@ -113,7 +116,7 @@ footer{padding:26px max(5vw,16px);font-size:13px;color:var(--mute);border-top:1p
 <header class="top">
  <b data-i18n="site">旅の地球儀</b>
  <div class="right">
-  <div class="mode" role="group" data-i18n-aria="modeGroup" aria-label="表示の切り替え"><button type="button" data-mode="travel" data-i18n="modeTravel" aria-pressed="true">旅</button><button type="button" data-mode="soccer" data-i18n="modeSoccer" aria-pressed="false">サッカー観戦</button></div>
+  <div class="mode" role="group" data-i18n-aria="modeGroup" aria-label="表示の切り替え"><button type="button" data-mode="travel" data-i18n="modeTravel" aria-pressed="true">旅</button><button type="button" data-mode="soccer" data-i18n="modeSoccer" aria-pressed="false">サッカー観戦</button><button type="button" data-mode="food" data-i18n="modeFood" aria-pressed="false">食べ物</button></div>
   <nav><a href="#places" data-i18n="navPlaces">行った場所</a><a href="#about" data-i18n="navAbout">このサイトについて</a></nav>
   <div class="lang" role="group" aria-label="言語 / Language"><button type="button" data-lang="ja" lang="ja" aria-pressed="true">日本語</button><button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button></div>
  </div>
@@ -143,6 +146,7 @@ footer{padding:26px max(5vw,16px);font-size:13px;color:var(--mute);border-top:1p
    <h2 id="pName"></h2>
    <p class="meta" id="pMeta"></p>
    <div class="score" id="pScore" hidden></div>
+   <div class="dish" id="pDish" hidden></div>
    <p id="pText"></p>
    <div class="also" id="pAlso" hidden></div>
    <div class="nb"><button id="prevL" data-i18n="prevPlace">← 前の場所</button><button id="nextL" data-i18n="nextPlace">次の場所 →</button></div>
@@ -191,7 +195,14 @@ const T={
   s_hint:'ドラッグで回転 ・ 色のついた国を押すと拡大 ・ ピンを押すと試合の詳細',s_sheet:'試合の詳細',
   s_prevPlace:'← 前の試合',s_nextPlace:'次の試合 →',s_lead:'新しい順に並んでいます。押すと地球儀がそのスタジアムまで回ります。',
   s_nIn:n=>n+'試合:',also:'このスタジアムで観たほかの試合',none:'まだありません。',
-  about:'これまでに旅した場所と、スタジアムで観たサッカーの試合を、地球儀の上にまとめていく個人のサイトです。行った場所や観た試合が増えるたびに、ピンと写真を足していきます。'},
+  modeFood:'食べ物',
+  // 食べ物表示のときは f_ 付きの文言が優先される
+  f_navPlaces:'行ったお店',f_h1:'食べた味を、地球儀で。',f_intro:'黄色のピンは行ったお店です。押すと、食べたものと写真、ひと言が開きます。',
+  f_units:(a,b)=>['軒','か国'],f_globeAria:'回転する地球儀。行った飲食店にピンが立っています',
+  f_hint:'ドラッグで回転 ・ 色のついた国を押すと拡大 ・ ピンを押すとお店の詳細',f_sheet:'お店の詳細',
+  f_prevPlace:'← 前のお店',f_nextPlace:'次のお店 →',f_lead:'新しい順に並んでいます。押すと地球儀がそのお店まで回ります。',
+  f_nIn:n=>n+'軒:',f_also:'このお店のほかの記録',f_zClose:'お店',f_none:'お店はまだありません。',dishLabel:'食べたもの',
+  about:'これまでに旅した場所、スタジアムで観たサッカーの試合、行った飲食店を、地球儀の上にまとめていく個人のサイトです。増えるたびに、ピンと写真を足していきます。'},
  en:{title:'Travel Globe',site:'Travel Globe',navPlaces:'Places',navAbout:'About',globeSec:'Globe',h1:'Places I’ve been, on a globe.',
   intro:'Tap a glowing pin to open photos and memories from that place. Drag to spin the globe.',unitPlaces:'places',unitCountries:'countries',
   back:'← Whole globe',loading:'Loading the globe…',globeAria:'A spinning globe with pins on the places I’ve visited',
@@ -207,11 +218,18 @@ const T={
   s_hint:'Drag to spin · Tap a coloured country to zoom in · Tap a pin for the match',s_sheet:'Match details',
   s_prevPlace:'← Previous match',s_nextPlace:'Next match →',s_lead:'Newest first. Tap one to spin the globe to the stadium.',
   s_nIn:n=>n+(n===1?' match: ':' matches: '),also:'Other matches I saw at this stadium',none:'Nothing here yet.',
-  about:'A personal site collecting the places I’ve travelled to and the football matches I’ve watched in stadiums, on a globe. Each time I add a new one, I add a pin and some photos.'}
+  modeFood:'Food',
+  f_navPlaces:'Restaurants',f_h1:'Places I’ve eaten, on a globe.',f_intro:'Yellow pins are restaurants. Tap one to see what I ate, with photos and a few words.',
+  f_units:(a,b)=>[a===1?'restaurant':'restaurants',b===1?'country':'countries'],f_globeAria:'A spinning globe with pins on restaurants I’ve visited',
+  f_hint:'Drag to spin · Tap a coloured country to zoom in · Tap a pin for the restaurant',f_sheet:'Restaurant details',
+  f_prevPlace:'← Previous restaurant',f_nextPlace:'Next restaurant →',f_lead:'Newest first. Tap one to spin the globe to it.',
+  f_nIn:n=>n+(n===1?' restaurant: ':' restaurants: '),f_also:'Other visits to this restaurant',f_zClose:'Restaurants',f_none:'No restaurants yet.',dishLabel:'What I ate',
+  about:'A personal site collecting the places I’ve travelled to, the football matches I’ve watched in stadiums and the restaurants I’ve eaten at, on a globe. Each time I add a new one, I add a pin and some photos.'}
 };
 let lang=(()=>{const q=new URLSearchParams(location.search).get('lang');if(q in T)return q;try{const s=localStorage.getItem('lang');if(s in T)return s}catch(e){}return /^ja\b/i.test(navigator.language||'ja')?'ja':'en'})();
 let mode='travel';
-const t=k=>(mode==='soccer'?(T[lang]['s_'+k]??T.ja['s_'+k]):undefined)??T[lang][k]??T.ja[k];
+const PRE={soccer:'s_',food:'f_'};
+const t=k=>(PRE[mode]?(T[lang][PRE[mode]+k]??T.ja[PRE[mode]+k]):undefined)??T[lang][k]??T.ja[k];
 // 英語の項目は「name_en」「text_en」「caption_en」のように _en を付けて書く。無ければ日本語を表示。
 const L=(o,k)=>(lang!=='ja'&&o[k+'_'+lang])||o[k]||'';
 const fmtDate=d=>{const [y,m,dd]=String(d||'').split('-');return y?t('date')(+y,m?+m:0,dd?+dd:0):''};
@@ -221,14 +239,14 @@ function applyLang(){
  for(const e of document.querySelectorAll('[data-i18n-aria]'))e.setAttribute('aria-label',t(e.dataset.i18nAria));
  for(const b of document.querySelectorAll('.lang button'))b.setAttribute('aria-pressed',b.dataset.lang===lang);
  for(const b of document.querySelectorAll('.mode button'))b.setAttribute('aria-pressed',b.dataset.mode===mode);
- document.body.classList.toggle('soccer',mode==='soccer');
+ for(const m of ['soccer','food'])document.body.classList.toggle(m,mode===m);
 }
 const FAR=2.3,MS=reduce?0:1200;
 
-const COL={travel:[255,122,89],soccer:[63,210,139]};
+const COL={travel:[255,122,89],soccer:[63,210,139],food:[255,194,61]};
 const rgba=a=>`rgba(${COL[mode].join(',')},${a})`;
-// data: 旅(places.json)とサッカー(matches.json)。pins はピン1本ごとのまとまり(試合はスタジアム単位)
-let data={travel:[],soccer:[]},been={travel:[],soccer:[]},pins={travel:[],soccer:[]};
+// data: 旅(places.json)・サッカー(matches.json)・食べ物(foods.json)。pins はピン1本ごとのまとまり(試合はスタジアム単位、食べ物はお店単位)
+let data={travel:[],soccer:[],food:[]},been={travel:[],soccer:[],food:[]},pins={travel:[],soccer:[],food:[]};
 let items=[],cur=-1,zc=null,hover=null,resumeT=0;
 const fig=$('fig'),el=$('globe');
 let world=null;
@@ -263,11 +281,12 @@ try{
 }catch(err){const l=$('loading');l.removeAttribute('data-i18n');l.dataset.i18n='noGL';l.textContent=t('noGL')}
 
 // 表示用の名前など(言語に合わせて毎回作る)
-const isMatch=p=>p.kind==='match';
+const isMatch=p=>p.kind==='match',isFood=p=>p.kind==='food';
 const title=p=>isMatch(p)?`${L(p,'home')} vs ${L(p,'away')}`:L(p,'name');
 const pinName=p=>isMatch(p)?L(p,'stadium')||title(p):L(p,'name');
-const meta=p=>(isMatch(p)?[L(p,'competition'),L(p,'stadium'),fmtDate(p.date)]:[L(p,'country'),fmtDate(p.date)]).filter(Boolean).join(' ・ ');
-const hashOf=p=>isMatch(p)?'match-'+p.id:p.id;
+const meta=p=>(isMatch(p)?[L(p,'competition'),L(p,'stadium'),fmtDate(p.date)]:isFood(p)?[L(p,'genre'),L(p,'area')||L(p,'country'),fmtDate(p.date)]:[L(p,'country'),fmtDate(p.date)]).filter(Boolean).join(' ・ ');
+const hashOf=p=>isMatch(p)?'match-'+p.id:isFood(p)?'food-'+p.id:p.id;
+const modeHash=m=>m==='travel'?'':m;
 
 function labelPin(g){if(!g._el)return;const p=g.items[0];g._el.setAttribute('aria-label',`${pinName(p)}(${L(p,'country')})`);g._el.querySelector('.lab').textContent=pinName(p)}
 function repaint(){if(world)world.polygonCapColor(world.polygonCapColor()).polygonSideColor(world.polygonSideColor()).polygonStrokeColor(world.polygonStrokeColor()).polygonAltitude(world.polygonAltitude())}
@@ -278,7 +297,7 @@ let tiles=false,stage='earth';
 function onZoom(v){
  const near=v.altitude<.3;
  if(near!==tiles){tiles=near;world.globeTileEngineUrl(near?GSI:null).polygonsData(near?[]:been[mode]);fig.closest('.hero').classList.toggle('tiles',near)}
- fig.classList.toggle('zoomed',(!!zc&&mode!=='soccer')||v.altitude<.12);
+ fig.classList.toggle('zoomed',(!!zc&&mode==='travel')||v.altitude<.12);
 }
 function setStage(k){
  stage=k;for(const b of document.querySelectorAll('.zbar button'))b.setAttribute('aria-pressed',b.dataset.stage===k);
@@ -293,7 +312,7 @@ function goStage(k){
  $('cbar').classList.remove('open');
  const asp=Math.max(1,fig.clientHeight/Math.max(1,fig.clientWidth)*1.3);
  if(k==='kanto')flyTo({lat:35.72,lng:139.65},.05*asp);
- else{const ps=pins[mode];const la=ps.map(g=>g.lat),ln=ps.map(g=>g.lng);
+ else{const ps=pins[mode];if(!ps.length)return;const la=ps.map(g=>g.lat),ln=ps.map(g=>g.lng);
   const span=Math.max(d3.max(la)-d3.min(la),(d3.max(ln)-d3.min(ln))*Math.cos(35*Math.PI/180),.05);
   flyTo({lat:(d3.max(la)+d3.min(la))/2,lng:(d3.max(ln)+d3.min(ln))/2+span*.35},Math.max(.008,span*Math.PI/180*2.6*asp))}
  setStage(k);
@@ -328,7 +347,7 @@ function zoomCountry(f){
  const alt=Math.max(.12,Math.min(FAR,1.5*Math.max(spanV/(2*t),spanH/(2*t*w/h))));
  flyTo({lat,lng},alt);
  cbarText();setStage('japan');
- $('cbar').classList.add('open');fig.classList.toggle('zoomed',mode!=='soccer');
+ $('cbar').classList.add('open');fig.classList.toggle('zoomed',mode==='travel');
  repaint();
 }
 function cbarText(){
@@ -354,9 +373,11 @@ function open(i,fly=true){
  $('pMeta').textContent=meta(p);
  const sc=$('pScore');sc.hidden=!isMatch(p);
  if(isMatch(p)){sc.innerHTML=`<span>${esc(L(p,'home'))}</span><strong>${esc(p.score||'–')}</strong><span>${esc(L(p,'away'))}</span>`;sc.setAttribute('aria-label',`${L(p,'home')} ${p.score||''} ${L(p,'away')}`)}
+ const dh=$('pDish'),dish=isFood(p)?L(p,'dish'):'';dh.hidden=!dish;
+ dh.innerHTML=dish?`${esc(t('dishLabel'))}<strong>${esc(dish)}</strong>`:'';
  $('pText').textContent=L(p,'text');
- const others=isMatch(p)?p.group.items.filter(m=>m!==p):[],al=$('pAlso');al.hidden=!others.length;
- al.innerHTML=others.length?esc(t('also'))+others.map(m=>`<button type="button" data-i="${items.indexOf(m)}">${esc(fmtDate(m.date))} ・ ${esc(L(m,'home'))} ${esc(m.score||'vs')} ${esc(L(m,'away'))}</button>`).join(''):'';
+ const others=p.group.items.filter(m=>m!==p),al=$('pAlso');al.hidden=!others.length;
+ al.innerHTML=others.length?esc(t('also'))+others.map(m=>`<button type="button" data-i="${items.indexOf(m)}">${esc(fmtDate(m.date))} ・ ${isMatch(m)?`${esc(L(m,'home'))} ${esc(m.score||'vs')} ${esc(L(m,'away'))}`:esc(L(m,'dish')||title(m))}</button>`).join(''):'';
  const ph=p.photos||[],keep=!fly&&cur===prev?$('shot').scrollLeft:0;
  $('shot').innerHTML=ph.map(f=>`<figure><img src="${esc(f.src)}" alt="${esc(L(f,'caption')||title(p))}" loading="lazy"><figcaption>${esc(L(f,'caption'))}</figcaption></figure>`).join('');
  $('shot').scrollLeft=keep;
@@ -371,7 +392,7 @@ function open(i,fly=true){
 $('pAlso').addEventListener('click',e=>{const b=e.target.closest('button');if(b)open(+b.dataset.i,false)});
 function hideSheet(){cur=-1;const s=$('sheet');s.classList.remove('open');s.setAttribute('aria-hidden','true')}
 function close(){
- hideSheet();setHash(mode==='soccer'?'soccer':'');
+ hideSheet();setHash(modeHash(mode));
  markPins();size();scheduleResume();
 }
 function goPhoto(d){
@@ -397,11 +418,11 @@ function stars(){
 }
 
 function render(){
- const n1=items.length,n2=mode==='soccer'?pins.soccer.length:new Set(items.map(p=>p.country)).size,[u1,u2]=t('units')(n1,n2);
+ const n1=mode==='food'?pins.food.length:items.length,n2=mode==='soccer'?pins.soccer.length:new Set(items.map(p=>p.country)).size,[u1,u2]=t('units')(n1,n2);
  $('nPlaces').textContent=n1;$('nCountries').textContent=n2;
  document.querySelector('[data-i18n=unitPlaces]').textContent=u1;document.querySelector('[data-i18n=unitCountries]').textContent=u2;
  if(world){world.htmlElementsData(pins[mode]).htmlAltitude(.0004).polygonsData(tiles?[]:been[mode]);repaint()}
- $('grid').innerHTML=n1?items.map((p,i)=>{const f=(p.photos||[])[0];return `<button class="card" data-i="${i}">${f?`<img src="${esc(f.src)}" alt="" loading="lazy">`:''}<div><h3>${esc(title(p))}${p.sample?`<span class="tag">${esc(t('sample'))}</span>`:''}</h3><p>${esc([isMatch(p)?p.score:'',meta(p)].filter(Boolean).join(' ・ '))}</p></div></button>`}).join(''):`<p class="lead">${esc(t('none'))}</p>`;
+ $('grid').innerHTML=n1?items.map((p,i)=>{const f=(p.photos||[])[0];return `<button class="card" data-i="${i}">${f?`<img src="${esc(f.src)}" alt="" loading="lazy">`:''}<div><h3>${esc(title(p))}${p.sample?`<span class="tag">${esc(t('sample'))}</span>`:''}</h3><p>${esc([isMatch(p)?p.score:isFood(p)?L(p,'dish'):'',meta(p)].filter(Boolean).join(' ・ '))}</p></div></button>`}).join(''):`<p class="lead">${esc(t('none'))}</p>`;
 }
 $('grid').addEventListener('click',e=>{const b=e.target.closest('.card');if(!b)return;open(+b.dataset.i);fig.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})});
 
@@ -410,7 +431,7 @@ function setMode(m,initial){
  if(cur>=0)hideSheet();if(zc)clearZoom();
  mode=m;items=data[m];applyLang();render();pins[m].forEach(labelPin);size();
  if(initial)return;
- setHash(m==='soccer'?'soccer':'');
+ setHash(modeHash(m));
  if(world){const v=world.pointOfView();world.pointOfView({lat:Math.max(-30,Math.min(30,v.lat)),lng:v.lng,altitude:FAR},MS)}
  scheduleResume();
 }
@@ -418,7 +439,7 @@ for(const b of document.querySelectorAll('.mode button'))b.onclick=()=>setMode(b
 
 const byDate=(a,b)=>String(b.date||'').localeCompare(String(a.date||''));
 const ok=p=>isFinite(p.lat)&&isFinite(p.lng);
-Promise.all([fetch('places.json').then(r=>r.json()),fetch('matches.json').then(r=>r.ok?r.json():[]).catch(()=>[]),fetch('countries-110m.json').then(r=>r.json())]).then(([pl,mt,topo])=>{
+Promise.all([fetch('places.json').then(r=>r.json()),fetch('matches.json').then(r=>r.ok?r.json():[]).catch(()=>[]),fetch('foods.json').then(r=>r.ok?r.json():[]).catch(()=>[]),fetch('countries-110m.json').then(r=>r.json())]).then(([pl,mt,fd,topo])=>{
  const countries=topojson.feature(topo,topo.objects.countries).features;
  data.travel=pl.filter(ok).sort(byDate).map(p=>({...p,kind:'place'}));
  pins.travel=data.travel.map(p=>(p.group={lat:p.lat,lng:p.lng,items:[p]}));
@@ -426,13 +447,18 @@ Promise.all([fetch('places.json').then(r=>r.json()),fetch('matches.json').then(r
  const st=new Map();
  for(const m of data.soccer){const k=m.stadium||`${m.lat},${m.lng}`;if(!st.has(k))st.set(k,{lat:m.lat,lng:m.lng,items:[]});(m.group=st.get(k)).items.push(m)}
  pins.soccer=[...st.values()];
+ // 食べ物: 同じお店(name が同じ)の記録は1本のピンにまとめる
+ data.food=fd.filter(ok).sort(byDate).map(f=>({...f,kind:'food'}));
+ const sh=new Map();
+ for(const f of data.food){const k=f.name||`${f.lat},${f.lng}`;if(!sh.has(k))sh.set(k,{lat:f.lat,lng:f.lng,items:[]});(f.group=sh.get(k)).items.push(f)}
+ pins.food=[...sh.values()];
  for(const k in data){
   const ids=new Set();
   for(const p of data[k]){const c=countries.find(f=>d3.geoContains(f,[p.lng,p.lat]));if(c){ids.add(c.id);p.cid=c.id}}
   been[k]=countries.filter(f=>ids.has(f.id));
  }
  const h=decodeURIComponent(location.hash.slice(1));
- setMode(h==='soccer'||h.startsWith('match-')?'soccer':'travel',true);
+ setMode(h==='soccer'||h.startsWith('match-')?'soccer':h==='food'||h.startsWith('food-')?'food':'travel',true);
  const i=items.findIndex(p=>hashOf(p)===h);
  if(i>=0)open(i);
 }).catch(()=>{const l=$('loading');if(l){l.dataset.i18n='loadErr';l.textContent=t('loadErr')}});

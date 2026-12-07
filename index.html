@@ -23,6 +23,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .top{position:absolute;z-index:5;inset:0 0 auto;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding:14px max(4vw,16px);color:#eceef4}
 .top b{font-size:17px;letter-spacing:.04em}
 .top nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}
+.lang{display:flex;border:1px solid rgba(255,255,255,.3);border-radius:999px;overflow:hidden}.lang button{min-height:36px;min-width:44px;padding:0 12px;border:0;background:transparent;color:#eceef4;font-size:14px}.lang button[aria-pressed=true]{background:#eceef4;color:#10162b;font-weight:700}.top .right{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px}
 .top nav a{text-decoration:none;opacity:.85;padding:10px 0}.top nav a:hover{opacity:1;text-decoration:underline}
 .hero{position:relative;background:var(--space);color:#eceef4;min-height:min(92vh,900px);overflow:hidden}
 .stars{position:absolute;inset:0;width:100%;height:100%}
@@ -97,52 +98,55 @@ footer{padding:26px max(5vw,16px);font-size:13px;color:var(--mute);border-top:1p
 </head>
 <body>
 <header class="top">
- <b>旅の地球儀</b>
- <nav><a href="#places">行った場所</a><a href="#about">このサイトについて</a></nav>
+ <b data-i18n="site">旅の地球儀</b>
+ <div class="right">
+  <nav><a href="#places" data-i18n="navPlaces">行った場所</a><a href="#about" data-i18n="navAbout">このサイトについて</a></nav>
+  <div class="lang" role="group" aria-label="言語 / Language"><button type="button" data-lang="ja" lang="ja" aria-pressed="true">日本語</button><button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button></div>
+ </div>
 </header>
 
-<section class="hero" aria-label="地球儀">
+<section class="hero" aria-label="地球儀" data-i18n-aria="globeSec">
  <svg class="stars" id="stars" aria-hidden="true"></svg>
  <div class="intro">
-  <h1>行った場所を、地球儀で。</h1>
-  <p>光っているピンを押すと、その場所の写真と思い出が開きます。地球儀はドラッグで回せます。</p>
-  <div class="stats"><div><strong id="nPlaces">–</strong>か所</div><div><strong id="nCountries">–</strong>か国</div></div>
+  <h1 data-i18n="h1">行った場所を、地球儀で。</h1>
+  <p data-i18n="intro">光っているピンを押すと、その場所の写真と思い出が開きます。地球儀はドラッグで回せます。</p>
+  <div class="stats"><div><strong id="nPlaces">–</strong><span data-i18n="unitPlaces">か所</span></div><div><strong id="nCountries">–</strong><span data-i18n="unitCountries">か国</span></div></div>
  </div>
  <div class="fig" id="fig">
-  <div class="cbar" id="cbar" aria-live="polite"><button id="back">← 地球全体へ</button><b id="cName"></b><small id="cPlaces"></small></div>
-  <div class="loading" id="loading">地球儀を読み込んでいます…</div>
-  <div id="globe" role="img" aria-label="回転する地球儀。行った場所にピンが立っています"></div>
+  <div class="cbar" id="cbar" aria-live="polite"><button id="back" data-i18n="back">← 地球全体へ</button><b id="cName"></b><small id="cPlaces"></small></div>
+  <div class="loading" id="loading" data-i18n="loading">地球儀を読み込んでいます…</div>
+  <div id="globe" role="img" data-i18n-aria="globeAria" aria-label="回転する地球儀。行った場所にピンが立っています"></div>
  </div>
- <p class="hint">ドラッグで回転 ・ 色のついた国を押すと拡大 ・ ピンを押すと詳細</p>
+ <p class="hint" data-i18n="hint">ドラッグで回転 ・ 色のついた国を押すと拡大 ・ ピンを押すと詳細</p>
 
- <aside class="sheet" id="sheet" aria-label="場所の詳細" aria-hidden="true">
-  <button class="ib x" id="close" aria-label="閉じる">✕</button>
+ <aside class="sheet" id="sheet" aria-label="場所の詳細" data-i18n-aria="sheet" aria-hidden="true">
+  <button class="ib x" id="close" data-i18n-aria="close" aria-label="閉じる">✕</button>
   <div class="shot" id="shot"></div>
-  <div class="ctl"><button class="ib" id="prevP" aria-label="前の写真">‹</button><span id="count"></span><button class="ib" id="nextP" aria-label="次の写真">›</button></div>
+  <div class="ctl"><button class="ib" id="prevP" data-i18n-aria="prevPhoto" aria-label="前の写真">‹</button><span id="count"></span><button class="ib" id="nextP" data-i18n-aria="nextPhoto" aria-label="次の写真">›</button></div>
   <div class="body">
    <h2 id="pName"></h2>
    <p class="meta" id="pMeta"></p>
    <p id="pText"></p>
-   <div class="nb"><button id="prevL">← 前の場所</button><button id="nextL">次の場所 →</button></div>
+   <div class="nb"><button id="prevL" data-i18n="prevPlace">← 前の場所</button><button id="nextL" data-i18n="nextPlace">次の場所 →</button></div>
   </div>
  </aside>
 </section>
 
 <section class="band" id="places">
  <div class="wrap">
-  <h2 class="sec">行った場所</h2>
-  <p class="lead">新しい順に並んでいます。押すと地球儀がその場所まで回ります。</p>
+  <h2 class="sec" data-i18n="navPlaces">行った場所</h2>
+  <p class="lead" data-i18n="lead">新しい順に並んでいます。押すと地球儀がその場所まで回ります。</p>
   <div class="grid" id="grid"></div>
  </div>
 </section>
 
 <section class="band about" id="about">
  <div class="wrap">
-  <h2 class="sec">このサイトについて</h2>
-  <p>これまでに旅した場所を、地球儀の上にまとめていく個人のサイトです。行った場所が増えるたびに、ピンと写真を足していきます。</p>
+  <h2 class="sec" data-i18n="navAbout">このサイトについて</h2>
+  <p data-i18n="about">これまでに旅した場所を、地球儀の上にまとめていく個人のサイトです。行った場所が増えるたびに、ピンと写真を足していきます。</p>
  </div>
 </section>
-<footer>旅の地球儀 ・ 地球の画像 NASA Blue Marble ・ 国境データ Natural Earth</footer>
+<footer data-i18n="footer">旅の地球儀 ・ 地球の画像 NASA Blue Marble ・ 国境データ Natural Earth</footer>
 
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
@@ -152,7 +156,39 @@ footer{padding:26px max(5vw,16px);font-size:13px;color:var(--mute);border-top:1p
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const fmtDate=d=>{const [y,m]=String(d||'').split('-');return y?(m?`${y}年${+m}月`:`${y}年`):''};
+const T={
+ ja:{title:'旅の地球儀',site:'旅の地球儀',navPlaces:'行った場所',navAbout:'このサイトについて',globeSec:'地球儀',h1:'行った場所を、地球儀で。',
+  intro:'光っているピンを押すと、その場所の写真と思い出が開きます。地球儀はドラッグで回せます。',unitPlaces:'か所',unitCountries:'か国',
+  back:'← 地球全体へ',loading:'地球儀を読み込んでいます…',globeAria:'回転する地球儀。行った場所にピンが立っています',
+  hint:'ドラッグで回転 ・ 色のついた国を押すと拡大 ・ ピンを押すと詳細',sheet:'場所の詳細',close:'閉じる',prevPhoto:'前の写真',nextPhoto:'次の写真',
+  prevPlace:'← 前の場所',nextPlace:'次の場所 →',lead:'新しい順に並んでいます。押すと地球儀がその場所まで回ります。',
+  about:'これまでに旅した場所を、地球儀の上にまとめていく個人のサイトです。行った場所が増えるたびに、ピンと写真を足していきます。',
+  footer:'旅の地球儀 ・ 地球の画像 NASA Blue Marble ・ 国境データ Natural Earth',
+  noPhotos:'写真はまだありません',sample:'仮',nIn:n=>n+'か所:',sep:'、',noGL:'この端末では地球儀を表示できませんでした(WebGL が必要です)。',
+  loadErr:'データを読み込めませんでした。再読み込みしてください。',
+  date:(y,m)=>m?`${y}年${m}月`:`${y}年`},
+ en:{title:'Travel Globe',site:'Travel Globe',navPlaces:'Places',navAbout:'About',globeSec:'Globe',h1:'Places I’ve been, on a globe.',
+  intro:'Tap a glowing pin to open photos and memories from that place. Drag to spin the globe.',unitPlaces:'places',unitCountries:'countries',
+  back:'← Whole globe',loading:'Loading the globe…',globeAria:'A spinning globe with pins on the places I’ve visited',
+  hint:'Drag to spin · Tap a coloured country to zoom in · Tap a pin for details',sheet:'Place details',close:'Close',prevPhoto:'Previous photo',nextPhoto:'Next photo',
+  prevPlace:'← Previous place',nextPlace:'Next place →',lead:'Newest first. Tap one to spin the globe to it.',
+  about:'A personal site collecting the places I’ve travelled to, on a globe. Each time I go somewhere new, I add a pin and some photos.',
+  footer:'Travel Globe · Earth imagery: NASA Blue Marble · Borders: Natural Earth',
+  noPhotos:'No photos yet',sample:'Draft',nIn:n=>n+(n===1?' place: ':' places: '),sep:', ',noGL:'This device can’t show the globe (WebGL is required).',
+  loadErr:'Couldn’t load the data. Please reload the page.',
+  date:(y,m)=>m?new Date(Date.UTC(y,m-1,1)).toLocaleDateString('en-US',{year:'numeric',month:'short',timeZone:'UTC'}):String(y)}
+};
+let lang=(()=>{const q=new URLSearchParams(location.search).get('lang');if(q in T)return q;try{const s=localStorage.getItem('lang');if(s in T)return s}catch(e){}return /^ja\b/i.test(navigator.language||'ja')?'ja':'en'})();
+const t=k=>T[lang][k]??T.ja[k];
+// 英語の項目は「name_en」「text_en」「caption_en」のように _en を付けて書く。無ければ日本語を表示。
+const L=(o,k)=>(lang!=='ja'&&o[k+'_'+lang])||o[k]||'';
+const fmtDate=d=>{const [y,m]=String(d||'').split('-');return y?t('date')(+y,m?+m:0):''};
+function applyLang(){
+ document.documentElement.lang=lang;document.title=t('title');
+ for(const e of document.querySelectorAll('[data-i18n]'))e.textContent=t(e.dataset.i18n);
+ for(const e of document.querySelectorAll('[data-i18n-aria]'))e.setAttribute('aria-label',t(e.dataset.i18nAria));
+ for(const b of document.querySelectorAll('.lang button'))b.setAttribute('aria-pressed',b.dataset.lang===lang);
+}
 const FAR=2.3,MS=reduce?0:1200;
 
 let places=[],been=[],cur=-1,zc=null,hover=null,resumeT=0;
@@ -173,11 +209,11 @@ try{
   .onPolygonClick(f=>zoomCountry(f))
   .htmlElementsData([])
   .htmlElement(p=>{
-   const b=document.createElement('button');b.className='pin';b.setAttribute('aria-label',`${p.name}(${p.country})`);
+   const b=document.createElement('button');b.className='pin';
    b.innerHTML='<span class="ring"></span><span class="dot"></span><span class="lab"></span>';
-   b.querySelector('.lab').textContent=p.name;
+   p._el=b;labelPin(p);
    b.onclick=e=>{e.stopPropagation();open(places.indexOf(p))};
-   p._el=b;return b;
+   return b;
   })
   .htmlElementVisibilityModifier((e,v)=>{e.style.opacity=v?1:0;e.style.pointerEvents=v?'auto':'none'})
   .onGlobeReady(()=>{const l=$('loading');if(l)l.remove()});
@@ -185,8 +221,9 @@ try{
  const c=world.controls();c.autoRotate=!reduce;c.autoRotateSpeed=.35;c.enableZoom=false;c.minDistance=101;
  c.addEventListener('start',()=>{c.autoRotate=false;clearTimeout(resumeT)});
  c.addEventListener('end',scheduleResume);
-}catch(err){$('loading').textContent='この端末では地球儀を表示できませんでした(WebGL が必要です)。'}
+}catch(err){const l=$('loading');l.removeAttribute('data-i18n');l.dataset.i18n='noGL';l.textContent=t('noGL')}
 
+function labelPin(p){if(!p._el)return;p._el.setAttribute('aria-label',`${L(p,'name')}(${L(p,'country')})`);p._el.querySelector('.lab').textContent=L(p,'name')}
 function scheduleResume(){clearTimeout(resumeT);if(reduce||!world)return;resumeT=setTimeout(()=>{if(cur<0&&!zc)world.controls().autoRotate=true},3000)}
 function stopRotate(){if(world){world.controls().autoRotate=false;clearTimeout(resumeT)}}
 
@@ -216,11 +253,14 @@ function zoomCountry(f){
  const w=fig.clientWidth-(innerWidth>900&&cur>=0?420:0),h=fig.clientHeight,t=Math.tan(25*Math.PI/180);
  const alt=Math.max(.12,Math.min(FAR,1.5*Math.max(spanV/(2*t),spanH/(2*t*w/h))));
  flyTo({lat,lng},alt);
- const list=places.filter(p=>p.cid===f.id);
- $('cName').textContent=list[0]?list[0].country:'';
- $('cPlaces').textContent=list.length+'か所:'+list.map(p=>p.name).join('、');
+ cbarText();
  $('cbar').classList.add('open');fig.classList.add('zoomed');
  world.polygonCapColor(world.polygonCapColor());
+}
+function cbarText(){
+ if(!zc)return;const list=places.filter(p=>p.cid===zc.id);
+ $('cName').textContent=list[0]?L(list[0],'country'):'';
+ $('cPlaces').textContent=t('nIn')(list.length)+list.map(p=>L(p,'name')).join(t('sep'));
 }
 function zoomOut(){
  if(!zc||!world)return;zc=null;
@@ -233,15 +273,15 @@ $('back').onclick=zoomOut;
 
 function markPins(){for(const [i,p] of places.entries())if(p._el)p._el.classList.toggle('on',i===cur)}
 function open(i,fly=true){
- cur=(i+places.length)%places.length;
+ const prev=cur;cur=(i+places.length)%places.length;
  const p=places[cur];
- $('pName').innerHTML=esc(p.name)+(p.sample?'<span class="tag">仮</span>':'');
- $('pMeta').textContent=[p.country,fmtDate(p.date)].filter(Boolean).join(' ・ ');
- $('pText').textContent=p.text||'';
- const ph=p.photos||[];
- $('shot').innerHTML=ph.map(f=>`<figure><img src="${esc(f.src)}" alt="${esc(f.caption||p.name)}" loading="lazy"><figcaption>${esc(f.caption||'')}</figcaption></figure>`).join('');
- $('shot').scrollLeft=0;
- $('count').textContent=ph.length?`1 / ${ph.length}`:'写真はまだありません';
+ $('pName').innerHTML=esc(L(p,'name'))+(p.sample?`<span class="tag">${esc(t('sample'))}</span>`:'');
+ $('pMeta').textContent=[L(p,'country'),fmtDate(p.date)].filter(Boolean).join(' ・ ');
+ $('pText').textContent=L(p,'text');
+ const ph=p.photos||[],keep=!fly&&cur===prev?$('shot').scrollLeft:0;
+ $('shot').innerHTML=ph.map(f=>`<figure><img src="${esc(f.src)}" alt="${esc(L(f,'caption')||L(p,'name'))}" loading="lazy"><figcaption>${esc(L(f,'caption'))}</figcaption></figure>`).join('');
+ $('shot').scrollLeft=keep;
+ $('count').textContent=ph.length?`${Math.round(keep/Math.max(1,$('shot').clientWidth))+1} / ${ph.length}`:t('noPhotos');
  $('prevP').hidden=$('nextP').hidden=ph.length<2;
  const s=$('sheet');s.classList.add('open');s.setAttribute('aria-hidden','false');
  if(history.replaceState)history.replaceState(null,'','#'+p.id);
@@ -278,8 +318,9 @@ function stars(){
 
 function render(){
  $('nPlaces').textContent=places.length;$('nCountries').textContent=new Set(places.map(p=>p.country)).size;
+ if(lang==='en'){const nc=new Set(places.map(p=>p.country)).size;document.querySelector('[data-i18n=unitPlaces]').textContent=places.length===1?'place':'places';document.querySelector('[data-i18n=unitCountries]').textContent=nc===1?'country':'countries'}
  if(world)world.htmlElementsData(places).htmlAltitude(.01).polygonsData(been);
- $('grid').innerHTML=places.map((p,i)=>{const f=(p.photos||[])[0];return `<button class="card" data-i="${i}">${f?`<img src="${esc(f.src)}" alt="" loading="lazy">`:''}<div><h3>${esc(p.name)}${p.sample?'<span class="tag">仮</span>':''}</h3><p>${esc([p.country,fmtDate(p.date)].filter(Boolean).join(' ・ '))}</p></div></button>`}).join('');
+ $('grid').innerHTML=places.map((p,i)=>{const f=(p.photos||[])[0];return `<button class="card" data-i="${i}">${f?`<img src="${esc(f.src)}" alt="" loading="lazy">`:''}<div><h3>${esc(L(p,'name'))}${p.sample?`<span class="tag">${esc(t('sample'))}</span>`:''}</h3><p>${esc([L(p,'country'),fmtDate(p.date)].filter(Boolean).join(' ・ '))}</p></div></button>`}).join('');
 }
 $('grid').addEventListener('click',e=>{const b=e.target.closest('.card');if(!b)return;open(+b.dataset.i);fig.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})});
 
@@ -291,7 +332,15 @@ Promise.all([fetch('places.json').then(r=>r.json()),fetch('countries-110m.json')
  render();size();
  const h=location.hash.slice(1),i=places.findIndex(p=>p.id===h);
  if(i>=0)open(i);
-}).catch(()=>{const l=$('loading');if(l)l.textContent='データを読み込めませんでした。再読み込みしてください。'});
+}).catch(()=>{const l=$('loading');if(l){l.dataset.i18n='loadErr';l.textContent=t('loadErr')}});
+
+function setLang(l){
+ if(!(l in T)||l===lang)return;lang=l;try{localStorage.setItem('lang',l)}catch(e){}
+ const u=new URL(location.href);u.searchParams.delete('lang');if(history.replaceState)history.replaceState(null,'',u);
+ applyLang();render();places.forEach(labelPin);cbarText();if(cur>=0)open(cur,false);
+}
+for(const b of document.querySelectorAll('.lang button'))b.onclick=()=>setLang(b.dataset.lang);
+applyLang();
 
 size();stars();
 }

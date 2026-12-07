@@ -2,51 +2,64 @@
   {
     "id": "hakone",
     "name": "箱根・芦ノ湖",
+    "name_en": "Lake Ashi, Hakone",
     "country": "日本",
+    "country_en": "Japan",
     "lat": 35.2042,
     "lng": 139.0247,
     "date": "2026-12",
     "text": "芦ノ湖のまわりを歩いた旅。湖の向こうに富士山がくっきり見えて、宿では夕暮れの水盤をぼんやり眺めて過ごしました。",
+    "text_en": "A walk around Lake Ashi. Mt. Fuji stood out clearly across the lake, and at the inn I spent the evening gazing at the dusk reflected in the water basin.",
     "photos": [
       {
         "src": "photos/hakone-1.jpg",
-        "caption": "芦ノ湖の向こうに富士山"
+        "caption": "芦ノ湖の向こうに富士山",
+        "caption_en": "Mt. Fuji across Lake Ashi"
       },
       {
         "src": "photos/hakone-2.jpg",
-        "caption": "船から見た湖上の鳥居"
+        "caption": "船から見た湖上の鳥居",
+        "caption_en": "The torii gate on the lake, seen from the boat"
       },
       {
         "src": "photos/hakone-3.jpg",
-        "caption": "杉並木の参道"
+        "caption": "杉並木の参道",
+        "caption_en": "The cedar-lined approach to the shrine"
       },
       {
         "src": "photos/hakone-4.jpg",
-        "caption": "赤い橋の下から湖をのぞく"
+        "caption": "赤い橋の下から湖をのぞく",
+        "caption_en": "Looking out at the lake from under a red bridge"
       },
       {
         "src": "photos/hakone-5.jpg",
-        "caption": "宿の入口ののれん"
+        "caption": "宿の入口ののれん",
+        "caption_en": "The noren curtain at the inn entrance"
       },
       {
         "src": "photos/hakone-6.jpg",
-        "caption": "部屋の窓から見た朝の湖"
+        "caption": "部屋の窓から見た朝の湖",
+        "caption_en": "Morning on the lake from our room window"
       },
       {
         "src": "photos/hakone-7.jpg",
-        "caption": "水盤に映る夕暮れの山"
+        "caption": "水盤に映る夕暮れの山",
+        "caption_en": "Dusk mountains reflected in the water basin"
       },
       {
         "src": "photos/hakone-8.jpg",
-        "caption": "夕暮れのテラスでひと息"
+        "caption": "夕暮れのテラスでひと息",
+        "caption_en": "A breather on the terrace at sunset"
       },
       {
         "src": "photos/hakone-9.jpg",
-        "caption": "紅葉の山と水盤"
+        "caption": "紅葉の山と水盤",
+        "caption_en": "Autumn mountains and the water basin"
       },
       {
         "src": "photos/hakone-10.jpg",
-        "caption": "お昼は天丼"
+        "caption": "お昼は天丼",
+        "caption_en": "Tendon (tempura rice bowl) for lunch"
       }
     ]
   }

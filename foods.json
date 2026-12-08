@@ -1,0 +1,305 @@
+[
+ {
+  "id": "20261207-niboshika",
+  "name": "麺処 にぼし香 横浜アソビル店",
+  "name_en": "Menya Niboshika (Yokohama Asobuild)",
+  "dish": "和え麺",
+  "dish_en": "Mazemen (sauced noodles)",
+  "genre": "ラーメン",
+  "genre_en": "Ramen",
+  "area": "横浜",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-12-07",
+  "lat": 35.465,
+  "lng": 139.624,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20261207-niboshika-1.jpg",
+    "caption": "緑のソースをのせた和え麺",
+    "caption_en": "Noodles with a green sauce"
+   }
+  ]
+ },
+ {
+  "id": "20261201-uokuni-odawara",
+  "name": "魚國(小田原駅)",
+  "name_en": "Uokuni (Odawara Station)",
+  "dish": "天丼",
+  "dish_en": "Tendon (tempura rice bowl)",
+  "genre": "和食",
+  "genre_en": "Japanese",
+  "area": "小田原",
+  "area_en": "Odawara",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-12-01",
+  "lat": 35.2562,
+  "lng": 139.1553,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20261201-uokuni-odawara-1.jpg",
+    "caption": "海老や野菜の天ぷらがはみ出す天丼",
+    "caption_en": "A tendon piled high with prawn and vegetable tempura"
+   }
+  ]
+ },
+ {
+  "id": "20261116-hanayama-nihonbashi",
+  "name": "花山うどん 日本橋店",
+  "name_en": "Hanayama Udon (Nihonbashi)",
+  "dish": "鬼ひも川と天ぷら釜めし",
+  "dish_en": "Onihimokawa wide udon and tempura kamameshi",
+  "genre": "うどん",
+  "genre_en": "Udon",
+  "area": "東京・日本橋",
+  "area_en": "Nihonbashi, Tokyo",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-11-16",
+  "lat": 35.6825,
+  "lng": 139.7745,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20261116-hanayama-nihonbashi-1.jpg",
+    "caption": "幅広の鬼ひも川と釜めし",
+    "caption_en": "Extra-wide udon with a kamameshi rice pot"
+   }
+  ]
+ },
+ {
+  "id": "20261111-torakichiya-hakuraku",
+  "name": "とらきち家 光 白楽店",
+  "name_en": "Torakichiya Hikari (Hakuraku)",
+  "dish": "家系ラーメン",
+  "dish_en": "Iekei ramen",
+  "genre": "ラーメン",
+  "genre_en": "Ramen",
+  "area": "横浜・白楽",
+  "area_en": "Hakuraku, Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-11-11",
+  "lat": 35.4877,
+  "lng": 139.6206,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20261111-torakichiya-hakuraku-1.jpg",
+    "caption": "チャーシューがのった家系ラーメンとご飯",
+    "caption_en": "Iekei ramen with chashu, and a rice bowl"
+   }
+  ]
+ },
+ {
+  "id": "20261102-minatobashi",
+  "name": "中華そば みなと橋 新綱島店",
+  "name_en": "Chuka Soba Minatobashi (Shin-Tsunashima)",
+  "dish": "中華そば",
+  "dish_en": "Chuka soba (shoyu ramen)",
+  "genre": "ラーメン",
+  "genre_en": "Ramen",
+  "area": "横浜・新綱島",
+  "area_en": "Shin-Tsunashima, Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-11-02",
+  "lat": 35.5354,
+  "lng": 139.6343,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20261102-minatobashi-1.jpg",
+    "caption": "ねぎたっぷりの中華そば",
+    "caption_en": "Chuka soba topped with green onions"
+   },
+   {
+    "src": "photos/food-20261102-minatobashi-2.jpg",
+    "caption": "店先のお品書き",
+    "caption_en": "The menu board outside"
+   }
+  ]
+ },
+ {
+  "id": "20261029-kitayama",
+  "name": "日本料理 きた山 新横浜店",
+  "name_en": "Kitayama Japanese Cuisine (Shin-Yokohama)",
+  "dish": "会席料理",
+  "dish_en": "Kaiseki course",
+  "genre": "和食",
+  "genre_en": "Japanese",
+  "area": "横浜・新横浜",
+  "area_en": "Shin-Yokohama, Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-10-29",
+  "lat": 35.508,
+  "lng": 139.6175,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20261029-kitayama-1.jpg",
+    "caption": "秋の八寸",
+    "caption_en": "An autumn appetiser plate"
+   },
+   {
+    "src": "photos/food-20261029-kitayama-2.jpg",
+    "caption": "天ぷらの盛り合わせ",
+    "caption_en": "Assorted tempura"
+   }
+  ]
+ },
+ {
+  "id": "20261018-torafuku",
+  "name": "寅福 ららぽーと横浜店",
+  "name_en": "Torafuku (LaLaport Yokohama)",
+  "dish": "さんまの塩焼きとカキフライの定食",
+  "dish_en": "Grilled saury and fried oyster set meal",
+  "genre": "定食",
+  "genre_en": "Set meals",
+  "area": "横浜・鴨居",
+  "area_en": "Kamoi, Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-10-18",
+  "lat": 35.51,
+  "lng": 139.545,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20261018-torafuku-1.jpg",
+    "caption": "さんまの塩焼き、カキフライ、釜炊きごはん",
+    "caption_en": "Grilled saury, fried oysters and pot-cooked rice"
+   }
+  ]
+ },
+ {
+  "id": "20261017-shinpachi-tsunashima",
+  "name": "しんぱち食堂 綱島店",
+  "name_en": "Shinpachi Shokudo (Tsunashima)",
+  "dish": "しまほっけ定食",
+  "dish_en": "Grilled Atka mackerel set meal",
+  "genre": "定食",
+  "genre_en": "Set meals",
+  "area": "横浜・綱島",
+  "area_en": "Tsunashima, Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-10-17",
+  "lat": 35.5367,
+  "lng": 139.6346,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20261017-shinpachi-tsunashima-1.jpg",
+    "caption": "大きなほっけの開き",
+    "caption_en": "A big grilled Atka mackerel"
+   }
+  ]
+ },
+ {
+  "id": "20261010-sushiro-shinyokohama",
+  "name": "スシロー 新横浜店",
+  "name_en": "Sushiro (Shin-Yokohama)",
+  "dish": "まぐろ・ねぎとろのお寿司",
+  "dish_en": "Tuna and negitoro sushi",
+  "genre": "寿司",
+  "genre_en": "Sushi",
+  "area": "横浜・新横浜",
+  "area_en": "Shin-Yokohama, Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-10-10",
+  "lat": 35.51,
+  "lng": 139.6205,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20261010-sushiro-shinyokohama-1.jpg",
+    "caption": "まぐろとねぎとろの皿",
+    "caption_en": "A plate of tuna and negitoro"
+   }
+  ]
+ },
+ {
+  "id": "20261001-negishi-shinyokohama",
+  "name": "牛たんとろろ麦めし ねぎし 新横浜店",
+  "name_en": "Negishi (Shin-Yokohama)",
+  "dish": "牛たんととろろ麦めしの定食",
+  "dish_en": "Beef tongue set with grated yam and barley rice",
+  "genre": "定食",
+  "genre_en": "Set meals",
+  "area": "横浜・新横浜",
+  "area_en": "Shin-Yokohama, Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-10-01",
+  "lat": 35.507,
+  "lng": 139.619,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20261001-negishi-shinyokohama-1.jpg",
+    "caption": "ハンバーグと牛たん、とろろ",
+    "caption_en": "Hamburg steak, beef tongue and grated yam"
+   }
+  ]
+ },
+ {
+  "id": "20260912-hungry-tiger",
+  "name": "ハングリータイガー 横浜ハンマーヘッド店",
+  "name_en": "Hungry Tiger (Yokohama Hammerhead)",
+  "dish": "ハンバーグ",
+  "dish_en": "Hamburg steak",
+  "genre": "洋食",
+  "genre_en": "Western",
+  "area": "横浜・みなとみらい",
+  "area_en": "Minato Mirai, Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-09-12",
+  "lat": 35.4578,
+  "lng": 139.6418,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260912-hungry-tiger-1.jpg",
+    "caption": "海が見えるテラスで鉄板のハンバーグ",
+    "caption_en": "Sizzling hamburg steak on a terrace by the sea"
+   },
+   {
+    "src": "photos/food-20260912-hungry-tiger-2.jpg",
+    "caption": "みなとみらいの景色と一緒に",
+    "caption_en": "With a view of Minato Mirai"
+   }
+  ]
+ },
+ {
+  "id": "20260911-soup-stock",
+  "name": "スープストックトーキョー 中目黒店",
+  "name_en": "Soup Stock Tokyo (Nakameguro)",
+  "dish": "カレーとスープ",
+  "dish_en": "Curry and soup",
+  "genre": "カフェ",
+  "genre_en": "Café",
+  "area": "東京・中目黒",
+  "area_en": "Nakameguro, Tokyo",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-09-11",
+  "lat": 35.6441,
+  "lng": 139.699,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260911-soup-stock-1.jpg",
+    "caption": "カレーとスープのセット",
+    "caption_en": "Curry and a cup of soup"
+   }
+  ]
+ }
+]

@@ -297,7 +297,7 @@ let tiles=false,stage='earth';
 function onZoom(v){
  const near=v.altitude<.3;
  if(near!==tiles){tiles=near;world.globeTileEngineUrl(near?GSI:null).polygonsData(near?[]:been[mode]);fig.closest('.hero').classList.toggle('tiles',near)}
- fig.classList.toggle('zoomed',(!!zc&&mode==='travel')||v.altitude<.12);
+ fig.classList.toggle('zoomed',(!!zc&&mode==='travel')||v.altitude<(mode==='food'?.03:.12));
 }
 function setStage(k){
  stage=k;for(const b of document.querySelectorAll('.zbar button'))b.setAttribute('aria-pressed',b.dataset.stage===k);

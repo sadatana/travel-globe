@@ -1,66 +1,341 @@
 [
-  {
-    "id": "hakone",
-    "name": "箱根・芦ノ湖",
-    "name_en": "Lake Ashi, Hakone",
-    "country": "日本",
-    "country_en": "Japan",
-    "lat": 35.2042,
-    "lng": 139.0247,
-    "date": "2026-12",
-    "text": "芦ノ湖のまわりを歩いた旅。湖の向こうに富士山がくっきり見えて、宿では夕暮れの水盤をぼんやり眺めて過ごしました。",
-    "text_en": "A walk around Lake Ashi. Mt. Fuji stood out clearly across the lake, and at the inn I spent the evening gazing at the dusk reflected in the water basin.",
-    "photos": [
-      {
-        "src": "photos/hakone-1.jpg",
-        "caption": "芦ノ湖の向こうに富士山",
-        "caption_en": "Mt. Fuji across Lake Ashi"
-      },
-      {
-        "src": "photos/hakone-2.jpg",
-        "caption": "船から見た湖上の鳥居",
-        "caption_en": "The torii gate on the lake, seen from the boat"
-      },
-      {
-        "src": "photos/hakone-3.jpg",
-        "caption": "杉並木の参道",
-        "caption_en": "The cedar-lined approach to the shrine"
-      },
-      {
-        "src": "photos/hakone-4.jpg",
-        "caption": "赤い橋の下から湖をのぞく",
-        "caption_en": "Looking out at the lake from under a red bridge"
-      },
-      {
-        "src": "photos/hakone-5.jpg",
-        "caption": "宿の入口ののれん",
-        "caption_en": "The noren curtain at the inn entrance"
-      },
-      {
-        "src": "photos/hakone-6.jpg",
-        "caption": "部屋の窓から見た朝の湖",
-        "caption_en": "Morning on the lake from our room window"
-      },
-      {
-        "src": "photos/hakone-7.jpg",
-        "caption": "水盤に映る夕暮れの山",
-        "caption_en": "Dusk mountains reflected in the water basin"
-      },
-      {
-        "src": "photos/hakone-8.jpg",
-        "caption": "夕暮れのテラスでひと息",
-        "caption_en": "A breather on the terrace at sunset"
-      },
-      {
-        "src": "photos/hakone-9.jpg",
-        "caption": "紅葉の山と水盤",
-        "caption_en": "Autumn mountains and the water basin"
-      },
-      {
-        "src": "photos/hakone-10.jpg",
-        "caption": "お昼は天丼",
-        "caption_en": "Tendon (tempura rice bowl) for lunch"
-      }
-    ]
-  }
+ {
+  "id": "hakone",
+  "name": "箱根・芦ノ湖",
+  "name_en": "Lake Ashi, Hakone",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.2042,
+  "lng": 139.0247,
+  "date": "2026-12",
+  "text": "芦ノ湖のまわりを歩いた旅。湖の向こうに富士山がくっきり見えて、宿では夕暮れの水盤をぼんやり眺めて過ごしました。",
+  "text_en": "A walk around Lake Ashi. Mt. Fuji stood out clearly across the lake, and at the inn I spent the evening gazing at the dusk reflected in the water basin.",
+  "photos": [
+   {
+    "src": "photos/hakone-1.jpg",
+    "caption": "芦ノ湖の向こうに富士山",
+    "caption_en": "Mt. Fuji across Lake Ashi"
+   },
+   {
+    "src": "photos/hakone-2.jpg",
+    "caption": "船から見た湖上の鳥居",
+    "caption_en": "The torii gate on the lake, seen from the boat"
+   },
+   {
+    "src": "photos/hakone-3.jpg",
+    "caption": "杉並木の参道",
+    "caption_en": "The cedar-lined approach to the shrine"
+   },
+   {
+    "src": "photos/hakone-4.jpg",
+    "caption": "赤い橋の下から湖をのぞく",
+    "caption_en": "Looking out at the lake from under a red bridge"
+   },
+   {
+    "src": "photos/hakone-5.jpg",
+    "caption": "宿の入口ののれん",
+    "caption_en": "The noren curtain at the inn entrance"
+   },
+   {
+    "src": "photos/hakone-6.jpg",
+    "caption": "部屋の窓から見た朝の湖",
+    "caption_en": "Morning on the lake from our room window"
+   },
+   {
+    "src": "photos/hakone-7.jpg",
+    "caption": "水盤に映る夕暮れの山",
+    "caption_en": "Dusk mountains reflected in the water basin"
+   },
+   {
+    "src": "photos/hakone-8.jpg",
+    "caption": "夕暮れのテラスでひと息",
+    "caption_en": "A breather on the terrace at sunset"
+   },
+   {
+    "src": "photos/hakone-9.jpg",
+    "caption": "紅葉の山と水盤",
+    "caption_en": "Autumn mountains and the water basin"
+   },
+   {
+    "src": "photos/hakone-10.jpg",
+    "caption": "お昼は天丼",
+    "caption_en": "Tendon (tempura rice bowl) for lunch"
+   }
+  ]
+ },
+ {
+  "id": "kyoto-2025-12",
+  "name": "京都",
+  "name_en": "Kyoto",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.0037,
+  "lng": 135.7788,
+  "date": "2025-12",
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/kyoto-2025-12-1.jpg",
+    "caption": "清水寺の舞台",
+    "caption_en": "The stage of Kiyomizu-dera"
+   },
+   {
+    "src": "photos/kyoto-2025-12-2.jpg",
+    "caption": "清水寺のおみくじは大吉",
+    "caption_en": "A “great blessing” fortune at Kiyomizu-dera"
+   },
+   {
+    "src": "photos/kyoto-2025-12-3.jpg",
+    "caption": "知恩院の三門",
+    "caption_en": "The Sanmon gate of Chion-in"
+   },
+   {
+    "src": "photos/kyoto-2025-12-4.jpg",
+    "caption": "南禅寺の三門へ続く参道",
+    "caption_en": "The path to Nanzen-ji’s Sanmon gate"
+   },
+   {
+    "src": "photos/kyoto-2025-12-5.jpg",
+    "caption": "冬晴れの鴨川",
+    "caption_en": "The Kamo River on a clear winter day"
+   },
+   {
+    "src": "photos/kyoto-2025-12-6.jpg",
+    "caption": "お寺の大黒さま",
+    "caption_en": "A Daikoku statue at a temple"
+   },
+   {
+    "src": "photos/kyoto-2025-12-7.jpg",
+    "caption": "門の向こうの金色の輪",
+    "caption_en": "A golden ring framed by the gate"
+   },
+   {
+    "src": "photos/kyoto-2025-12-8.jpg",
+    "caption": "チームラボのランプの森",
+    "caption_en": "teamLab’s forest of lamps"
+   },
+   {
+    "src": "photos/kyoto-2025-12-9.jpg",
+    "caption": "光る卵が並ぶ部屋",
+    "caption_en": "A room of glowing eggs"
+   }
+  ]
+ },
+ {
+  "id": "hakkeijima-2025-12",
+  "name": "横浜・八景島シーパラダイス",
+  "name_en": "Hakkeijima Sea Paradise, Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.3376,
+  "lng": 139.643,
+  "date": "2025-12",
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/hakkeijima-2025-12-1.jpg",
+    "caption": "頭の上を泳ぐイルカ",
+    "caption_en": "Dolphins swimming overhead"
+   },
+   {
+    "src": "photos/hakkeijima-2025-12-2.jpg",
+    "caption": "顔を出したベルーガ",
+    "caption_en": "A beluga coming up for air"
+   },
+   {
+    "src": "photos/hakkeijima-2025-12-3.jpg",
+    "caption": "水に飛び込むホッキョクグマ",
+    "caption_en": "A polar bear diving in"
+   },
+   {
+    "src": "photos/hakkeijima-2025-12-4.jpg",
+    "caption": "岩にもたれてくつろぐホッキョクグマ",
+    "caption_en": "A polar bear lounging on a rock"
+   },
+   {
+    "src": "photos/hakkeijima-2025-12-5.jpg",
+    "caption": "大きな牙のセイウチ",
+    "caption_en": "A walrus with big tusks"
+   },
+   {
+    "src": "photos/hakkeijima-2025-12-6.jpg",
+    "caption": "ウミガメと熱帯の魚たち",
+    "caption_en": "A sea turtle among tropical fish"
+   },
+   {
+    "src": "photos/hakkeijima-2025-12-7.jpg",
+    "caption": "ガラス越しにウミガメのアップ",
+    "caption_en": "A sea turtle up close through the glass"
+   }
+  ]
+ },
+ {
+  "id": "pokepark-2026-03",
+  "name": "ポケパーク カントー",
+  "name_en": "PokéPark KANTO",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.625,
+  "lng": 139.518,
+  "date": "2026-03",
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/pokepark-2026-03-1.jpg",
+    "caption": "夕方の入口のモニュメント",
+    "caption_en": "The entrance monument at dusk"
+   },
+   {
+    "src": "photos/pokepark-2026-03-2.jpg",
+    "caption": "カヤツリタウンの看板",
+    "caption_en": "The Sedge Town sign"
+   },
+   {
+    "src": "photos/pokepark-2026-03-3.jpg",
+    "caption": "青い屋根のお店に行列",
+    "caption_en": "A queue at the blue-roofed shop"
+   },
+   {
+    "src": "photos/pokepark-2026-03-4.jpg",
+    "caption": "カビゴンに会えた",
+    "caption_en": "Meeting Snorlax"
+   },
+   {
+    "src": "photos/pokepark-2026-03-5.jpg",
+    "caption": "ケーキの前のヤドン",
+    "caption_en": "Slowpoke by the giant cake"
+   },
+   {
+    "src": "photos/pokepark-2026-03-6.jpg",
+    "caption": "銀色に光る巨大なハガネール",
+    "caption_en": "A huge shining Steelix"
+   },
+   {
+    "src": "photos/pokepark-2026-03-7.jpg",
+    "caption": "大迫力のギャラドス",
+    "caption_en": "A dramatic Gyarados"
+   },
+   {
+    "src": "photos/pokepark-2026-03-8.jpg",
+    "caption": "植え込みのリザード",
+    "caption_en": "Charmeleon in the flowerbed"
+   },
+   {
+    "src": "photos/pokepark-2026-03-9.jpg",
+    "caption": "土から顔を出すイシツブテ",
+    "caption_en": "Geodude peeking out of the ground"
+   },
+   {
+    "src": "photos/pokepark-2026-03-10.jpg",
+    "caption": "森の中にピカチュウがたくさん",
+    "caption_en": "Lots of Pikachu in the woods"
+   }
+  ]
+ },
+ {
+  "id": "kanazawa-2026-05",
+  "name": "石川・金沢",
+  "name_en": "Kanazawa, Ishikawa",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 36.5613,
+  "lng": 136.6562,
+  "date": "2026-05",
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/kanazawa-2026-05-1.jpg",
+    "caption": "金沢駅の鼓門",
+    "caption_en": "The Tsuzumi Gate at Kanazawa Station"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-2.jpg",
+    "caption": "新緑の玉泉院丸庭園",
+    "caption_en": "Gyokusen’inmaru Garden in fresh green"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-3.jpg",
+    "caption": "金沢城の窓から見下ろした門",
+    "caption_en": "Looking down on a gate from Kanazawa Castle"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-4.jpg",
+    "caption": "尾山神社の神門",
+    "caption_en": "The Shinmon gate of Oyama Shrine"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-5.jpg",
+    "caption": "尾山神社の拝殿",
+    "caption_en": "The main hall of Oyama Shrine"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-6.jpg",
+    "caption": "前田利家公の像",
+    "caption_en": "Statue of Maeda Toshiie"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-7.jpg",
+    "caption": "木々が映る池",
+    "caption_en": "Trees reflected in the pond"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-8.jpg",
+    "caption": "苔むした神社の境内",
+    "caption_en": "A moss-covered shrine ground"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-9.jpg",
+    "caption": "苔の上の石碑",
+    "caption_en": "A stone monument on the moss"
+   }
+  ]
+ },
+ {
+  "id": "disneysea-2026-08",
+  "name": "東京ディズニーシー",
+  "name_en": "Tokyo DisneySea",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.6267,
+  "lng": 139.8851,
+  "date": "2026-08",
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/disneysea-2026-08-1.jpg",
+    "caption": "アナとエルサのフローズンキングダムのお城",
+    "caption_en": "The castle in Frozen Kingdom"
+   },
+   {
+    "src": "photos/disneysea-2026-08-2.jpg",
+    "caption": "ラプンツェルの塔",
+    "caption_en": "Rapunzel’s tower"
+   },
+   {
+    "src": "photos/disneysea-2026-08-3.jpg",
+    "caption": "ラプンツェルのランタンの灯り",
+    "caption_en": "Rapunzel’s floating lanterns"
+   },
+   {
+    "src": "photos/disneysea-2026-08-4.jpg",
+    "caption": "夕方のメディテレーニアンハーバー",
+    "caption_en": "The harbour in the evening"
+   },
+   {
+    "src": "photos/disneysea-2026-08-5.jpg",
+    "caption": "夜のトイ・ストーリー・マニア!",
+    "caption_en": "Toy Story Mania! at night"
+   },
+   {
+    "src": "photos/disneysea-2026-08-6.jpg",
+    "caption": "2人のスコア",
+    "caption_en": "Our two scores"
+   },
+   {
+    "src": "photos/disneysea-2026-08-7.jpg",
+    "caption": "今日のベストスコア",
+    "caption_en": "Today’s best score"
+   }
+  ]
+ }
 ]

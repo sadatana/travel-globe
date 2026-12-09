@@ -543,5 +543,161 @@
     "caption_en": "Players in a huddle"
    }
   ]
+ },
+ {
+  "id": "20251014-brazil",
+  "date": "2025-10-14",
+  "competition": "キリンチャレンジカップ2025",
+  "competition_en": "Kirin Challenge Cup 2025",
+  "home": "日本",
+  "home_en": "Japan",
+  "away": "ブラジル",
+  "away_en": "Brazil",
+  "score": "3 - 2",
+  "stadium": "味の素スタジアム(東京スタジアム)",
+  "stadium_en": "Ajinomoto Stadium (Tokyo Stadium)",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.6641,
+  "lng": 139.5272,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20251014-brazil-1.jpg",
+    "caption": "キックオフ前のセレモニー",
+    "caption_en": "Pre-match ceremony"
+   },
+   {
+    "src": "photos/match-20251014-brazil-2.jpg",
+    "caption": "ブラジルのウォーミングアップ",
+    "caption_en": "Brazil warming up"
+   },
+   {
+    "src": "photos/match-20251014-brazil-3.jpg",
+    "caption": "円陣を組むブラジル",
+    "caption_en": "Brazil in a huddle"
+   },
+   {
+    "src": "photos/match-20251014-brazil-4.jpg",
+    "caption": "ビジョンに鈴木彩艶",
+    "caption_en": "Zion Suzuki on the big screen"
+   },
+   {
+    "src": "photos/match-20251014-brazil-5.jpg",
+    "caption": "試合中の攻防",
+    "caption_en": "Action on the pitch"
+   },
+   {
+    "src": "photos/match-20251014-brazil-6.jpg",
+    "caption": "ゴール前のキーパー",
+    "caption_en": "The keeper in his box"
+   },
+   {
+    "src": "photos/match-20251014-brazil-7.jpg",
+    "caption": "0-2から逆転して3-2",
+    "caption_en": "Came back from 0-2 to win 3-2"
+   }
+  ]
+ },
+ {
+  "id": "20260531-iceland",
+  "date": "2026-05-31",
+  "competition": "キリンチャレンジカップ2026",
+  "competition_en": "Kirin Challenge Cup 2026",
+  "home": "日本",
+  "home_en": "Japan",
+  "away": "アイスランド",
+  "away_en": "Iceland",
+  "score": "1 - 0",
+  "stadium": "MUFGスタジアム(国立競技場)",
+  "stadium_en": "MUFG Stadium (Japan National Stadium)",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.6778,
+  "lng": 139.7145,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20260531-iceland-1.jpg",
+    "caption": "キリンチャレンジカップ2026 の国立",
+    "caption_en": "The National Stadium for the Kirin Challenge Cup 2026"
+   },
+   {
+    "src": "photos/match-20260531-iceland-2.jpg",
+    "caption": "キックオフ前の明るいピッチ",
+    "caption_en": "The pitch in daylight before kick-off"
+   },
+   {
+    "src": "photos/match-20260531-iceland-3.jpg",
+    "caption": "夕焼けのスタジアム",
+    "caption_en": "Sunset over the stadium"
+   },
+   {
+    "src": "photos/match-20260531-iceland-4.jpg",
+    "caption": "ライトアップの演出",
+    "caption_en": "The light show"
+   },
+   {
+    "src": "photos/match-20260531-iceland-5.jpg",
+    "caption": "ビジョンに鈴木彩艶",
+    "caption_en": "Zion Suzuki on the big screen"
+   },
+   {
+    "src": "photos/match-20260531-iceland-6.jpg",
+    "caption": "ゴール前の鈴木彩艶",
+    "caption_en": "Zion Suzuki in goal"
+   },
+   {
+    "src": "photos/match-20260531-iceland-7.jpg",
+    "caption": "試合後の場内一周",
+    "caption_en": "Lap of thanks after the match"
+   }
+  ]
+ },
+ {
+  "id": "20261001-ecuador",
+  "date": "2026-10-01",
+  "competition": "キリンカップサッカー2026",
+  "competition_en": "Kirin Cup Soccer 2026",
+  "home": "日本",
+  "home_en": "Japan",
+  "away": "エクアドル",
+  "away_en": "Ecuador",
+  "score": "0 - 0",
+  "stadium": "日産スタジアム",
+  "stadium_en": "Nissan Stadium",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.51,
+  "lng": 139.6063,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20261001-ecuador-1.jpg",
+    "caption": "両チームの整列",
+    "caption_en": "Both teams line up"
+   },
+   {
+    "src": "photos/match-20261001-ecuador-2.jpg",
+    "caption": "青いライトに包まれたスタジアム",
+    "caption_en": "The stadium lit up in blue"
+   },
+   {
+    "src": "photos/match-20261001-ecuador-3.jpg",
+    "caption": "試合中のピッチ",
+    "caption_en": "On the pitch during the match"
+   },
+   {
+    "src": "photos/match-20261001-ecuador-4.jpg",
+    "caption": "ゴール前の鈴木彩艶",
+    "caption_en": "Zion Suzuki in goal"
+   },
+   {
+    "src": "photos/match-20261001-ecuador-5.jpg",
+    "caption": "SAMURAI BLUE のチームバス",
+    "caption_en": "The SAMURAI BLUE team bus"
+   }
+  ],
+  "pk": "5-4"
  }
 ]

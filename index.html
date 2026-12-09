@@ -17,7 +17,8 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;font-feature-settings:"palt";letter-spacing:.02em;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{word-break:auto-phrase;letter-spacing:.01em}
 a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
@@ -34,8 +35,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .top nav a{text-decoration:none;opacity:.85;padding:10px 0}.top nav a:hover{opacity:1;text-decoration:underline}
 .hero{position:relative;background:var(--space);color:#eceef4;min-height:min(92vh,900px);overflow:hidden}
 .stars{position:absolute;inset:0;width:100%;height:100%}
-.intro{position:absolute;z-index:3;left:max(4vw,16px);top:96px;max-width:330px}
-h1{font-size:clamp(32px,4vw,48px);line-height:1.15;margin:0 0 14px;text-wrap:balance;font-weight:700}
+.intro{position:absolute;z-index:3;left:max(4vw,16px);top:96px;max-width:380px}
+h1{font-size:clamp(30px,3.4vw,44px);line-height:1.25;margin:0 0 14px;text-wrap:balance;font-weight:700}
 .intro p{margin:0 0 18px;color:#c3c8d6}
 .stats{display:flex;gap:26px;margin:0 0 16px}
 .stats div{font-size:13px;color:#a5abba}.stats strong{display:block;font-size:32px;line-height:1.1;color:#fff}
@@ -54,11 +55,13 @@ h1{font-size:clamp(32px,4vw,48px);line-height:1.15;margin:0 0 14px;text-wrap:bal
 .pin .dot{position:absolute;inset:4px;border-radius:50%;background:var(--been);border:2.5px solid #fff;box-shadow:0 0 10px var(--been)}
 .pin .ring{position:absolute;inset:4px;border-radius:50%;border:2px solid var(--been);animation:pulse 2.4s ease-out infinite}
 .pin .lab{position:absolute;left:24px;top:50%;transform:translateY(-50%);white-space:nowrap;font-size:13px;font-weight:700;color:#fff;text-shadow:0 0 4px #000,0 0 8px #000;opacity:0;transition:opacity .2s;pointer-events:none}
+.pin.left .lab{left:auto;right:24px}
 .pin:hover .lab,.pin:focus-visible .lab,.pin.on .lab{opacity:1}
 .pin.on .dot{background:#fff;border-color:var(--been);border-width:4px}
 @keyframes pulse{from{transform:scale(1);opacity:.9}to{transform:scale(2.6);opacity:0}}
 .zbar{position:absolute;z-index:4;right:max(4vw,16px);bottom:14px;display:none;gap:2px;padding:3px;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:rgba(16,22,43,.8)}
-.soccer .zbar,.food .zbar{display:flex}
+.zbar{display:flex}
+body:not(.soccer):not(.food) .zbar [data-stage=close]{display:none}
 .zbar button{min-height:40px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:#eceef4;font-size:14px;font-weight:700}
 .zbar button[aria-pressed=true]{background:var(--acc);color:#10162b}
 .tcredit{position:absolute;z-index:3;right:max(4vw,16px);bottom:66px;margin:0;font-size:11px;color:#c3c8d6;text-shadow:0 0 3px #000;display:none}
@@ -102,7 +105,12 @@ footer{padding:26px max(5vw,16px);font-size:13px;color:var(--mute);border-top:1p
 @media(max-width:900px){
  .cbar{top:12px}
  .hero{min-height:0;display:flex;flex-direction:column}
- .top{position:relative;background:var(--space)}
+ .top{position:relative;background:var(--space);gap:10px 12px;padding:12px 16px}
+ .top nav{display:none}
+ .top .right{display:contents}
+ .top .lang{order:1}
+ .top .mode{order:2;width:100%;justify-content:space-between}
+ .mode button{flex:1}
  .intro{position:relative;top:auto;left:auto;max-width:none;padding:8px max(4vw,16px) 0}
  .fig{position:relative;height:min(100vw,560px)}
  .zbar{bottom:10px;right:10px}.tcredit{bottom:62px;right:12px}
@@ -288,7 +296,9 @@ const meta=p=>(isMatch(p)?[L(p,'competition'),L(p,'stadium'),fmtDate(p.date)]:is
 const hashOf=p=>isMatch(p)?'match-'+p.id:isFood(p)?'food-'+p.id:p.id;
 const modeHash=m=>m==='travel'?'':m;
 
-function labelPin(g){if(!g._el)return;const p=g.items[0];g._el.setAttribute('aria-label',`${pinName(p)}(${L(p,'country')})`);g._el.querySelector('.lab').textContent=pinName(p)}
+function labelPin(g){if(!g._el)return;const p=g.items[0];g._el.setAttribute('aria-label',`${pinName(p)}(${L(p,'country')})`);g._el.querySelector('.lab').textContent=pinName(p);
+ // すぐ東どなりに別のピンがあるときは、名前が重ならないように左側に出す
+ g._el.classList.toggle('left',mode==='travel'&&pins[mode].some(o=>o!==g&&o.lng>g.lng&&o.lng-g.lng<.7&&Math.abs(o.lat-g.lat)<.2))}
 function repaint(){if(world)world.polygonCapColor(world.polygonCapColor()).polygonSideColor(world.polygonSideColor()).polygonStrokeColor(world.polygonStrokeColor()).polygonAltitude(world.polygonAltitude())}
 function scheduleResume(){clearTimeout(resumeT);if(reduce||!world)return;resumeT=setTimeout(()=>{if(cur<0&&!zc&&stage==='earth')world.controls().autoRotate=true},3000)}
 // 近づいたら国土地理院の航空写真タイルに切り替える(遠いときは同梱の衛星画像)

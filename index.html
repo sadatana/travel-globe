@@ -401,8 +401,10 @@ function scheduleResume(){clearTimeout(resumeT);if(reduce||!world)return;resumeT
 // 近づいたら国土地理院の航空写真タイルに切り替える(遠いときは同梱の衛星画像)
 const GSI=(x,y,l)=>`https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/${l}/${x}/${y}.jpg`;
 let tiles=false,stage='earth';
+// 航空写真が読めない環境(通信の制限や障害)では切り替えず、同梱の衛星画像のままにする(地球が真っ黒になるのを防ぐ)
+let tileOK=null;{const im=new Image();im.onload=()=>{tileOK=true;if(world)onZoom(world.pointOfView())};im.onerror=()=>{tileOK=false};im.src=GSI(29,12,5)}
 function onZoom(v){
- const near=v.altitude<.3;
+ const near=v.altitude<.3&&tileOK===true;
  if(near!==tiles){tiles=near;world.globeTileEngineUrl(near?GSI:null).polygonsData(near?[]:been[mode]);fig.closest('.hero').classList.toggle('tiles',near)}
  fig.classList.toggle('zoomed',(!!zc&&mode==='travel')||v.altitude<(mode==='food'?.03:.12));
 }

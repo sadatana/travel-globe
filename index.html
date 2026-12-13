@@ -4,6 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>旅の地球儀</title>
+<script>
+// オープニング(宇宙から地球儀へ近づく)を出すときは、文字がちらつかないよう最初から隠しておく。
+// 場所への直接リンク(#kyoto など)と「動きを減らす」設定のときは出さない。8秒たっても始まらなければ必ず表示に戻す。
+(function(){var d=document.documentElement;
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches||!/^#?(soccer|food)?$/.test(location.hash))return;
+ d.classList.add('intro-on');
+ setTimeout(function(){if(!d.classList.contains('intro-run')&&!d.classList.contains('intro-done'))d.classList.remove('intro-on')},8000);
+})();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
@@ -117,6 +126,21 @@ footer{padding:26px max(5vw,16px);font-size:13px;color:var(--mute);border-top:1p
  .hint{position:relative;left:auto;bottom:auto;padding:0 max(4vw,16px) 18px}
  .sheet{position:fixed;top:auto;left:0;right:0;bottom:0;width:auto;max-height:78vh;border-radius:18px 18px 0 0;transform:translateY(40px)}
 }
+/* オープニング: 星が流れる中を遠くから地球儀へ近づき、着いたら文字とピンが現れる */
+.warp{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0;transition:opacity .9s}
+.intro-on .warp{opacity:1}
+.stars{transition:opacity 1s}
+.intro-on .stars{opacity:0}
+.top>*,.top .right>*,.intro,.hint,.zbar{transition:opacity .9s ease,transform .9s ease}
+.intro{transition-delay:.15s}.hint,.zbar{transition-delay:.3s}
+.intro-on .top>*,.intro-on .top .right>*,.intro-on .intro,.intro-on .hint,.intro-on .zbar{opacity:0;pointer-events:none}
+.intro-on .intro{transform:translateY(14px)}
+.intro-on .pin{visibility:hidden}
+.intro-done .pin .dot{animation:pop .6s .2s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+.skip{position:absolute;z-index:7;right:max(4vw,16px);bottom:16px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(16,22,43,.55);color:#eceef4;font-size:14px;opacity:0;pointer-events:none;transition:opacity .4s}
+.intro-on .skip{opacity:1;pointer-events:auto}
+.skip:hover{border-color:var(--acc)}
 @media(prefers-reduced-motion:reduce){.pin .ring{animation:none;opacity:0}.sheet,.card{transition:none}}
 </style>
 </head>
@@ -132,6 +156,7 @@ footer{padding:26px max(5vw,16px);font-size:13px;color:var(--mute);border-top:1p
 
 <section class="hero" aria-label="地球儀" data-i18n-aria="globeSec">
  <svg class="stars" id="stars" aria-hidden="true"></svg>
+ <canvas class="warp" id="warp" aria-hidden="true"></canvas>
  <div class="intro">
   <h1 data-i18n="h1">行った場所を、地球儀で。</h1>
   <p data-i18n="intro">光っているピンを押すと、その場所の写真と思い出が開きます。地球儀はドラッグで回せます。</p>
@@ -145,6 +170,7 @@ footer{padding:26px max(5vw,16px);font-size:13px;color:var(--mute);border-top:1p
   <div id="globe" role="img" data-i18n-aria="globeAria" aria-label="回転する地球儀。行った場所にピンが立っています"></div>
  </div>
  <p class="hint" data-i18n="hint">ドラッグで回転 ・ 色のついた国を押すと拡大 ・ ピンを押すと詳細</p>
+ <button type="button" class="skip" id="skip" data-i18n="skip">スキップ</button>
 
  <aside class="sheet" id="sheet" aria-label="場所の詳細" data-i18n-aria="sheet" aria-hidden="true">
   <button class="ib x" id="close" data-i18n-aria="close" aria-label="閉じる">✕</button>
@@ -203,7 +229,7 @@ const T={
   s_hint:'ドラッグで回転 ・ 色のついた国を押すと拡大 ・ ピンを押すと試合の詳細',s_sheet:'試合の詳細',
   s_prevPlace:'← 前の試合',s_nextPlace:'次の試合 →',s_lead:'新しい順に並んでいます。押すと地球儀がそのスタジアムまで回ります。',
   s_nIn:n=>n+'試合:',also:'このスタジアムで観たほかの試合',none:'まだありません。',
-  modeFood:'食べ物',
+  modeFood:'食べ物',skip:'スキップ',
   // 食べ物表示のときは f_ 付きの文言が優先される
   f_navPlaces:'行ったお店',f_h1:'食べた味を、地球儀で。',f_intro:'黄色のピンは行ったお店です。押すと、食べたものと写真、ひと言が開きます。',
   f_units:(a,b)=>['軒','か国'],f_globeAria:'回転する地球儀。行った飲食店にピンが立っています',
@@ -226,7 +252,7 @@ const T={
   s_hint:'Drag to spin · Tap a coloured country to zoom in · Tap a pin for the match',s_sheet:'Match details',
   s_prevPlace:'← Previous match',s_nextPlace:'Next match →',s_lead:'Newest first. Tap one to spin the globe to the stadium.',
   s_nIn:n=>n+(n===1?' match: ':' matches: '),also:'Other matches I saw at this stadium',none:'Nothing here yet.',
-  modeFood:'Food',
+  modeFood:'Food',skip:'Skip',
   f_navPlaces:'Restaurants',f_h1:'Places I’ve eaten, on a globe.',f_intro:'Yellow pins are restaurants. Tap one to see what I ate, with photos and a few words.',
   f_units:(a,b)=>[a===1?'restaurant':'restaurants',b===1?'country':'countries'],f_globeAria:'A spinning globe with pins on restaurants I’ve visited',
   f_hint:'Drag to spin · Tap a coloured country to zoom in · Tap a pin for the restaurant',f_sheet:'Restaurant details',
@@ -250,6 +276,69 @@ function applyLang(){
  for(const m of ['soccer','food'])document.body.classList.toggle(m,mode===m);
 }
 const FAR=2.3,MS=reduce?0:1200;
+// ---- オープニング: 宇宙の遠くから地球儀へ近づく(約3.4秒) ----
+// <head> の小さなスクリプトが出すかどうかを決めている(intro-on)。押す・キー・ホイール・スクロールでいつでも終わる。
+const root=document.documentElement;
+const INTRO=root.classList.contains('intro-on');
+if(INTRO)root.classList.add('intro-run');
+const IN={from:{lat:6,lng:-15,altitude:40},to:{lat:30,lng:135,altitude:FAR},ms:3400};
+const ease=p=>p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;      // ゆっくり出て、ゆっくり着く
+const easeV=p=>p<.5?12*p*p:3*Math.pow(-2*p+2,2);        // その速さ(星の流れる速さに使う)
+let introState=INTRO?'wait':'off',introT=0;
+// 星が奥から手前へ流れる層。カメラが速く動くほど長い線になる
+const warp=(()=>{
+ const cv=$('warp');if(!INTRO||!cv||!cv.getContext)return {speed:()=>0,stop(){}};
+ const ctx=cv.getContext('2d'),hero=cv.parentElement,S=[];let w=0,h=0,raf=0,last=0,v=.03,alive=true;
+ const put=(s,back)=>{s.x=Math.random()*2-1;s.y=Math.random()*2-1;s.z=back?1:Math.random()*.9+.1};
+ for(let i=0;i<(innerWidth<700?160:280);i++){const s={};put(s,false);S.push(s)}
+ const frame=now=>{
+  const dt=Math.min(.05,(now-(last||now))/1000);last=now;
+  const W=cv.clientWidth,H=cv.clientHeight,dpr=Math.min(2,devicePixelRatio||1);
+  if(W!==w||H!==h){w=W;h=H;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
+  ctx.clearRect(0,0,w,h);
+  const hr=hero.getBoundingClientRect(),fr=fig.getBoundingClientRect();
+  const cx=fr.left-hr.left+fr.width/2,cy=fr.top-hr.top+fr.height/2,f=Math.max(w,h)*.6;
+  ctx.lineCap='round';
+  for(const s of S){
+   s.z-=v*dt;
+   const x=cx+s.x/s.z*f,y=cy+s.y/s.z*f;
+   if(s.z<=.04||x<-40||x>w+40||y<-40||y>h+40){put(s,true);continue}
+   const zt=Math.min(1,s.z+v*.07),a=Math.min(1,(1-s.z)*1.4);
+   ctx.strokeStyle=`rgba(255,255,255,${a.toFixed(3)})`;ctx.lineWidth=Math.max(.7,(1-s.z)*2.2);
+   ctx.beginPath();ctx.moveTo(cx+s.x/zt*f,cy+s.y/zt*f);ctx.lineTo(x+.01,y);ctx.stroke();
+  }
+  if(alive)raf=requestAnimationFrame(frame);
+ };
+ raf=requestAnimationFrame(frame);
+ return {speed(n){v=n},stop(){setTimeout(()=>{alive=false;cancelAnimationFrame(raf);ctx.clearRect(0,0,w,h)},1000)}};
+})();
+function introStart(){
+ if(introState!=='wait'||!world)return;
+ introState='run';const t0=performance.now();
+ const step=now=>{
+  if(introState!=='run')return;
+  const p=Math.min(1,(now-t0)/IN.ms),e=ease(p),a=IN.from,b=IN.to;
+  world.pointOfView({lat:a.lat+(b.lat-a.lat)*e,lng:a.lng+(b.lng-a.lng)*e,altitude:a.altitude*Math.pow(b.altitude/a.altitude,e)});
+  warp.speed(.03+1.1*easeV(p)/1.5);
+  if(p<1)requestAnimationFrame(step);else introEnd(0);
+ };
+ requestAnimationFrame(step);
+}
+// ms: 最後の位置まで何ミリ秒で寄せるか(0ならその場で切り替え)
+function introEnd(ms){
+ if(introState==='off'||introState==='done')return;
+ introState='done';clearTimeout(introT);
+ for(const [k,f] of skipOn)removeEventListener(k,f,true);
+ if(world){world.pointOfView(IN.to,ms);const c=world.controls();c.enabled=true;c.autoRotate=!reduce}
+ root.classList.remove('intro-on','intro-run');root.classList.add('intro-done');
+ warp.speed(.02);warp.stop();
+}
+const skipOn=[['pointerdown',e=>introEnd(e.target.closest&&e.target.closest('#globe')?0:700)],['keydown',()=>introEnd(700)],['wheel',()=>introEnd(700)],['scroll',()=>introEnd(700)]];
+if(INTRO){
+ for(const [k,f] of skipOn)addEventListener(k,f,{capture:true,passive:true});
+ // 地球の画像がなかなか読み込めないときも6秒で始める
+ introT=setTimeout(introStart,6000);
+}
 
 const COL={travel:[255,122,89],soccer:[63,210,139],food:[255,194,61]};
 const rgba=a=>`rgba(${COL[mode].join(',')},${a})`;
@@ -259,7 +348,7 @@ let items=[],cur=-1,zc=null,hover=null,resumeT=0;
 const fig=$('fig'),el=$('globe');
 let world=null;
 try{
- world=new Globe(el,{animateIn:!reduce})
+ world=new Globe(el,{animateIn:!reduce&&!INTRO})
   .globeImageUrl('img/earth-blue-marble.jpg')
   .bumpImageUrl('img/earth-topology.png')
   .backgroundColor('rgba(0,0,0,0)')
@@ -280,13 +369,13 @@ try{
    return b;
   })
   .htmlElementVisibilityModifier((e,v)=>{e.style.opacity=v?1:0;e.style.pointerEvents=v?'auto':'none'})
-  .onGlobeReady(()=>{const l=$('loading');if(l)l.remove()});
- world.pointOfView({lat:30,lng:135,altitude:FAR});
- const c=world.controls();c.autoRotate=!reduce;c.autoRotateSpeed=.35;c.enableZoom=false;c.minDistance=100.4;c.zoomSpeed=.6;
+  .onGlobeReady(()=>{const l=$('loading');if(l)l.remove();introStart()});
+ world.pointOfView(INTRO?IN.from:{lat:30,lng:135,altitude:FAR});
+ const c=world.controls();c.autoRotate=!reduce&&!INTRO;c.enabled=!INTRO;c.autoRotateSpeed=.35;c.enableZoom=false;c.minDistance=100.4;c.zoomSpeed=.6;
  world.onZoom(onZoom);
  c.addEventListener('start',()=>{c.autoRotate=false;clearTimeout(resumeT)});
  c.addEventListener('end',scheduleResume);
-}catch(err){const l=$('loading');l.removeAttribute('data-i18n');l.dataset.i18n='noGL';l.textContent=t('noGL')}
+}catch(err){world=null;introEnd(0);const l=$('loading');l.removeAttribute('data-i18n');l.dataset.i18n='noGL';l.textContent=t('noGL')}
 
 // 表示用の名前など(言語に合わせて毎回作る)
 const isMatch=p=>p.kind==='match',isFood=p=>p.kind==='food';

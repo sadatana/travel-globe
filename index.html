@@ -15,43 +15,43 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=Noto+Sans+JP:wght@100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,200..800&family=Noto+Serif+JP:wght@200..900&display=swap" rel="stylesheet">
 <style>
 /* VOICE: 旅の手帳。あたたかく、静かで、写真が主役。
    IDEA: 宇宙に浮かぶ自分だけの地球儀。行った国だけ色がつき、ピンが灯る。
    PICTURE: 画面の大半を占める、ゆっくり回る地球儀。星空の上に浮かぶ。
-   COLOUR and TYPE: 夜空 #10162b、海 #2563a8、陸 #efe2c4、行った国とピンはコーラル #ff7a59。可変フォント(太さを自由に変えられる書体)。見出しと数字は Outfit の細字、本文は Inter + Noto Sans JP。オープニングの終わりに見出しが細字からふわっと太る。
+   COLOUR and TYPE: 夜空 #10162b、海 #2563a8、陸 #efe2c4、行った国とピンはコーラル #ff7a59。可変フォント(太さを自由に変えられる書体)。セリフ体: 欧文は Newsreader、和文は Noto Serif JP(明朝)。オープニングの終わりに見出しが細字からふわっと太る。
    LAYOUT: 1画面目は星空いっぱいの地球儀、左上に小さな見出し、右に開く写真パネル。下に場所の一覧。 */
 :root{color-scheme:light dark;--bg:light-dark(#f7f6f3,#0c1020);--ink:light-dark(#1b1d24,#eceef4);--mute:light-dark(#5c606b,#a5abba);--card:light-dark(#ffffff,#161b2e);--line:light-dark(#e3e1dc,#262c44);--space:#10162b;--ocean:#2563a8;--land:#efe2c4;--been:#ff7a59;--acc:#ff7a59}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Inter","Noto Sans JP","Hiragino Sans",system-ui,sans-serif;font-feature-settings:"palt";font-optical-sizing:auto;font-weight:380;letter-spacing:.03em;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Newsreader","Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;font-feature-settings:"palt";font-optical-sizing:auto;font-weight:400;letter-spacing:.03em;overflow-x:clip;-webkit-font-smoothing:antialiased}
 html[lang=en] body{letter-spacing:.01em}
-h1,h2,h3{word-break:auto-phrase;letter-spacing:.02em;font-weight:460}
-/* 見出し・サイト名・大きな数字は細めの幾何学的な書体で(日本語は Noto Sans JP の細字) */
-h1,h2,h3,.top b,.stats strong,.score strong{font-family:"Outfit","Noto Sans JP","Hiragino Sans",system-ui,sans-serif}
+h1,h2,h3{word-break:auto-phrase;letter-spacing:.02em;font-weight:500}
+/* 見出し・サイト名・大きな数字もセリフ体で、細めの太さにする */
+h1,h2,h3,.top b,.stats strong,.score strong{font-family:"Newsreader","Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif}
 a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .top{position:absolute;z-index:5;inset:0 0 auto;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding:14px max(4vw,16px);color:#eceef4}
-.top b{font-size:16px;font-weight:520;letter-spacing:.14em}
+.top b{font-size:17px;font-weight:560;letter-spacing:.14em}
 .top nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}
 .lang{display:flex;border:1px solid rgba(255,255,255,.3);border-radius:999px;overflow:hidden}.lang button{min-height:36px;min-width:44px;padding:0 12px;border:0;background:transparent;color:#eceef4;font-size:14px}.lang button[aria-pressed=true]{background:#eceef4;color:#10162b;font-weight:600}.top .right{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px}
-.mode{display:flex;gap:2px;padding:3px;border:1px solid rgba(255,255,255,.3);border-radius:999px;background:rgba(16,22,43,.6)}.mode button{min-height:38px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:#eceef4;font-size:14px;font-weight:480}.mode button[aria-pressed=true]{background:var(--acc);color:#10162b}
+.mode{display:flex;gap:2px;padding:3px;border:1px solid rgba(255,255,255,.3);border-radius:999px;background:rgba(16,22,43,.6)}.mode button{min-height:38px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:#eceef4;font-size:14px;font-weight:500}.mode button[aria-pressed=true]{background:var(--acc);color:#10162b}
 .soccer{--been:#3fd28b;--acc:#3fd28b}
 .food{--been:#ffc23d;--acc:#ffc23d}.food #cPlaces{display:none}
 .dish{margin:10px 0 12px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font-size:14px;color:var(--mute)}.dish strong{display:block;font-size:18px;line-height:1.4;color:var(--ink)}
-.score{display:flex;align-items:center;gap:12px;margin:10px 0 12px;padding:12px 14px;border:1px solid var(--line);border-radius:12px}.score span{flex:1;font-weight:520;font-size:15px;line-height:1.35}.score span:last-child{text-align:end}.score strong small{display:block;margin-top:4px;font-size:13px;letter-spacing:0;text-align:center;color:var(--mute)}.score strong{font-size:32px;font-weight:300;line-height:1;letter-spacing:.04em;white-space:nowrap}
+.score{display:flex;align-items:center;gap:12px;margin:10px 0 12px;padding:12px 14px;border:1px solid var(--line);border-radius:12px}.score span{flex:1;font-weight:560;font-size:15px;line-height:1.35}.score span:last-child{text-align:end}.score strong small{display:block;margin-top:4px;font-size:13px;letter-spacing:0;text-align:center;color:var(--mute)}.score strong{font-size:32px;font-weight:300;line-height:1;letter-spacing:.04em;white-space:nowrap}
 .also{margin:14px 0 0;font-size:14px;color:var(--mute)}.also button{display:block;width:100%;text-align:start;min-height:44px;margin-top:6px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:transparent;font-size:14px}.also button:hover{border-color:var(--acc)}
 .top nav a{text-decoration:none;opacity:.85;padding:10px 0}.top nav a:hover{opacity:1;text-decoration:underline}
 .hero{position:relative;background:var(--space);color:#eceef4;min-height:min(92vh,900px);overflow:hidden}
 .stars{position:absolute;inset:0;width:100%;height:100%}
 .intro{position:absolute;z-index:3;left:max(4vw,16px);top:96px;max-width:380px}
-h1{font-size:clamp(30px,3.6vw,48px);line-height:1.3;margin:0 0 14px;text-wrap:balance;font-weight:260;letter-spacing:.03em}
+h1{font-size:clamp(30px,3.6vw,48px);line-height:1.3;margin:0 0 14px;text-wrap:balance;font-weight:320;letter-spacing:.03em}
 .intro p{margin:0 0 18px;color:#c3c8d6}
 .stats{display:flex;gap:26px;margin:0 0 16px}
-.stats div{font-size:13px;color:#a5abba}.stats strong{display:block;font-size:42px;font-weight:160;line-height:1.05;color:#fff}
+.stats div{font-size:13px;color:#a5abba}.stats strong{display:block;font-size:44px;font-weight:240;line-height:1.05;color:#fff}
 .note{display:inline-block;font-size:13px;background:rgba(255,122,89,.16);color:#ffb7a3;border:1px solid rgba(255,122,89,.45);border-radius:8px;padding:6px 10px;line-height:1.5}
 .fig{position:absolute;inset:0;isolation:isolate}
 #globe{position:absolute;inset:0;cursor:grab}
@@ -66,7 +66,7 @@ h1{font-size:clamp(30px,3.6vw,48px);line-height:1.3;margin:0 0 14px;text-wrap:ba
 .pin{position:relative;width:22px;height:22px;pointer-events:auto;cursor:pointer;border:0;background:none;padding:0}
 .pin .dot{position:absolute;inset:4px;border-radius:50%;background:var(--been);border:2.5px solid #fff;box-shadow:0 0 10px var(--been)}
 .pin .ring{position:absolute;inset:4px;border-radius:50%;border:2px solid var(--been);animation:pulse 2.4s ease-out infinite}
-.pin .lab{position:absolute;left:24px;top:50%;transform:translateY(-50%);white-space:nowrap;font-size:13px;font-weight:580;color:#fff;text-shadow:0 0 4px #000,0 0 8px #000;opacity:0;transition:opacity .2s;pointer-events:none}
+.pin .lab{position:absolute;left:24px;top:50%;transform:translateY(-50%);white-space:nowrap;font-size:13px;font-weight:600;color:#fff;text-shadow:0 0 4px #000,0 0 8px #000;opacity:0;transition:opacity .2s;pointer-events:none}
 .pin.left .lab{left:auto;right:24px}
 .pin:hover .lab,.pin:focus-visible .lab,.pin.on .lab{opacity:1}
 .pin.on .dot{background:#fff;border-color:var(--been);border-width:4px}
@@ -74,7 +74,7 @@ h1{font-size:clamp(30px,3.6vw,48px);line-height:1.3;margin:0 0 14px;text-wrap:ba
 .zbar{position:absolute;z-index:4;right:max(4vw,16px);bottom:14px;display:none;gap:2px;padding:3px;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:rgba(16,22,43,.8)}
 .zbar{display:flex}
 body:not(.soccer):not(.food) .zbar [data-stage=close]{display:none}
-.zbar button{min-height:40px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:#eceef4;font-size:14px;font-weight:480}
+.zbar button{min-height:40px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:#eceef4;font-size:14px;font-weight:500}
 .zbar button[aria-pressed=true]{background:var(--acc);color:#10162b}
 .tcredit{position:absolute;z-index:3;right:max(4vw,16px);bottom:66px;margin:0;font-size:11px;color:#c3c8d6;text-shadow:0 0 3px #000;display:none}
 .tiles .tcredit{display:block}
@@ -102,7 +102,7 @@ body:not(.soccer):not(.food) .zbar [data-stage=close]{display:none}
 .nb button:hover{border-color:var(--acc)}
 .band{padding:clamp(32px,5vw,72px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-.band h2.sec{font-size:clamp(26px,3vw,36px);line-height:1.2;margin:0 0 8px;font-weight:280;letter-spacing:.03em}
+.band h2.sec{font-size:clamp(26px,3vw,36px);line-height:1.2;margin:0 0 8px;font-weight:340;letter-spacing:.03em}
 .lead{color:var(--mute);margin:0 0 26px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:18px}
 .card{display:block;text-align:start;padding:0;border:1px solid var(--line);background:var(--card);border-radius:14px;overflow:hidden;transition:transform .2s,border-color .2s}
@@ -140,9 +140,11 @@ footer{padding:26px max(5vw,16px);font-size:13px;color:var(--mute);border-top:1p
 .intro-on .intro{transform:translateY(14px)}
 /* 可変フォント: オープニングの終わりに見出しと数字が極細から少しずつ太る。ボタンは触れると少し太る */
 h1,.stats strong{transition:font-weight 1.6s ease .2s}
-.intro-on h1,.intro-on .stats strong{font-weight:100}
+.intro-on h1,.intro-on .stats strong{font-weight:200}
 .mode button,.zbar button,.top nav a{transition:font-weight .25s}
-.mode button:hover,.zbar button:hover,.top nav a:hover{font-weight:580}
+/* セリフ体は字が上寄りに見えるので、丸ボタンの文字を少し下げて真ん中にそろえる */
+.mode button,.zbar button,.lang button{padding-top:.22em}
+.mode button:hover,.zbar button:hover,.top nav a:hover{font-weight:620}
 .intro-on .pin{visibility:hidden}
 .intro-done .pin .dot{animation:pop .6s .2s cubic-bezier(.3,1.6,.5,1) both}
 @keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}

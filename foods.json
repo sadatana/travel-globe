@@ -1,5 +1,29 @@
 [
  {
+  "id": "20261210-kokumaro-futakotamagawa",
+  "name": "博多濃麻呂 二子玉川店",
+  "name_en": "Hakata Kokumaro (Futako-Tamagawa)",
+  "dish": "博多豚骨ラーメン",
+  "dish_en": "Hakata tonkotsu ramen",
+  "genre": "ラーメン",
+  "genre_en": "Ramen",
+  "area": "東京・二子玉川",
+  "area_en": "Futako-Tamagawa, Tokyo",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-12-10",
+  "lat": 35.6127,
+  "lng": 139.627,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20261210-kokumaro-futakotamagawa-1.jpg",
+    "caption": "チャーシューと味玉がのった豚骨ラーメン",
+    "caption_en": "Tonkotsu ramen with chashu and a seasoned egg"
+   }
+  ]
+ },
+ {
   "id": "20261207-niboshika",
   "name": "麺処 にぼし香 横浜アソビル店",
   "name_en": "Menya Niboshika (Yokohama Asobuild)",

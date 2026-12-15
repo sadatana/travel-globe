@@ -58,7 +58,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add -A places.json foods.json matches.json inbox-processed.json photos
+          # 写真が無い回は inbox-processed.json がまだ無いので、あるものだけ足す
+          git add -A $(ls -d places.json foods.json matches.json inbox-processed.json photos 2>/dev/null)
           if git diff --cached --quiet; then
             echo "新しい写真はありませんでした"; exit 0
           fi

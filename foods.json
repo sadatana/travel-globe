@@ -120,6 +120,30 @@
   ]
  },
  {
+  "id": "20261108-minato",
+  "name": "店名未設定",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "港区",
+  "area_en": "Minato",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-11-08",
+  "lat": 35.6732,
+  "lng": 139.7237,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20261108-minato-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
   "id": "20261102-minatobashi",
   "name": "中華そば みなと橋 新綱島店",
   "name_en": "Chuka Soba Minatobashi (Shin-Tsunashima)",

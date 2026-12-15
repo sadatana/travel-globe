@@ -1,0 +1,74 @@
+# Googleドライブの受け取りフォルダから写真を取り込み、ピンを追加するプルリクエストを作る。
+# main に入るまでサイトは変わらない(マージすると Cloudflare が公開する)。
+name: 受け取りフォルダから写真を取り込む
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # 1時間ごと
+  workflow_dispatch: {}     # Actions の画面から手動でも動かせる
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: inbox
+  cancel-in-progress: false
+
+env:
+  BRANCH: inbox/auto
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    if: ${{ vars.INBOX_FOLDER_ID != '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 取り込み用のブランチに切り替え
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # まだマージしていない取り込みのプルリクエストがあれば、その続きに足す
+          if [ "$(gh pr view "$BRANCH" --json state -q .state 2>/dev/null)" = "OPEN" ]; then
+            git fetch origin "$BRANCH"
+            git checkout -B "$BRANCH" "origin/$BRANCH"
+            git -c user.name=bot -c user.email=bot@localhost merge --no-edit origin/main \
+              || { git merge --abort; git checkout -B "$BRANCH" origin/main; }
+          else
+            git checkout -B "$BRANCH" origin/main
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 必要なものを入れる
+        run: pip install pillow pillow-heif requests google-api-python-client google-auth
+
+      - name: 写真を取り込む
+        env:
+          GOOGLE_SA_JSON: ${{ secrets.GOOGLE_SA_JSON }}
+          INBOX_FOLDER_ID: ${{ vars.INBOX_FOLDER_ID }}
+        run: python tools/inbox.py
+
+      - name: プルリクエストを作る
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A places.json foods.json matches.json inbox-processed.json photos
+          if git diff --cached --quiet; then
+            echo "新しい写真はありませんでした"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "受け取りフォルダの写真からピンを追加"
+          git push -f origin "$BRANCH"
+          if [ "$(gh pr view "$BRANCH" --json state -q .state 2>/dev/null)" = "OPEN" ]; then
+            gh pr comment "$BRANCH" --body-file inbox-summary.md
+          else
+            gh pr create --head "$BRANCH" --base main \
+              --title "受け取りフォルダの写真からピンを追加" --body-file inbox-summary.md
+          fi

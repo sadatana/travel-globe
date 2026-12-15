@@ -70,3 +70,20 @@
 }
 ```
 英語は `name_en`・`dish_en`・`genre_en`・`area_en`・`country_en`・`text_en`・`caption_en`。食べ物表示だけの文言は辞書 `T` の `f_` 付きのキーに書く。元の写真は Googleドライブ「旅の地球儀 写真/飲食店」にお店ごとのサブフォルダで置く。
+
+## 受け取りフォルダから自動で追加する
+Googleドライブ「旅の地球儀 写真/追加する写真」の中の「旅」「食べ物」「サッカー」に写真を入れると、1時間ごとに GitHub Actions(`.github/workflows/inbox.yml` → `tools/inbox.py`)が取り込み、ピンを足すプルリクエストを作る。マージすると公開される。
+
+- 場所と日付は写真の位置情報(EXIF)から読む。iPhone では 写真アプリ → 共有 → 上の「オプション」で「位置情報」をオン → ドライブ、で入れる。
+- 位置情報が無い写真は、その中に地名や店名を名前にしたフォルダを作って入れると、その名前で場所を探す(例: `食べ物/一蘭 渋谷店`)。日付は撮影日時が無ければドライブに入れた日。
+- 旅は2日以内・60km以内の写真を1か所にまとめる。1km以内に収まれば名所の名前、広ければ市町村名。食べ物は同じ日・300m以内を1回の来店、サッカーは同じ日を1試合として、近くの登録済みスタジアムに合わせる。
+- 店名・食べたもの・対戦カード・スコア・写真の説明は写真から分からないので、プルリクエストの本文に「あとで書き足すところ」として出る。
+- 地名は OpenStreetMap の Nominatim で調べる(写真の緯度・経度を送る)。サイトの写真は長辺1600px以下に縮め、EXIF を消して保存する。
+- 取り込んだ写真は `inbox-processed.json` に記録し、二度取り込まない。ドライブのファイルは読むだけ。
+
+最初の設定:
+1. Google Cloud でプロジェクトを作り、Google Drive API を有効にする。
+2. サービスアカウントを作り、JSON の鍵を作る。
+3. ドライブの「追加する写真」フォルダを、サービスアカウントのメールアドレスに「閲覧者」で共有する。
+4. GitHub のリポジトリの Settings → Secrets and variables → Actions で、Secret `GOOGLE_SA_JSON`(鍵の JSON をそのまま貼る)と Variable `INBOX_FOLDER_ID`(「追加する写真」フォルダの ID)を登録する。
+5. Settings → Actions → General → Workflow permissions で「Allow GitHub Actions to create and approve pull requests」をオンにする。

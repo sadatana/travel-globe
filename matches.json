@@ -545,6 +545,46 @@
   ]
  },
  {
+  "id": "20261213-nagasaki",
+  "date": "2026-12-13",
+  "competition": "明治安田J1リーグ 第19節",
+  "competition_en": "J1 League, Matchday 19",
+  "home": "横浜F・マリノス",
+  "home_en": "Yokohama F·Marinos",
+  "away": "V・ファーレン長崎",
+  "away_en": "V-Varen Nagasaki",
+  "score": "1 - 0",
+  "stadium": "日産スタジアム",
+  "stadium_en": "Nissan Stadium",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.51,
+  "lng": 139.6063,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20261213-nagasaki-1.jpg",
+    "caption": "日産スタジアムへ続く橋",
+    "caption_en": "The bridge up to Nissan Stadium"
+   },
+   {
+    "src": "photos/match-20261213-nagasaki-2.jpg",
+    "caption": "サンタ姿の選手パネルのクリスマスフォトスポット",
+    "caption_en": "Christmas photo spot with players in Santa suits"
+   },
+   {
+    "src": "photos/match-20261213-nagasaki-3.jpg",
+    "caption": "ADIDAS DAY、第19節 横浜FM vs 長崎の表示",
+    "caption_en": "ADIDAS DAY: Matchday 19 vs Nagasaki on the screen"
+   },
+   {
+    "src": "photos/match-20261213-nagasaki-4.jpg",
+    "caption": "キックオフ前の整列を上の段から",
+    "caption_en": "Line-up before kick-off, from the upper tier"
+   }
+  ]
+ },
+ {
   "id": "20251014-brazil",
   "date": "2025-10-14",
   "competition": "キリンチャレンジカップ2025",

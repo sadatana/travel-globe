@@ -64,175 +64,6 @@
   ]
  },
  {
-  "id": "disneysea-2026-08",
-  "name": "東京ディズニーシー",
-  "name_en": "Tokyo DisneySea",
-  "country": "日本",
-  "country_en": "Japan",
-  "lat": 35.6267,
-  "lng": 139.8851,
-  "date": "2026-08",
-  "text": "",
-  "photos": [
-   {
-    "src": "photos/disneysea-2026-08-1.jpg",
-    "caption": "アナとエルサのフローズンキングダムのお城",
-    "caption_en": "The castle in Frozen Kingdom"
-   },
-   {
-    "src": "photos/disneysea-2026-08-2.jpg",
-    "caption": "ラプンツェルの塔",
-    "caption_en": "Rapunzel’s tower"
-   },
-   {
-    "src": "photos/disneysea-2026-08-3.jpg",
-    "caption": "ラプンツェルのランタンの灯り",
-    "caption_en": "Rapunzel’s floating lanterns"
-   },
-   {
-    "src": "photos/disneysea-2026-08-4.jpg",
-    "caption": "夕方のメディテレーニアンハーバー",
-    "caption_en": "The harbour in the evening"
-   },
-   {
-    "src": "photos/disneysea-2026-08-5.jpg",
-    "caption": "夜のトイ・ストーリー・マニア!",
-    "caption_en": "Toy Story Mania! at night"
-   },
-   {
-    "src": "photos/disneysea-2026-08-6.jpg",
-    "caption": "2人のスコア",
-    "caption_en": "Our two scores"
-   },
-   {
-    "src": "photos/disneysea-2026-08-7.jpg",
-    "caption": "今日のベストスコア",
-    "caption_en": "Today’s best score"
-   }
-  ]
- },
- {
-  "id": "kanazawa-2026-05",
-  "name": "石川・金沢",
-  "name_en": "Kanazawa, Ishikawa",
-  "country": "日本",
-  "country_en": "Japan",
-  "lat": 36.5613,
-  "lng": 136.6562,
-  "date": "2026-05",
-  "text": "",
-  "photos": [
-   {
-    "src": "photos/kanazawa-2026-05-1.jpg",
-    "caption": "金沢駅の鼓門",
-    "caption_en": "The Tsuzumi Gate at Kanazawa Station"
-   },
-   {
-    "src": "photos/kanazawa-2026-05-2.jpg",
-    "caption": "新緑の玉泉院丸庭園",
-    "caption_en": "Gyokusen’inmaru Garden in fresh green"
-   },
-   {
-    "src": "photos/kanazawa-2026-05-3.jpg",
-    "caption": "金沢城の窓から見下ろした門",
-    "caption_en": "Looking down on a gate from Kanazawa Castle"
-   },
-   {
-    "src": "photos/kanazawa-2026-05-4.jpg",
-    "caption": "尾山神社の神門",
-    "caption_en": "The Shinmon gate of Oyama Shrine"
-   },
-   {
-    "src": "photos/kanazawa-2026-05-5.jpg",
-    "caption": "尾山神社の拝殿",
-    "caption_en": "The main hall of Oyama Shrine"
-   },
-   {
-    "src": "photos/kanazawa-2026-05-6.jpg",
-    "caption": "前田利家公の像",
-    "caption_en": "Statue of Maeda Toshiie"
-   },
-   {
-    "src": "photos/kanazawa-2026-05-7.jpg",
-    "caption": "木々が映る池",
-    "caption_en": "Trees reflected in the pond"
-   },
-   {
-    "src": "photos/kanazawa-2026-05-8.jpg",
-    "caption": "苔むした神社の境内",
-    "caption_en": "A moss-covered shrine ground"
-   },
-   {
-    "src": "photos/kanazawa-2026-05-9.jpg",
-    "caption": "苔の上の石碑",
-    "caption_en": "A stone monument on the moss"
-   }
-  ]
- },
- {
-  "id": "pokepark-2026-03",
-  "name": "ポケパーク カントー",
-  "name_en": "PokéPark KANTO",
-  "country": "日本",
-  "country_en": "Japan",
-  "lat": 35.625,
-  "lng": 139.518,
-  "date": "2026-03",
-  "text": "",
-  "photos": [
-   {
-    "src": "photos/pokepark-2026-03-1.jpg",
-    "caption": "夕方の入口のモニュメント",
-    "caption_en": "The entrance monument at dusk"
-   },
-   {
-    "src": "photos/pokepark-2026-03-2.jpg",
-    "caption": "カヤツリタウンの看板",
-    "caption_en": "The Sedge Town sign"
-   },
-   {
-    "src": "photos/pokepark-2026-03-3.jpg",
-    "caption": "青い屋根のお店に行列",
-    "caption_en": "A queue at the blue-roofed shop"
-   },
-   {
-    "src": "photos/pokepark-2026-03-4.jpg",
-    "caption": "カビゴンに会えた",
-    "caption_en": "Meeting Snorlax"
-   },
-   {
-    "src": "photos/pokepark-2026-03-5.jpg",
-    "caption": "ケーキの前のヤドン",
-    "caption_en": "Slowpoke by the giant cake"
-   },
-   {
-    "src": "photos/pokepark-2026-03-6.jpg",
-    "caption": "銀色に光る巨大なハガネール",
-    "caption_en": "A huge shining Steelix"
-   },
-   {
-    "src": "photos/pokepark-2026-03-7.jpg",
-    "caption": "大迫力のギャラドス",
-    "caption_en": "A dramatic Gyarados"
-   },
-   {
-    "src": "photos/pokepark-2026-03-8.jpg",
-    "caption": "植え込みのリザード",
-    "caption_en": "Charmeleon in the flowerbed"
-   },
-   {
-    "src": "photos/pokepark-2026-03-9.jpg",
-    "caption": "土から顔を出すイシツブテ",
-    "caption_en": "Geodude peeking out of the ground"
-   },
-   {
-    "src": "photos/pokepark-2026-03-10.jpg",
-    "caption": "森の中にピカチュウがたくさん",
-    "caption_en": "Lots of Pikachu in the woods"
-   }
-  ]
- },
- {
   "id": "kyoto-2025-12",
   "name": "京都",
   "name_en": "Kyoto",
@@ -335,6 +166,175 @@
     "src": "photos/hakkeijima-2025-12-7.jpg",
     "caption": "ガラス越しにウミガメのアップ",
     "caption_en": "A sea turtle up close through the glass"
+   }
+  ]
+ },
+ {
+  "id": "pokepark-2026-03",
+  "name": "ポケパーク カントー",
+  "name_en": "PokéPark KANTO",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.625,
+  "lng": 139.518,
+  "date": "2026-03",
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/pokepark-2026-03-1.jpg",
+    "caption": "夕方の入口のモニュメント",
+    "caption_en": "The entrance monument at dusk"
+   },
+   {
+    "src": "photos/pokepark-2026-03-2.jpg",
+    "caption": "カヤツリタウンの看板",
+    "caption_en": "The Sedge Town sign"
+   },
+   {
+    "src": "photos/pokepark-2026-03-3.jpg",
+    "caption": "青い屋根のお店に行列",
+    "caption_en": "A queue at the blue-roofed shop"
+   },
+   {
+    "src": "photos/pokepark-2026-03-4.jpg",
+    "caption": "カビゴンに会えた",
+    "caption_en": "Meeting Snorlax"
+   },
+   {
+    "src": "photos/pokepark-2026-03-5.jpg",
+    "caption": "ケーキの前のヤドン",
+    "caption_en": "Slowpoke by the giant cake"
+   },
+   {
+    "src": "photos/pokepark-2026-03-6.jpg",
+    "caption": "銀色に光る巨大なハガネール",
+    "caption_en": "A huge shining Steelix"
+   },
+   {
+    "src": "photos/pokepark-2026-03-7.jpg",
+    "caption": "大迫力のギャラドス",
+    "caption_en": "A dramatic Gyarados"
+   },
+   {
+    "src": "photos/pokepark-2026-03-8.jpg",
+    "caption": "植え込みのリザード",
+    "caption_en": "Charmeleon in the flowerbed"
+   },
+   {
+    "src": "photos/pokepark-2026-03-9.jpg",
+    "caption": "土から顔を出すイシツブテ",
+    "caption_en": "Geodude peeking out of the ground"
+   },
+   {
+    "src": "photos/pokepark-2026-03-10.jpg",
+    "caption": "森の中にピカチュウがたくさん",
+    "caption_en": "Lots of Pikachu in the woods"
+   }
+  ]
+ },
+ {
+  "id": "kanazawa-2026-05",
+  "name": "石川・金沢",
+  "name_en": "Kanazawa, Ishikawa",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 36.5613,
+  "lng": 136.6562,
+  "date": "2026-05",
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/kanazawa-2026-05-1.jpg",
+    "caption": "金沢駅の鼓門",
+    "caption_en": "The Tsuzumi Gate at Kanazawa Station"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-2.jpg",
+    "caption": "新緑の玉泉院丸庭園",
+    "caption_en": "Gyokusen’inmaru Garden in fresh green"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-3.jpg",
+    "caption": "金沢城の窓から見下ろした門",
+    "caption_en": "Looking down on a gate from Kanazawa Castle"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-4.jpg",
+    "caption": "尾山神社の神門",
+    "caption_en": "The Shinmon gate of Oyama Shrine"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-5.jpg",
+    "caption": "尾山神社の拝殿",
+    "caption_en": "The main hall of Oyama Shrine"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-6.jpg",
+    "caption": "前田利家公の像",
+    "caption_en": "Statue of Maeda Toshiie"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-7.jpg",
+    "caption": "木々が映る池",
+    "caption_en": "Trees reflected in the pond"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-8.jpg",
+    "caption": "苔むした神社の境内",
+    "caption_en": "A moss-covered shrine ground"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-9.jpg",
+    "caption": "苔の上の石碑",
+    "caption_en": "A stone monument on the moss"
+   }
+  ]
+ },
+ {
+  "id": "disneysea-2026-08",
+  "name": "東京ディズニーシー",
+  "name_en": "Tokyo DisneySea",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.6267,
+  "lng": 139.8851,
+  "date": "2026-08",
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/disneysea-2026-08-1.jpg",
+    "caption": "アナとエルサのフローズンキングダムのお城",
+    "caption_en": "The castle in Frozen Kingdom"
+   },
+   {
+    "src": "photos/disneysea-2026-08-2.jpg",
+    "caption": "ラプンツェルの塔",
+    "caption_en": "Rapunzel’s tower"
+   },
+   {
+    "src": "photos/disneysea-2026-08-3.jpg",
+    "caption": "ラプンツェルのランタンの灯り",
+    "caption_en": "Rapunzel’s floating lanterns"
+   },
+   {
+    "src": "photos/disneysea-2026-08-4.jpg",
+    "caption": "夕方のメディテレーニアンハーバー",
+    "caption_en": "The harbour in the evening"
+   },
+   {
+    "src": "photos/disneysea-2026-08-5.jpg",
+    "caption": "夜のトイ・ストーリー・マニア!",
+    "caption_en": "Toy Story Mania! at night"
+   },
+   {
+    "src": "photos/disneysea-2026-08-6.jpg",
+    "caption": "2人のスコア",
+    "caption_en": "Our two scores"
+   },
+   {
+    "src": "photos/disneysea-2026-08-7.jpg",
+    "caption": "今日のベストスコア",
+    "caption_en": "Today’s best score"
    }
   ]
  }

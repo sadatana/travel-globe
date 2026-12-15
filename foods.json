@@ -121,14 +121,14 @@
  },
  {
   "id": "20261108-minato",
-  "name": "店名未設定",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "港区",
-  "area_en": "Minato",
+  "name": "否否三杯 青山店",
+  "name_en": "Iya Iya Sanbai (Aoyama)",
+  "dish": "豚しゃぶネギつけ蕎麦",
+  "dish_en": "Pork shabu and green onion tsukesoba",
+  "genre": "そば",
+  "genre_en": "Soba",
+  "area": "東京・青山",
+  "area_en": "Aoyama, Tokyo",
   "country": "日本",
   "country_en": "Japan",
   "date": "2026-11-08",
@@ -138,8 +138,8 @@
   "photos": [
    {
     "src": "photos/food-20261108-minato-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "豚しゃぶネギつけ蕎麦",
+    "caption_en": "Pork shabu and green onion tsukesoba"
    }
   ]
  },

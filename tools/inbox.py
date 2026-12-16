@@ -38,8 +38,27 @@ MAX_EDGE = 1600
 
 # ---------- 入力(ドライブ / 手元のフォルダ) ----------
 
+HINT_DATE = re.compile(r"(\d{4})[-/.年](\d{1,2})(?:[-/.月](\d{1,2})日?)?")
+
+
+def split_hint(hint):
+    """フォルダ名の日付と名前を分ける。「2026-05-01 さぶろうべい 尾山町店」「京都 2025-12」のどちらも。"""
+    if not hint:
+        return None, None
+    for pat in (r"^\s*(?P<d>%s)\s+(?P<n>.+)$", r"^(?P<n>.+?)\s+(?P<d>%s)\s*$"):
+        m = re.match(pat % HINT_DATE.pattern, hint)
+        if m:
+            y, mo, d = HINT_DATE.match(m.group("d")).groups()
+            try:
+                return m.group("n").strip(), datetime(int(y), int(mo), int(d or 1), 12)
+            except ValueError:
+                break
+    return hint, None
+
+
 class Photo:
     def __init__(self, key, name, kind, hint, created, loader, drive_meta=None):
+        hint, self.hint_date = split_hint(hint)
         self.key, self.name, self.kind, self.hint = key, name, kind, hint
         self.created, self.loader, self.drive_meta = created, loader, drive_meta or {}
         self.lat = self.lng = self.time = None
@@ -163,6 +182,8 @@ def locate(photo):
             when = datetime.strptime(meta["time"][:19], "%Y:%m:%d %H:%M:%S")
         except ValueError:
             pass
+    if when is None and photo.hint_date:  # フォルダ名に日付があればそれ
+        when = photo.hint_date
     if when is None and photo.created:  # 撮影日時が無ければドライブに入れた日(日本時間)
         when = datetime.fromisoformat(photo.created.replace("Z", "+00:00")).astimezone(JST).replace(tzinfo=None)
     photo.lat, photo.lng, photo.time = lat, lng, when

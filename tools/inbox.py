@@ -334,6 +334,7 @@ def main():
     processed = load_json(PROCESSED, {})
     new = [p for p in photos if p.key not in processed]
     data = {k: load_json(os.path.join(ROOT, f), []) for k, f in FILES.items()}
+    before = {k: {x["id"] for x in v} for k, v in data.items()}
     added, skipped, todo = [], [], []
 
     ready = []
@@ -416,8 +417,14 @@ def main():
 
     if added:
         for k, f in FILES.items():
-            items = data[k]
-            items.sort(key=lambda x: x["date"], reverse=True)
+            new = [x for x in data[k] if x["id"] not in before[k]]
+            if not new:
+                continue  # 変わっていないファイルは並び順も含めてそのまま
+            items = [x for x in data[k] if x["id"] in before[k]]
+            for x in sorted(new, key=lambda x: x["date"]):
+                # 新しい順の並びを崩さず、日付の合う位置に差し込む
+                i = next((i for i, y in enumerate(items) if y["date"] <= x["date"]), len(items))
+                items.insert(i, x)
             save_json(os.path.join(ROOT, f), items)
         save_json(PROCESSED, processed)
 

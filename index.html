@@ -54,10 +54,19 @@ h1{font-size:clamp(30px,3.6vw,48px);line-height:1.3;margin:0 0 14px;text-wrap:ba
 .stats div{font-size:13px;color:#a5abba}.stats strong{display:block;font-size:44px;font-weight:240;line-height:1.05;color:#fff}
 .note{display:inline-block;font-size:13px;background:rgba(255,122,89,.16);color:#ffb7a3;border:1px solid rgba(255,122,89,.45);border-radius:8px;padding:6px 10px;line-height:1.5}
 .fig{position:absolute;inset:0;isolation:isolate}
-#globe{position:absolute;inset:0;cursor:grab}
+#globe{position:absolute;inset:0;z-index:0;cursor:grab}
 #globe:active{cursor:grabbing}
 #globe canvas{display:block}
 .zoomed .pin .lab{opacity:1}
+/* 食べ物: お店が密集しているので名前を常に出さず、触れているピンだけ吹き出しで出す */
+.food .pin .lab{display:none}
+.food .pin{touch-action:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.food .pin.tipped .dot{background:#fff;border-color:var(--been)}
+.tip{position:fixed;z-index:7;left:0;top:0;width:max-content;max-width:min(280px,80vw);padding:8px 12px;border-radius:12px;background:rgba(16,22,43,.92);border:1px solid var(--been);color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.45);font-size:13px;line-height:1.45;pointer-events:none;opacity:0;transform:translate(-50%,calc(-100% - 6px));transition:opacity .15s;cursor:pointer}
+.tip.show{opacity:1}.tip.show.stay{pointer-events:auto}
+.tip strong{display:block;font-size:15px;font-weight:600}.tip span{display:block;color:#c3c8d6}
+.tip button{display:block;width:100%;margin:0;padding:6px 0;border:0;border-top:1px solid rgba(255,255,255,.18);background:none;color:inherit;font:inherit;text-align:start;cursor:pointer}.tip button:first-child{border-top:0;padding-top:0}.tip button:last-child{padding-bottom:0}
+.tip::after{content:'';position:absolute;left:var(--ax,50%);bottom:-6px;width:10px;height:10px;margin-left:-5px;background:inherit;border:inherit;border-width:0 1px 1px 0;transform:rotate(45deg)}
 .cbar{position:absolute;z-index:4;left:50%;top:84px;transform:translate(-50%,-10px);display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;max-width:min(560px,92%);padding:8px 10px 8px 8px;background:rgba(16,22,43,.85);border:1px solid rgba(255,255,255,.15);border-radius:14px;color:#fff;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s}
 .cbar.open{opacity:1;transform:translate(-50%,0);pointer-events:auto}
 .cbar button{min-height:44px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:transparent;color:#fff;padding:0 14px;font-size:15px}
@@ -213,6 +222,7 @@ h1,.stats strong{transition:font-weight 1.6s ease .2s}
   <div class="loading" id="loading" data-i18n="loading">地球儀を読み込んでいます…</div>
   <div class="zbar" id="zbar" role="group" data-i18n-aria="zoomGroup" aria-label="拡大"><button type="button" data-stage="earth" data-i18n="zEarth" aria-pressed="true">地球</button><button type="button" data-stage="japan" data-i18n="zJapan" aria-pressed="false">日本</button><button type="button" data-stage="kanto" data-i18n="zKanto" aria-pressed="false">関東</button><button type="button" data-stage="close" data-i18n="zClose" aria-pressed="false">スタジアム</button></div>
   <p class="tcredit"><a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener" data-i18n="tCredit">地図: 国土地理院</a></p>
+  <div class="tip" id="tip" role="status" aria-live="polite"></div>
   <div id="globe" role="img" data-i18n-aria="globeAria" aria-label="回転する地球儀。行った場所にピンが立っています"></div>
  </div>
  <p class="hint" data-i18n="hint">ドラッグで回転 ・ 色のついた国を押すと拡大 ・ ピンを押すと詳細</p>
@@ -279,7 +289,7 @@ const T={
   // 食べ物表示のときは f_ 付きの文言が優先される
   f_navPlaces:'行ったお店',f_h1:'食べた味を、地球儀で。',f_intro:'黄色のピンは行ったお店です。押すと、食べたものと写真、ひと言が開きます。',
   f_units:(a,b)=>['軒','か国'],f_globeAria:'回転する地球儀。行った飲食店にピンが立っています',
-  f_hint:'ドラッグで回転 ・ 色のついた国を押すと拡大 ・ ピンを押すとお店の詳細',f_sheet:'お店の詳細',
+  f_hint:'ドラッグで回転 ・ ピンに触れる(なぞる)と店名 ・ 押すとお店の詳細',f_sheet:'お店の詳細',
   f_prevPlace:'← 前のお店',f_nextPlace:'次のお店 →',f_lead:'新しい順に並んでいます。押すと地球儀がそのお店まで回ります。',
   f_nIn:n=>n+'軒:',f_also:'このお店のほかの記録',f_zKanto:'東京・横浜',f_zClose:'横浜',f_none:'お店はまだありません。',dishLabel:'食べたもの',
   about:'これまでに旅した場所、スタジアムで観たサッカーの試合、行った飲食店を、地球儀の上にまとめていく個人のサイトです。増えるたびに、ピンと写真を足していきます。'},
@@ -301,7 +311,7 @@ const T={
   modeFood:'Food',skip:'Skip',
   f_navPlaces:'Restaurants',f_h1:'Places I’ve eaten, on a globe.',f_intro:'Yellow pins are restaurants. Tap one to see what I ate, with photos and a few words.',
   f_units:(a,b)=>[a===1?'restaurant':'restaurants',b===1?'country':'countries'],f_globeAria:'A spinning globe with pins on restaurants I’ve visited',
-  f_hint:'Drag to spin · Tap a coloured country to zoom in · Tap a pin for the restaurant',f_sheet:'Restaurant details',
+  f_hint:'Drag to spin · Touch or slide over pins for names · Tap a pin for the restaurant',f_sheet:'Restaurant details',
   f_prevPlace:'← Previous restaurant',f_nextPlace:'Next restaurant →',f_lead:'Newest first. Tap one to spin the globe to it.',
   f_nIn:n=>n+(n===1?' restaurant: ':' restaurants: '),f_also:'Other visits to this restaurant',f_zKanto:'Tokyo–Yokohama',f_zClose:'Yokohama',f_none:'No restaurants yet.',dishLabel:'What I ate',
   about:'A personal site collecting the places I’ve travelled to, the football matches I’ve watched in stadiums and the restaurants I’ve eaten at, on a globe. Each time I add a new one, I add a pin and some photos.'}
@@ -411,7 +421,11 @@ try{
    const b=document.createElement('button');b.className='pin';
    b.innerHTML='<span class="ring"></span><span class="dot"></span><span class="lab"></span>';
    g._el=b;labelPin(g);
-   b.onclick=e=>{e.stopPropagation();open(items.indexOf(g.items[0]))};
+   b.onclick=e=>{e.stopPropagation();if(tipSkip){tipSkip=false;return}hideTip();open(items.indexOf(g.items[0]))};
+   b.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')showTip(g,true)});
+   b.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'){clearTimeout(tipT);tipT=setTimeout(hideTip,250)}});
+   b.addEventListener('focus',()=>{if(b.matches(':focus-visible'))showTip(g)});b.addEventListener('blur',()=>hideTip());
+   b.addEventListener('pointerdown',e=>scrubStart(e,g));
    return b;
   })
   .htmlElementVisibilityModifier((e,v)=>{e.style.opacity=v?1:0;e.style.pointerEvents=v?'auto':'none'})
@@ -434,6 +448,52 @@ const modeHash=m=>m==='travel'?'':m;
 function labelPin(g){if(!g._el)return;const p=g.items[0];g._el.setAttribute('aria-label',`${pinName(p)}(${L(p,'country')})`);g._el.querySelector('.lab').textContent=pinName(p);
  // すぐ東どなりに別のピンがあるときは、名前が重ならないように左側に出す
  g._el.classList.toggle('left',mode==='travel'&&pins[mode].some(o=>o!==g&&o.lng>g.lng&&o.lng-g.lng<.7&&Math.abs(o.lat-g.lat)<.2))}
+// 食べ物のピンの吹き出し: PC はホバー、スマホは触れた/なぞったピンの店名などを1つだけ出す
+let tipG=null,tipRAF=0,tipT=0,tipSkip=false,scrub=null;
+const tip=$('tip');
+let tipList=[];
+// short: 重なったお店を並べるときは2行に詰める
+const tipOne=(g,short)=>{const p=g.items[0],n=g.items.length,dish=[L(p,'dish'),L(p,'genre')].filter(Boolean)[0]||'',when=fmtDate(p.date)+(n>1?` +${n-1}`:'');
+ const rows=short?[[dish,when]]:[[dish],[L(p,'area')||L(p,'country'),when]];
+ return `<strong>${esc(L(p,'name'))}</strong>`+rows.map(r=>r.filter(Boolean).join(' ・ ')).filter(Boolean).map(r=>`<span>${esc(r)}</span>`).join('')};
+// ほぼ同じ場所に重なっているお店(同じ駅など)はまとめて出し、どれでも選べるようにする
+function tipBody(g){const c=pinXY(g);tipList=[g,...pins.food.filter(o=>{if(o===g||!o._el||o._el.style.opacity==='0')return false;const q=pinXY(o);return Math.hypot(q[0]-c[0],q[1]-c[1])<12})];
+ return tipList.length<2?tipOne(g):tipList.map((o,k)=>`<button type="button" data-k="${k}">${tipOne(o,true)}</button>`).join('')}
+function pinXY(g){const r=g._el.getBoundingClientRect();return [r.left+r.width/2,r.top+r.height/2]}
+function placeTip(){
+ if(!tipG||!tipG._el)return;const r=tipG._el.getBoundingClientRect(),f=fig.getBoundingClientRect();if(r.bottom<f.top||r.top>f.bottom){hideTip();return}
+ // 背面に回って見えなくなったら閉じる
+ if(tipG._el.style.opacity==='0'){hideTip();return}
+ const lift=scrub?44:4,w=tip.offsetWidth,x=r.left+r.width/2,cx=Math.max(w/2+8,Math.min(innerWidth-w/2-8,x));
+ let y=r.top-lift;if(y-tip.offsetHeight<Math.max(8,f.top))y=r.bottom+tip.offsetHeight+12;
+ tip.style.left=cx+'px';tip.style.top=y+'px';tip.style.setProperty('--ax',`calc(50% + ${x-cx}px)`);
+ tipRAF=requestAnimationFrame(placeTip)}
+function showTip(g,stay){
+ if(mode!=='food'||!g)return;clearTimeout(tipT);
+ if(tipG!==g&&!(tipG&&tipList.length>1&&tipList.includes(g))){if(tipG&&tipG._el)tipG._el.classList.remove('tipped');tipG=g;tip.innerHTML=tipBody(g);g._el.classList.add('tipped')}
+ tip.classList.add('show');tip.classList.toggle('stay',!!stay);cancelAnimationFrame(tipRAF);placeTip()}
+function hideTip(){clearTimeout(tipT);cancelAnimationFrame(tipRAF);tip.classList.remove('show','stay');if(tipG&&tipG._el)tipG._el.classList.remove('tipped');tipG=null}
+tip.onclick=e=>{if(!tipG)return;const b=e.target.closest('button[data-k]'),g=tipList[b?+b.dataset.k:0]||tipG;hideTip();open(items.indexOf(g.items[0]))};
+tip.onpointerenter=()=>clearTimeout(tipT);tip.onpointerleave=e=>{if(e.pointerType==='mouse')tipT=setTimeout(hideTip,250)};
+// 指(またはペン)でピンに触れたら、そのまま地球を回さずに指の下のいちばん近いピンを追いかける
+function nearestPin(x,y){let best=null,bd=40*40;
+ for(const g of pins.food){const e=g._el;if(!e||e.style.opacity==='0')continue;const [px,py]=pinXY(g),dx=px-x,dy=py-y,d=dx*dx+dy*dy;if(d<bd){bd=d;best=g}}
+ return best}
+function scrubStart(e,g){
+ if(mode!=='food'||e.pointerType==='mouse')return;
+ e.stopPropagation();if(world){const c=world.controls();c.autoRotate=false;clearTimeout(resumeT)}
+ scrub={id:e.pointerId,x:e.clientX,y:e.clientY,moved:false};tipSkip=false;showTip(g)}
+addEventListener('pointermove',e=>{if(!scrub||e.pointerId!==scrub.id)return;
+ if(Math.hypot(e.clientX-scrub.x,e.clientY-scrub.y)>8)scrub.moved=true;
+ const g=nearestPin(e.clientX,e.clientY);if(g)showTip(g)},{passive:true});
+const scrubEnd=e=>{if(!scrub||e.pointerId!==scrub.id)return;const moved=scrub.moved;scrub=null;
+ if(e.type==='pointercancel'||moved){
+  // なぞって離したときは詳細を開かず、吹き出しを少し残す(吹き出しを押すと詳細)
+  tipSkip=moved;setTimeout(()=>{tipSkip=false},400);
+  if(tipG){showTip(tipG,true);tipT=setTimeout(hideTip,3500)}
+ }scheduleResume()};
+addEventListener('pointerup',scrubEnd);addEventListener('pointercancel',scrubEnd);
+el.addEventListener('pointerdown',()=>{if(!scrub)hideTip()});
 function repaint(){if(world)world.polygonCapColor(world.polygonCapColor()).polygonSideColor(world.polygonSideColor()).polygonStrokeColor(world.polygonStrokeColor()).polygonAltitude(world.polygonAltitude())}
 function scheduleResume(){clearTimeout(resumeT);if(reduce||!world)return;resumeT=setTimeout(()=>{if(cur<0&&!zc&&stage==='earth')world.controls().autoRotate=true},3000)}
 // 近づいたら国土地理院の航空写真タイルに切り替える(遠いときは同梱の衛星画像)
@@ -580,7 +640,7 @@ $('grid').addEventListener('click',e=>{const b=e.target.closest('.card');if(!b)r
 function setMode(m,initial){
  if(!(m in data)||(m===mode&&!initial))return;
  if(cur>=0)hideSheet();if(zc)clearZoom();
- mode=m;items=data[m];applyLang();render();pins[m].forEach(labelPin);size();
+ hideTip();mode=m;items=data[m];applyLang();render();pins[m].forEach(labelPin);size();
  if(initial)return;
  setHash(modeHash(m));
  if(world){const v=world.pointOfView();world.pointOfView({lat:Math.max(-30,Math.min(30,v.lat)),lng:v.lng,altitude:FAR},MS)}

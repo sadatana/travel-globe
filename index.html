@@ -529,7 +529,9 @@ function goStage(k){
  setStage(k);
 }
 for(const b of document.querySelectorAll('.zbar button'))b.onclick=()=>goStage(b.dataset.stage);
-function stopRotate(){if(world){world.controls().autoRotate=false;clearTimeout(resumeT)}}
+// 自動回転を止めるときは、回転の惰性(damping)も消す。残っていると、寄った後に地球がじわじわ西へずれ、
+// 寄る先が狭い(食べ物の「横浜」など)ほどピンが画面の端へ流れてしまう
+function stopRotate(){if(!world)return;const c=world.controls();c.autoRotate=false;clearTimeout(resumeT);const d=c.enableDamping;c.enableDamping=false;c.update();c.enableDamping=d}
 
 function size(){
  if(!world)return;

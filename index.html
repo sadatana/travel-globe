@@ -129,6 +129,42 @@ footer{padding:26px max(5vw,16px);font-size:13px;color:var(--mute);border-top:1p
  .hint{position:relative;left:auto;bottom:auto;padding:0 max(4vw,16px) 18px}
  .sheet{position:fixed;top:auto;left:0;right:0;bottom:0;width:auto;max-height:78vh;border-radius:18px 18px 0 0;transform:translateY(40px)}
 }
+/* スマホ: 1画面目は地球儀を主役に。説明文は省き、見出しと数字を1行にまとめ、残りの高さを地球儀に使う */
+@media(max-width:600px){
+ .hero{height:calc(100svh - 100px);min-height:460px;max-height:820px}
+ .fig{flex:1;height:auto}
+ .top{padding:10px 14px 8px;gap:8px}
+ .top b{font-size:15px;letter-spacing:.1em}
+ .lang button{min-height:32px;min-width:40px;padding:0 10px;font-size:13px}
+ .mode{padding:2px}.mode button{min-height:34px;padding:0 6px;font-size:13px}
+ .intro{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px 0}
+ .intro p{display:none}
+ h1{font-size:19px;line-height:1.35;margin:0}
+ .stats{flex:none;gap:14px;margin:0}
+ .stats div{font-size:11px;line-height:1.3;text-align:center}.stats strong{font-size:26px}
+ .hint{display:none}
+ .zbar button{min-height:36px;padding:0 11px;font-size:13px}
+ .cbar{max-width:calc(100% - 20px);padding:6px 8px;gap:4px 10px}.cbar button{min-height:38px;padding:0 10px;font-size:13px}.cbar b{font-size:16px}.cbar small{font-size:12px}
+ .skip{bottom:12px;right:12px}
+ .sheet{max-height:86svh}
+ .ctl{padding:6px 10px 0}.ctl .ib{width:38px;height:38px}
+ .body{padding:2px 18px 18px}
+ .body h2{font-size:23px}
+ .meta{font-size:13px;margin-bottom:8px}
+ .body>p{font-size:15px;line-height:1.75}
+ .score strong{font-size:28px}.score span{font-size:14px}
+ .nb{margin-top:14px}.nb button{font-size:14px}
+ .band{padding:28px 14px}
+ .band h2.sec{font-size:22px;margin-bottom:14px}
+ .lead[data-i18n]{display:none}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .card{border-radius:12px}
+ .card div{padding:8px 10px 10px}
+ .card h3{font-size:15px;line-height:1.4}
+ .card p{font-size:12px;line-height:1.5}
+ .about p{font-size:14px;line-height:1.8}
+ footer{padding:18px 14px;font-size:12px}
+}
 /* オープニング: 星が流れる中を遠くから地球儀へ近づき、着いたら文字とピンが現れる */
 .warp{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0;transition:opacity .9s}
 .intro-on .warp{opacity:1}

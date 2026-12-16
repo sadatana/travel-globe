@@ -277,5 +277,160 @@
     "caption_en": "Curry and a cup of soup"
    }
   ]
+ },
+ {
+  "id": "20260515-yokohama",
+  "name": "家系総本山 吉村家",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-05-15",
+  "lat": 35.4631,
+  "lng": 139.6151,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260515-yokohama-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20260515-yokohama-2.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20260502-kanazawa",
+  "name": "さぶろうべい 尾山町店",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "金沢市",
+  "area_en": "Kanazawa",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-05-02",
+  "lat": 36.5695,
+  "lng": 136.6554,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260502-kanazawa-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20260501-kanazawa",
+  "name": "まわる寿司 もりもり寿司 金沢駅前店",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "金沢市",
+  "area_en": "Kanazawa",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-05-01",
+  "lat": 36.5793,
+  "lng": 136.6497,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260501-kanazawa-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20260501-kanazawa-2.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20260501-kanazawa-3.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20260501-kanazawa-4.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20260501-kanazawa-5.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20260501-kanazawa-2",
+  "name": "餡屋 MUSUBI 東茶屋街店",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "金沢市",
+  "area_en": "Kanazawa",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-05-01",
+  "lat": 36.5728,
+  "lng": 136.6667,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260501-kanazawa-2-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20260501-kanazawa-2-2.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20260419-shibuya",
+  "name": "ゴールドラッシュ 渋谷店",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "渋谷区",
+  "area_en": "Shibuya",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-04-19",
+  "lat": 35.6624,
+  "lng": 139.6983,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260419-shibuya-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20260419-shibuya-2.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
  }
 ]

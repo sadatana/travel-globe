@@ -281,12 +281,12 @@
  {
   "id": "20260515-yokohama",
   "name": "家系総本山 吉村家",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "横浜市",
+  "name_en": "Yoshimuraya",
+  "dish": "家系ラーメン",
+  "dish_en": "Iekei ramen",
+  "genre": "ラーメン",
+  "genre_en": "Ramen",
+  "area": "横浜",
   "area_en": "Yokohama",
   "country": "日本",
   "country_en": "Japan",
@@ -297,26 +297,26 @@
   "photos": [
    {
     "src": "photos/food-20260515-yokohama-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "ラーメンとライス",
+    "caption_en": "Ramen with rice"
    },
    {
     "src": "photos/food-20260515-yokohama-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "ラーメンとライス",
+    "caption_en": "Ramen with rice"
    }
   ]
  },
  {
   "id": "20260502-kanazawa",
   "name": "さぶろうべい 尾山町店",
-  "name_en": "",
+  "name_en": "Saburobei (Oyama-machi)",
   "dish": "",
   "dish_en": "",
   "genre": "",
   "genre_en": "",
-  "area": "金沢市",
-  "area_en": "Kanazawa",
+  "area": "金沢・尾山町",
+  "area_en": "Oyama-machi, Kanazawa",
   "country": "日本",
   "country_en": "Japan",
   "date": "2026-05-02",
@@ -326,20 +326,20 @@
   "photos": [
    {
     "src": "photos/food-20260502-kanazawa-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "お店の外観",
+    "caption_en": "Storefront"
    }
   ]
  },
  {
   "id": "20260501-kanazawa",
   "name": "まわる寿司 もりもり寿司 金沢駅前店",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "金沢市",
+  "name_en": "Morimori Sushi (Kanazawa Station)",
+  "dish": "回転寿司(まぐろ・うになど)",
+  "dish_en": "Conveyor-belt sushi (tuna, sea urchin and more)",
+  "genre": "寿司",
+  "genre_en": "Sushi",
+  "area": "金沢",
   "area_en": "Kanazawa",
   "country": "日本",
   "country_en": "Japan",
@@ -350,41 +350,41 @@
   "photos": [
    {
     "src": "photos/food-20260501-kanazawa-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "注文のタブレット",
+    "caption_en": "Ordering tablet"
    },
    {
     "src": "photos/food-20260501-kanazawa-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "お店の入口",
+    "caption_en": "Entrance"
    },
    {
     "src": "photos/food-20260501-kanazawa-3.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "店内",
+    "caption_en": "Inside the restaurant"
    },
    {
     "src": "photos/food-20260501-kanazawa-4.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "まぐろ",
+    "caption_en": "Tuna"
    },
    {
     "src": "photos/food-20260501-kanazawa-5.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "うに",
+    "caption_en": "Sea urchin"
    }
   ]
  },
  {
   "id": "20260501-kanazawa-2",
   "name": "餡屋 MUSUBI 東茶屋街店",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "金沢市",
-  "area_en": "Kanazawa",
+  "name_en": "An-ya MUSUBI (Higashi Chaya)",
+  "dish": "おはぎ",
+  "dish_en": "Ohagi (sweet rice balls)",
+  "genre": "和菓子",
+  "genre_en": "Japanese sweets",
+  "area": "金沢・ひがし茶屋街",
+  "area_en": "Higashi Chaya, Kanazawa",
   "country": "日本",
   "country_en": "Japan",
   "date": "2026-05-01",
@@ -394,26 +394,26 @@
   "photos": [
    {
     "src": "photos/food-20260501-kanazawa-2-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "いろいろなおはぎ",
+    "caption_en": "Assorted ohagi"
    },
    {
     "src": "photos/food-20260501-kanazawa-2-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "きなこのおはぎ",
+    "caption_en": "Kinako ohagi"
    }
   ]
  },
  {
   "id": "20260419-shibuya",
   "name": "ゴールドラッシュ 渋谷店",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "渋谷区",
-  "area_en": "Shibuya",
+  "name_en": "Gold Rush (Shibuya)",
+  "dish": "ハンバーグ(チーズ)",
+  "dish_en": "Hamburg steak with cheese",
+  "genre": "ハンバーグ",
+  "genre_en": "Hamburg steak",
+  "area": "東京・渋谷",
+  "area_en": "Shibuya, Tokyo",
   "country": "日本",
   "country_en": "Japan",
   "date": "2026-04-19",
@@ -423,13 +423,13 @@
   "photos": [
    {
     "src": "photos/food-20260419-shibuya-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "鉄板のハンバーグ",
+    "caption_en": "Hamburg steaks on a sizzling plate"
    },
    {
     "src": "photos/food-20260419-shibuya-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "鉄板のハンバーグ",
+    "caption_en": "Hamburg steaks on a sizzling plate"
    }
   ]
  }

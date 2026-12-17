@@ -90,13 +90,16 @@ body:not(.soccer):not(.food) .zbar [data-stage=close]{display:none}
 .tiles .intro,.tiles .hint{text-shadow:0 0 4px #000,0 0 10px #000,0 0 18px #000}
 .hint{position:absolute;z-index:3;left:max(4vw,16px);bottom:18px;font-size:13px;color:#a5abba;margin:0}
 .loading{position:absolute;inset:0;display:grid;place-items:center;color:#a5abba;font-size:15px}
-.sheet{position:absolute;z-index:6;top:76px;right:max(2vw,12px);bottom:20px;width:min(400px,92vw);background:var(--card);color:var(--ink);border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.45);overflow-y:auto;transform:translateX(30px);opacity:0;pointer-events:none;transition:transform .35s,opacity .35s}
+.sheet{position:absolute;z-index:6;top:76px;right:max(2vw,12px);bottom:20px;width:min(clamp(400px,36vw,500px),92vw);background:var(--card);color:var(--ink);border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.45);overflow-y:auto;transform:translateX(30px);opacity:0;pointer-events:none;transition:transform .35s,opacity .35s}
 .sheet.open{transform:none;opacity:1;pointer-events:auto}
 .shot{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:18px 18px 0 0;background:#000}
 .shot::-webkit-scrollbar{display:none}
 .shot figure{flex:0 0 100%;margin:0;scroll-snap-align:start;position:relative}
 .shot img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
-.shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 14px 10px;font-size:13px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.6))}
+.shot .zm{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;position:relative}
+.shot .zm::after{content:'';position:absolute;top:10px;left:10px;width:34px;height:34px;border-radius:50%;background:rgba(0,0,0,.45) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7'/%3E%3C/svg%3E") center/16px no-repeat;opacity:.85;transition:opacity .2s}
+.shot .zm:hover::after{opacity:1}
+.shot figcaption{pointer-events:none;position:absolute;left:0;right:0;bottom:0;padding:22px 14px 10px;font-size:13px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.6))}
 .ctl{display:flex;justify-content:space-between;align-items:center;padding:8px 10px 0}
 .ctl span{font-size:13px;color:var(--mute)}
 .ib{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;font-size:18px}
@@ -123,6 +126,22 @@ body:not(.soccer):not(.food) .zbar [data-stage=close]{display:none}
 .about{border-top:1px solid var(--line)}
 .about p{max-width:66ch;margin:0 0 12px}
 footer{padding:26px max(5vw,16px);font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+/* 写真の全画面表示: パネルの写真を押すと画面いっぱいに。写真は切り取らず全体を見せ、左右スワイプ・矢印キーで次へ */
+.lb{position:fixed;inset:0;z-index:30;display:flex;flex-direction:column;background:#060912;color:#eceef4;opacity:0;transition:opacity .25s}
+.lb.show{opacity:1}
+html.lb-open{overflow:hidden}
+.lbt{flex:1;min-height:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior:contain}
+.lbt::-webkit-scrollbar{display:none}
+.lbt figure{flex:0 0 100%;display:flex;margin:0;padding:60px max(2vw,10px) 6px;scroll-snap-align:center}
+.lbt img{display:block;width:100%;height:100%;object-fit:contain}
+.lb .ib{position:absolute;z-index:2;background:rgba(16,22,43,.6);color:#fff;border-color:rgba(255,255,255,.25)}
+.lb .ib:disabled{opacity:.25;cursor:default}
+.lbx{top:12px;right:12px}
+.lbp,.lbn{top:50%;transform:translateY(-50%);width:52px;height:52px;font-size:24px}
+.lbp{left:max(2vw,12px)}.lbn{right:max(2vw,12px)}
+.lbc{display:flex;justify-content:space-between;gap:16px;margin:0;padding:8px max(3vw,16px) calc(14px + env(safe-area-inset-bottom));font-size:14px;line-height:1.6;color:#c3c8d6}
+.lbc span:last-child{flex:none;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.lbt figure{padding:56px 0 4px}.lbp,.lbn{width:40px;height:40px;font-size:20px;background:rgba(16,22,43,.45)}.lbp{left:6px}.lbn{right:6px}.lbc{font-size:13px}}
 @media(max-width:900px){
  .cbar{top:12px}
  .hero{min-height:0;display:flex;flex-direction:column}
@@ -156,6 +175,7 @@ footer{padding:26px max(5vw,16px);font-size:13px;color:var(--mute);border-top:1p
  .cbar{max-width:calc(100% - 20px);padding:6px 8px;gap:4px 10px}.cbar button{min-height:38px;padding:0 10px;font-size:13px}.cbar b{font-size:16px}.cbar small{font-size:12px}
  .skip{bottom:12px;right:12px}
  .sheet{max-height:86svh}
+ .shot img{aspect-ratio:4/3}
  .ctl{padding:6px 10px 0}.ctl .ib{width:38px;height:38px}
  .body{padding:2px 18px 18px}
  .body h2{font-size:23px}
@@ -196,7 +216,7 @@ h1,.stats strong{transition:font-weight 1.6s ease .2s}
 .skip{position:absolute;z-index:7;right:max(4vw,16px);bottom:16px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(16,22,43,.55);color:#eceef4;font-size:14px;opacity:0;pointer-events:none;transition:opacity .4s}
 .intro-on .skip{opacity:1;pointer-events:auto}
 .skip:hover{border-color:var(--acc)}
-@media(prefers-reduced-motion:reduce){.pin .ring{animation:none;opacity:0}.sheet,.card,h1,.stats strong,.mode button,.zbar button,.top nav a{transition:none}}
+@media(prefers-reduced-motion:reduce){.pin .ring{animation:none;opacity:0}.sheet,.lb,.card,h1,.stats strong,.mode button,.zbar button,.top nav a{transition:none}}
 </style>
 </head>
 <body>
@@ -258,6 +278,13 @@ h1,.stats strong{transition:font-weight 1.6s ease .2s}
   <p data-i18n="about">これまでに旅した場所を、地球儀の上にまとめていく個人のサイトです。行った場所が増えるたびに、ピンと写真を足していきます。</p>
  </div>
 </section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="写真" data-i18n-aria="viewer" hidden>
+ <div class="lbt" id="lbt"></div>
+ <button class="ib lbx" id="lbx" data-i18n-aria="close" aria-label="閉じる">✕</button>
+ <button class="ib lbp" id="lbp" data-i18n-aria="prevPhoto" aria-label="前の写真">‹</button>
+ <button class="ib lbn" id="lbn" data-i18n-aria="nextPhoto" aria-label="次の写真">›</button>
+ <p class="lbc"><span id="lbcap"></span><span id="lbnum"></span></p>
+</div>
 <footer data-i18n="footer">旅の地球儀 ・ 地球の画像 NASA Blue Marble ・ 国境データ Natural Earth</footer>
 
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
@@ -272,7 +299,7 @@ const T={
  ja:{title:'旅の地球儀',site:'旅の地球儀',navPlaces:'行った場所',navAbout:'このサイトについて',globeSec:'地球儀',h1:'行った場所を、地球儀で。',
   intro:'光っているピンを押すと、その場所の写真と思い出が開きます。地球儀はドラッグで回せます。',unitPlaces:'か所',unitCountries:'か国',
   back:'← 地球全体へ',loading:'地球儀を読み込んでいます…',globeAria:'回転する地球儀。行った場所にピンが立っています',
-  hint:'ドラッグで回転 ・ 色のついた国を押すと拡大 ・ ピンを押すと詳細',sheet:'場所の詳細',close:'閉じる',prevPhoto:'前の写真',nextPhoto:'次の写真',
+  hint:'ドラッグで回転 ・ 色のついた国を押すと拡大 ・ ピンを押すと詳細',sheet:'場所の詳細',close:'閉じる',prevPhoto:'前の写真',nextPhoto:'次の写真',enlarge:'写真を大きく表示',viewer:'写真',
   prevPlace:'← 前の場所',nextPlace:'次の場所 →',lead:'新しい順に並んでいます。押すと地球儀がその場所まで回ります。',
   footer:'旅の地球儀 ・ 地球の画像 NASA Blue Marble ・ 国境データ Natural Earth',
   noPhotos:'写真はまだありません',sample:'仮',nIn:n=>n+'か所:',sep:'、',noGL:'この端末では地球儀を表示できませんでした(WebGL が必要です)。',
@@ -296,7 +323,7 @@ const T={
  en:{title:'Travel Globe',site:'Travel Globe',navPlaces:'Places',navAbout:'About',globeSec:'Globe',h1:'Places I’ve been, on a globe.',
   intro:'Tap a glowing pin to open photos and memories from that place. Drag to spin the globe.',unitPlaces:'places',unitCountries:'countries',
   back:'← Whole globe',loading:'Loading the globe…',globeAria:'A spinning globe with pins on the places I’ve visited',
-  hint:'Drag to spin · Tap a coloured country to zoom in · Tap a pin for details',sheet:'Place details',close:'Close',prevPhoto:'Previous photo',nextPhoto:'Next photo',
+  hint:'Drag to spin · Tap a coloured country to zoom in · Tap a pin for details',sheet:'Place details',close:'Close',prevPhoto:'Previous photo',nextPhoto:'Next photo',enlarge:'View photo full screen',viewer:'Photo',
   prevPlace:'← Previous place',nextPlace:'Next place →',lead:'Newest first. Tap one to spin the globe to it.',
   footer:'Travel Globe · Earth imagery: NASA Blue Marble · Borders: Natural Earth',
   noPhotos:'No photos yet',sample:'Draft',nIn:n=>n+(n===1?' place: ':' places: '),sep:', ',noGL:'This device can’t show the globe (WebGL is required).',
@@ -536,7 +563,7 @@ function stopRotate(){if(!world)return;const c=world.controls();c.autoRotate=fal
 function size(){
  if(!world)return;
  const w=fig.clientWidth,h=fig.clientHeight,wide=innerWidth>900;
- world.width(w).height(h).globeOffset([wide&&cur>=0?-200:0,0]);
+ world.width(w).height(h).globeOffset([wide&&cur>=0?-Math.round(($('sheet').offsetWidth||400)/2):0,0]);
 }
 const ro=new ResizeObserver(()=>{size();stars()});ro.observe(fig);
 
@@ -592,7 +619,7 @@ function open(i,fly=true){
  const others=p.group.items.filter(m=>m!==p),al=$('pAlso');al.hidden=!others.length;
  al.innerHTML=others.length?esc(t('also'))+others.map(m=>`<button type="button" data-i="${items.indexOf(m)}">${esc(fmtDate(m.date))} ・ ${isMatch(m)?`${esc(L(m,'home'))} ${esc(m.score||'vs')} ${esc(L(m,'away'))}`:esc(L(m,'dish')||title(m))}</button>`).join(''):'';
  const ph=p.photos||[],keep=!fly&&cur===prev?$('shot').scrollLeft:0;
- $('shot').innerHTML=ph.map(f=>`<figure><img src="${esc(f.src)}" alt="${esc(L(f,'caption')||title(p))}" loading="lazy"><figcaption>${esc(L(f,'caption'))}</figcaption></figure>`).join('');
+ $('shot').innerHTML=ph.map(f=>`<figure><button type="button" class="zm" aria-label="${esc(t('enlarge'))}"><img src="${esc(f.src)}" alt="${esc(L(f,'caption')||title(p))}" loading="lazy"></button><figcaption>${esc(L(f,'caption'))}</figcaption></figure>`).join('');
  $('shot').scrollLeft=keep;
  $('count').textContent=ph.length?`${Math.round(keep/Math.max(1,$('shot').clientWidth))+1} / ${ph.length}`:t('noPhotos');
  $('prevP').hidden=$('nextP').hidden=ph.length<2;
@@ -617,7 +644,51 @@ $('shot').addEventListener('scroll',()=>{const sc=$('shot'),n=sc.children.length
 $('prevP').onclick=()=>goPhoto(-1);$('nextP').onclick=()=>goPhoto(1);
 $('prevL').onclick=()=>open(cur-1);$('nextL').onclick=()=>open(cur+1);
 $('close').onclick=close;
+// 写真の全画面表示
+let lbI=0,lbFrom=null;
+const lbOpen=()=>!$('lb').hidden;
+function lbPhotos(){const p=items[cur];return (p&&p.photos)||[]}
+function lbSync(){
+ const ph=lbPhotos(),n=ph.length;if(!n)return;
+ $('lbcap').textContent=L(ph[lbI],'caption');$('lbnum').textContent=n>1?`${lbI+1} / ${n}`:'';
+ $('lbp').disabled=lbI===0;$('lbn').disabled=lbI===n-1;
+}
+function openLb(i){
+ const p=items[cur],ph=lbPhotos();if(!ph.length)return;
+ lbFrom=document.activeElement;lbI=Math.max(0,Math.min(ph.length-1,i));
+ const lb=$('lb'),tr=$('lbt');
+ tr.innerHTML=ph.map((f,k)=>`<figure><img src="${esc(f.src)}" alt="${esc(L(f,'caption')||title(p))}"${Math.abs(k-lbI)>1?' loading="lazy"':''}></figure>`).join('');
+ $('lbp').hidden=$('lbn').hidden=ph.length<2;
+ lb.hidden=false;document.documentElement.classList.add('lb-open');
+ tr.scrollLeft=tr.clientWidth*lbI;lbSync();
+ requestAnimationFrame(()=>lb.classList.add('show'));
+ $('lbx').focus();
+}
+function closeLb(){
+ if(!lbOpen())return;
+ const lb=$('lb');lb.classList.remove('show');lb.hidden=true;document.documentElement.classList.remove('lb-open');$('lbt').innerHTML='';
+ // パネル側の写真も、全画面で最後に見ていた写真に合わせる
+ const sc=$('shot');sc.scrollLeft=sc.clientWidth*lbI;
+ const b=sc.children[lbI]&&sc.children[lbI].querySelector('.zm');
+ (b||lbFrom)&&(b||lbFrom).focus({preventScroll:true});
+}
+function lbGo(d){const tr=$('lbt'),i=Math.max(0,Math.min(tr.children.length-1,lbI+d));tr.scrollTo({left:tr.clientWidth*i,behavior:reduce?'auto':'smooth'})}
+$('lbt').addEventListener('scroll',()=>{const tr=$('lbt'),i=Math.round(tr.scrollLeft/Math.max(1,tr.clientWidth));if(i!==lbI&&i<tr.children.length){lbI=i;lbSync()}},{passive:true});
+$('lbt').addEventListener('click',e=>{if(!e.target.closest('img'))closeLb()});
+$('lbx').onclick=closeLb;$('lbp').onclick=()=>lbGo(-1);$('lbn').onclick=()=>lbGo(1);
+addEventListener('resize',()=>{if(lbOpen())$('lbt').scrollLeft=$('lbt').clientWidth*lbI});
+$('shot').addEventListener('click',e=>{const f=e.target.closest('figure');if(f)openLb([...$('shot').children].indexOf(f))});
 addEventListener('keydown',e=>{
+ if(lbOpen()){
+  if(e.key==='Escape')closeLb();
+  else if(e.key==='ArrowRight')lbGo(1);
+  else if(e.key==='ArrowLeft')lbGo(-1);
+  else if(e.key==='Tab'){ // 全画面表示の中でフォーカスを回す
+   const bs=[...$('lb').querySelectorAll('button')].filter(b=>!b.hidden&&!b.disabled),k=bs.indexOf(document.activeElement);
+   e.preventDefault();bs[(k+(e.shiftKey?-1:1)+bs.length)%bs.length].focus();
+  }
+  return;
+ }
  if(cur<0){if(e.key==='Escape')zoomOut();return}
  if(e.key==='Escape')close();
  else if(e.key==='ArrowRight')goPhoto(1);

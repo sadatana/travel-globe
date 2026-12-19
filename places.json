@@ -1,5 +1,69 @@
 [
  {
+  "id": "japan-2026-12",
+  "name": "箱根 芦ノ湖",
+  "name_en": "",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.2558,
+  "lng": 139.1564,
+  "date": "2026-12",
+  "text": "",
+  "text_en": "",
+  "photos": [
+   {
+    "src": "photos/japan-2026-12-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-12-2.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-12-3.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-12-4.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-12-5.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-12-6.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-12-7.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-12-8.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-12-9.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-12-10.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
   "id": "hakone",
   "name": "箱根・芦ノ湖",
   "name_en": "Lake Ashi, Hakone",
@@ -64,6 +128,178 @@
   ]
  },
  {
+  "id": "japan-2026-05",
+  "name": "石川県 金沢",
+  "name_en": "",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 36.5654,
+  "lng": 136.6623,
+  "date": "2026-05",
+  "text": "",
+  "text_en": "",
+  "photos": [
+   {
+    "src": "photos/japan-2026-05-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-05-2.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-05-3.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-05-4.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-05-5.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-05-6.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-05-7.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-05-8.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-05-9.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "japan-2026-03",
+  "name": "ポケパークカントー",
+  "name_en": "",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.6258,
+  "lng": 139.5217,
+  "date": "2026-03",
+  "text": "",
+  "text_en": "",
+  "photos": [
+   {
+    "src": "photos/japan-2026-03-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-03-2.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-03-3.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-03-4.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-03-5.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-03-6.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-03-7.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-03-8.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-03-9.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2026-03-10.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "japan-2025-12",
+  "name": "八景島シーパラダイス",
+  "name_en": "",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.3377,
+  "lng": 139.6469,
+  "date": "2025-12",
+  "text": "",
+  "text_en": "",
+  "photos": [
+   {
+    "src": "photos/japan-2025-12-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2025-12-2.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2025-12-3.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2025-12-4.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2025-12-5.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2025-12-6.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/japan-2025-12-7.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
   "id": "kyoto-2025-12",
   "name": "京都",
   "name_en": "Kyoto",
@@ -118,6 +354,51 @@
     "src": "photos/kyoto-2025-12-9.jpg",
     "caption": "光る卵が並ぶ部屋",
     "caption_en": "A room of glowing eggs"
+   },
+   {
+    "src": "photos/kyoto-2025-12-10.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/kyoto-2025-12-11.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/kyoto-2025-12-12.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/kyoto-2025-12-13.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/kyoto-2025-12-14.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/kyoto-2025-12-15.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/kyoto-2025-12-16.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/kyoto-2025-12-17.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/kyoto-2025-12-18.jpg",
+    "caption": "",
+    "caption_en": ""
    }
   ]
  },
@@ -335,6 +616,110 @@
     "src": "photos/disneysea-2026-08-7.jpg",
     "caption": "今日のベストスコア",
     "caption_en": "Today’s best score"
+   },
+   {
+    "src": "photos/disneysea-2026-08-8.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/disneysea-2026-08-9.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/disneysea-2026-08-10.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/disneysea-2026-08-11.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/disneysea-2026-08-12.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/disneysea-2026-08-13.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/disneysea-2026-08-14.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "australia-2023-11",
+  "name": "エアリービーチ",
+  "name_en": "",
+  "country": "オーストラリア",
+  "country_en": "Australia",
+  "lat": -20.2694,
+  "lng": 148.7182,
+  "date": "2023-11",
+  "text": "",
+  "text_en": "",
+  "photos": [
+   {
+    "src": "photos/australia-2023-11-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/australia-2023-11-2.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/australia-2023-11-3.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/australia-2023-11-4.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/australia-2023-11-5.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/australia-2023-11-6.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/australia-2023-11-7.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/australia-2023-11-8.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/australia-2023-11-9.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/australia-2023-11-10.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/australia-2023-11-11.jpg",
+    "caption": "",
+    "caption_en": ""
    }
   ]
  }

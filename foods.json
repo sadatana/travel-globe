@@ -24,6 +24,30 @@
   ]
  },
  {
+  "id": "20261207-yokohama",
+  "name": "麺処 にぼし香 横浜アソビル店",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-12-07",
+  "lat": 35.4637,
+  "lng": 139.6222,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20261207-yokohama-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
   "id": "20261207-niboshika",
   "name": "麺処 にぼし香 横浜アソビル店",
   "name_en": "Menya Niboshika (Yokohama Asobuild)",
@@ -44,6 +68,30 @@
     "src": "photos/food-20261207-niboshika-1.jpg",
     "caption": "緑のソースをのせた和え麺",
     "caption_en": "Noodles with a green sauce"
+   }
+  ]
+ },
+ {
+  "id": "20261201-odawara",
+  "name": "小田原駅 魚國",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "小田原市",
+  "area_en": "Odawara",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-12-01",
+  "lat": 35.2558,
+  "lng": 139.1564,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20261201-odawara-1.jpg",
+    "caption": "",
+    "caption_en": ""
    }
   ]
  },
@@ -72,6 +120,30 @@
   ]
  },
  {
+  "id": "20261116-chuo",
+  "name": "花山うどん 日本橋店",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "中央区",
+  "area_en": "Chuo",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-11-16",
+  "lat": 35.6811,
+  "lng": 139.7744,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20261116-chuo-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
   "id": "20261116-hanayama-nihonbashi",
   "name": "花山うどん 日本橋店",
   "name_en": "Hanayama Udon (Nihonbashi)",
@@ -92,6 +164,30 @@
     "src": "photos/food-20261116-hanayama-nihonbashi-1.jpg",
     "caption": "幅広の鬼ひも川と釜めし",
     "caption_en": "Extra-wide udon with a kamameshi rice pot"
+   }
+  ]
+ },
+ {
+  "id": "20261111-yokohama",
+  "name": "とらきち家 光 白楽店",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-11-11",
+  "lat": 35.4848,
+  "lng": 139.6277,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20261111-yokohama-1.jpg",
+    "caption": "",
+    "caption_en": ""
    }
   ]
  },
@@ -144,6 +240,35 @@
   ]
  },
  {
+  "id": "20261102-yokohama",
+  "name": "中華そば みなと橋 新綱島店",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-11-02",
+  "lat": 35.5356,
+  "lng": 139.6361,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20261102-yokohama-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20261102-yokohama-2.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
   "id": "20261102-minatobashi",
   "name": "中華そば みなと橋 新綱島店",
   "name_en": "Chuka Soba Minatobashi (Shin-Tsunashima)",
@@ -169,6 +294,35 @@
     "src": "photos/food-20261102-minatobashi-2.jpg",
     "caption": "店先のお品書き",
     "caption_en": "The menu board outside"
+   }
+  ]
+ },
+ {
+  "id": "20261029-yokohama",
+  "name": "日本料理きたやま 新横浜店",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-10-29",
+  "lat": 35.5085,
+  "lng": 139.612,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20261029-yokohama-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20261029-yokohama-2.jpg",
+    "caption": "",
+    "caption_en": ""
    }
   ]
  },
@@ -202,6 +356,30 @@
   ]
  },
  {
+  "id": "20261001-yokohama",
+  "name": "牛たんとろろ麦飯 ねぎし 新横浜店",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-10-01",
+  "lat": 35.5086,
+  "lng": 139.6186,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20261001-yokohama-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
   "id": "20261001-negishi-shinyokohama",
   "name": "牛たんとろろ麦めし ねぎし 新横浜店",
   "name_en": "Negishi (Shin-Yokohama)",
@@ -222,6 +400,35 @@
     "src": "photos/food-20261001-negishi-shinyokohama-1.jpg",
     "caption": "ハンバーグと牛たん、とろろ",
     "caption_en": "Hamburg steak, beef tongue and grated yam"
+   }
+  ]
+ },
+ {
+  "id": "20260912-yokohama",
+  "name": "ハングリータイガー ハンマーヘッド店",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-09-12",
+  "lat": 35.4564,
+  "lng": 139.6414,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260912-yokohama-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20260912-yokohama-2.jpg",
+    "caption": "",
+    "caption_en": ""
    }
   ]
  },
@@ -255,6 +462,30 @@
   ]
  },
  {
+  "id": "20260911-meguro",
+  "name": "スープストック 中目黒店",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "目黒区",
+  "area_en": "Meguro",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-09-11",
+  "lat": 35.6448,
+  "lng": 139.6993,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260911-meguro-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
   "id": "20260911-soup-stock",
   "name": "スープストックトーキョー 中目黒店",
   "name_en": "Soup Stock Tokyo (Nakameguro)",
@@ -275,6 +506,35 @@
     "src": "photos/food-20260911-soup-stock-1.jpg",
     "caption": "カレーとスープのセット",
     "caption_en": "Curry and a cup of soup"
+   }
+  ]
+ },
+ {
+  "id": "20260515-yokohama-2",
+  "name": "家系総本山 吉村家",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-05-15",
+  "lat": 35.4631,
+  "lng": 139.6151,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260515-yokohama-2-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20260515-yokohama-2-2.jpg",
+    "caption": "",
+    "caption_en": ""
    }
   ]
  },
@@ -308,6 +568,30 @@
   ]
  },
  {
+  "id": "20260502-kanazawa-2",
+  "name": "さぶろうべい 尾山町店",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "金沢市",
+  "area_en": "Kanazawa",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-05-02",
+  "lat": 36.5695,
+  "lng": 136.6554,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260502-kanazawa-2-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
   "id": "20260502-kanazawa",
   "name": "さぶろうべい 尾山町店",
   "name_en": "Saburobei (Oyama-machi)",
@@ -328,6 +612,79 @@
     "src": "photos/food-20260502-kanazawa-1.jpg",
     "caption": "お店の外観",
     "caption_en": "Storefront"
+   }
+  ]
+ },
+ {
+  "id": "20260501-kanazawa-3",
+  "name": "まわる寿司 もりもり寿司 金沢駅前店",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "金沢市",
+  "area_en": "Kanazawa",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-05-01",
+  "lat": 36.5793,
+  "lng": 136.6497,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260501-kanazawa-3-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20260501-kanazawa-3-2.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20260501-kanazawa-3-3.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20260501-kanazawa-3-4.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20260501-kanazawa-3-5.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20260501-kanazawa-4",
+  "name": "餡屋 MUSUBI 東茶屋街店",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "金沢市",
+  "area_en": "Kanazawa",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-05-01",
+  "lat": 36.5728,
+  "lng": 136.6667,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260501-kanazawa-4-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20260501-kanazawa-4-2.jpg",
+    "caption": "",
+    "caption_en": ""
    }
   ]
  },
@@ -401,6 +758,35 @@
     "src": "photos/food-20260501-kanazawa-2-2.jpg",
     "caption": "きなこのおはぎ",
     "caption_en": "Kinako ohagi"
+   }
+  ]
+ },
+ {
+  "id": "20260419-shibuya-2",
+  "name": "ゴールドラッシュ 渋谷店",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "渋谷区",
+  "area_en": "Shibuya",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-04-19",
+  "lat": 35.6624,
+  "lng": 139.6983,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260419-shibuya-2-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20260419-shibuya-2-2.jpg",
+    "caption": "",
+    "caption_en": ""
    }
   ]
  },

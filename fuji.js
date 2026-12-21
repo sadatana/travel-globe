@@ -133,6 +133,19 @@ async function run() {
        vec3 n=normalize(vec3(hAt(vW.xz-vec2(e,0))-hAt(vW.xz+vec2(e,0)),2.*e,hAt(vW.xz-vec2(0,e))-hAt(vW.xz+vec2(0,e))));
        vec2 tx=vec2(1./2048.,0.);float l0=dot(texture2D(map,uv).rgb,vec3(.3,.59,.11));
        n=normalize(n+vec3(l0-dot(texture2D(map,uv+tx.xy).rgb,vec3(.3,.59,.11)),0.,l0-dot(texture2D(map,uv+tx.yx).rgb,vec3(.3,.59,.11)))*1.6);
+       // 寄ったときだけ、衛星画像(1ドット10m)に無い細かい岩肌と雪の凹凸をノイズで足す
+       float nr=smoothstep(5200.,1300.,distance(cameraPosition,vW))*smoothstep(2500.,3000.,vW.y);
+       if(nr>.01){
+        vec2 q=(vW.xz+vec2(.55,-.55)*vW.y)/34.;
+        float a=fbm(q),ax=fbm(q+vec2(.09,0.)),ay=fbm(q+vec2(0.,.09)),big=n2(q*.31+5.);
+        float warm=smoothstep(.82,1.02,t.r/max(t.b,.001));                       // 青い影の中の雪は岩にしない
+        float fine=fbm(q*4.3+11.);                                               // 岩と雪の境目を細かくざらつかせる
+        float rock=warm*(1.-smoothstep(-.1,.12,l0-.27+(a-.5)*.3+(fine-.5)*.55+(big-.5)*.1));
+        vec3 rc=mix(vec3(.028,.024,.024),vec3(.165,.135,.118),smoothstep(.25,.75,a*.5+fine*.5));
+        vec3 sc=t*(.8+.2*a+.22*fine)+warm*max(0.,.45-l0)*vec3(.4,.4,.42);
+        t=mix(t,mix(sc,rc,rock),nr*.9);
+        n=normalize(n+vec3(a-ax,0.,a-ay)*mix(2.6,6.,rock)*nr);
+       }
        float sh=shade(vW+n*6.),dif=max(dot(n,sun),0.)*sh;
        float snow=smoothstep(.35,.7,l0);
        vec3 v=normalize(cameraPosition-vW);

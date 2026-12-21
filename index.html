@@ -37,7 +37,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .top{position:absolute;z-index:5;inset:0 0 auto;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding:14px max(4vw,16px);color:#eceef4}
 .top b{font-size:17px;font-weight:560;letter-spacing:.14em}
 .top nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}
-.lang{display:flex;border:1px solid rgba(255,255,255,.3);border-radius:999px;overflow:hidden}.lang button{min-height:36px;min-width:44px;padding:0 12px;border:0;background:transparent;color:#eceef4;font-size:14px}.lang button[aria-pressed=true]{background:#eceef4;color:#10162b;font-weight:600}.top .right{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px}
+.lang{display:flex;border:1px solid rgba(255,255,255,.3);border-radius:999px}.lang button{border-radius:999px;min-height:36px;min-width:44px;padding:0 12px;border:0;background:transparent;color:#eceef4;font-size:14px}.lang button[aria-pressed=true]{background:#eceef4;color:#10162b;font-weight:600}.top .right{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px}
 .mode{display:flex;gap:2px;padding:3px;border:1px solid rgba(255,255,255,.3);border-radius:999px;background:rgba(16,22,43,.6)}.mode button{min-height:38px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:#eceef4;font-size:14px;font-weight:500}.mode button[aria-pressed=true]{background:var(--acc);color:#10162b}
 .soccer{--been:#3fd28b;--acc:#3fd28b}
 .food{--been:#ffc23d;--acc:#ffc23d}.food #cPlaces{display:none}
@@ -88,7 +88,7 @@ body:not(.soccer):not(.food) .zbar [data-stage=close]{display:none}
 .tcredit{position:absolute;z-index:3;right:max(4vw,16px);bottom:66px;margin:0;font-size:11px;color:#c3c8d6;text-shadow:0 0 3px #000;display:none}
 .tiles .tcredit{display:block}
 .tiles .intro,.tiles .hint{text-shadow:0 0 4px #000,0 0 10px #000,0 0 18px #000}
-.hint{position:absolute;z-index:3;left:max(4vw,16px);bottom:18px;font-size:13px;color:#a5abba;margin:0}
+.hint{position:absolute;z-index:3;left:calc(max(4vw,16px) + 58px);bottom:26px;font-size:13px;color:#a5abba;margin:0}
 .loading{position:absolute;inset:0;display:grid;place-items:center;color:#a5abba;font-size:15px}
 .sheet{position:absolute;z-index:6;top:76px;right:max(2vw,12px);bottom:20px;width:min(clamp(400px,36vw,500px),92vw);background:var(--card);color:var(--ink);border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.45);overflow-y:auto;transform:translateX(30px);opacity:0;pointer-events:none;transition:transform .35s,opacity .35s}
 .sheet.open{transform:none;opacity:1;pointer-events:auto}
@@ -104,6 +104,13 @@ body:not(.soccer):not(.food) .zbar [data-stage=close]{display:none}
 .ctl span{font-size:13px;color:var(--mute)}
 .ib{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;font-size:18px}
 .ib:hover{border-color:var(--acc)}
+/* アイコン: 線の太さと大きさをそろえた SVG(文字の記号はフォントで位置がずれるため) */
+.ico{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.lbp .ico,.lbn .ico{width:26px;height:26px}
+.rot{position:absolute;z-index:4;left:max(4vw,16px);bottom:14px;width:44px;height:44px;padding:0;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(16,22,43,.8);color:#eceef4;display:grid;place-items:center;transition:border-color .2s}
+.rot:hover{border-color:var(--acc)}
+.rot .ico{width:18px;height:18px}.rot .i-play{fill:currentColor;stroke-width:1.5}
+.rot .i-play,.rot[aria-pressed=true] .i-pause{display:none}.rot[aria-pressed=true] .i-play{display:block}
 .x{position:absolute;top:10px;right:10px;z-index:2;background:rgba(0,0,0,.5);color:#fff;border:0}
 .body{padding:6px 22px 22px}
 .body h2{font-size:28px;line-height:1.2;margin:6px 0 4px}
@@ -117,8 +124,8 @@ body:not(.soccer):not(.food) .zbar [data-stage=close]{display:none}
 .band h2.sec{font-size:clamp(26px,3vw,36px);line-height:1.2;margin:0 0 8px;font-weight:340;letter-spacing:.03em}
 .lead{color:var(--mute);margin:0 0 26px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:18px}
-.card{display:block;text-align:start;padding:0;border:1px solid var(--line);background:var(--card);border-radius:14px;overflow:hidden;transition:transform .2s,border-color .2s}
-.card:hover{transform:translateY(-3px);border-color:var(--acc)}
+.card{display:block;text-align:start;padding:0;border:1px solid var(--line);background:var(--card);border-radius:14px;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.card:hover{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc),0 10px 28px rgba(0,0,0,.18)}
 .card img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
 .card div{padding:12px 16px 14px}
 .card h3{margin:0;font-size:19px}
@@ -153,7 +160,7 @@ html.lb-open{overflow:hidden}
  .mode button{flex:1}
  .intro{position:relative;top:auto;left:auto;max-width:none;padding:8px max(4vw,16px) 0}
  .fig{position:relative;height:min(100vw,560px)}
- .zbar{bottom:10px;right:10px}.tcredit{bottom:62px;right:12px}
+ .zbar{bottom:10px;right:10px}.rot{left:10px;bottom:10px}.tcredit{bottom:62px;right:12px}
  .hint{position:relative;left:auto;bottom:auto;padding:0 max(4vw,16px) 18px}
  .sheet{position:fixed;top:auto;left:0;right:0;bottom:0;width:auto;max-height:78vh;border-radius:18px 18px 0 0;transform:translateY(40px)}
 }
@@ -169,10 +176,10 @@ html.lb-open{overflow:hidden}
  .intro p{display:none}
  h1{font-size:19px;line-height:1.35;margin:0}
  .stats{flex:none;gap:14px;margin:0}
- .stats div{font-size:11px;line-height:1.3;text-align:center}.stats strong{font-size:26px}
+ .stats div{font-size:13px;line-height:1.3;text-align:center}.stats strong{font-size:26px}
  .hint{display:none}
  .zbar button{min-height:36px;padding:0 11px;font-size:13px}
- .cbar{max-width:calc(100% - 20px);padding:6px 8px;gap:4px 10px}.cbar button{min-height:38px;padding:0 10px;font-size:13px}.cbar b{font-size:16px}.cbar small{font-size:12px}
+ .cbar{max-width:calc(100% - 20px);padding:6px 8px;gap:4px 10px}.cbar button{min-height:38px;padding:0 10px;font-size:13px}.cbar b{font-size:16px}.cbar small{font-size:13px}
  .skip{bottom:12px;right:12px}
  .sheet{max-height:86svh}
  .shot img{aspect-ratio:4/3}
@@ -190,26 +197,31 @@ html.lb-open{overflow:hidden}
  .card{border-radius:12px}
  .card div{padding:8px 10px 10px}
  .card h3{font-size:15px;line-height:1.4}
- .card p{font-size:12px;line-height:1.5}
+ .card p{font-size:13px;line-height:1.5}
  .about p{font-size:14px;line-height:1.8}
- footer{padding:18px 14px;font-size:12px}
+ footer{padding:18px 14px;font-size:13px}
+ /* 指で押す範囲を 44px 以上に(見た目の大きさはそのまま、透明な当たり判定を上下に広げる) */
+ .lang button,.mode button,.zbar button,.cbar button,.ctl .ib,.lbp,.lbn{position:relative}
+ .lang button::after,.mode button::after,.zbar button::after,.cbar button::after,.ctl .ib::after,.lbp::after,.lbn::after{content:'';position:absolute;inset:-6px 0}
+ .ctl .ib::after,.lbp::after,.lbn::after{inset:-3px}
 }
 /* オープニング: 星が流れる中を遠くから地球儀へ近づき、着いたら文字とピンが現れる */
 .warp{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0;transition:opacity .9s}
 .intro-on .warp{opacity:1}
 .stars{transition:opacity 1s}
 .intro-on .stars{opacity:0}
-.top>*,.top .right>*,.intro,.hint,.zbar{transition:opacity .9s ease,transform .9s ease}
-.intro{transition-delay:.15s}.hint,.zbar{transition-delay:.3s}
-.intro-on .top>*,.intro-on .top .right>*,.intro-on .intro,.intro-on .hint,.intro-on .zbar{opacity:0;pointer-events:none}
+.top>*,.top .right>*,.intro,.hint,.zbar,.rot{transition:opacity .9s ease,transform .9s ease}
+.intro{transition-delay:.15s}.hint,.zbar,.rot{transition-delay:.3s}
+.intro-on .top>*,.intro-on .top .right>*,.intro-on .intro,.intro-on .hint,.intro-on .zbar,.intro-on .rot{opacity:0;pointer-events:none}
 .intro-on .intro{transform:translateY(14px)}
 /* 可変フォント: オープニングの終わりに見出しと数字が極細から少しずつ太る。ボタンは触れると少し太る */
 h1,.stats strong{transition:font-weight 1.6s ease .2s}
 .intro-on h1,.intro-on .stats strong{font-weight:200}
-.mode button,.zbar button,.top nav a{transition:font-weight .25s}
+.mode button,.zbar button,.lang button,.top nav a{transition:background-color .2s,color .2s}
 /* セリフ体は字が上寄りに見えるので、丸ボタンの文字を少し下げて真ん中にそろえる */
 .mode button,.zbar button,.lang button{padding-top:.22em}
-.mode button:hover,.zbar button:hover,.top nav a:hover{font-weight:620}
+.mode button:not([aria-pressed=true]):hover,.zbar button:not([aria-pressed=true]):hover,.lang button:not([aria-pressed=true]):hover{background:rgba(255,255,255,.14)}
+.top nav a:hover{color:var(--acc)}
 .intro-on .pin{visibility:hidden}
 .intro-done .pin .dot{animation:pop .6s .2s cubic-bezier(.3,1.6,.5,1) both}
 @keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
@@ -242,6 +254,7 @@ h1,.stats strong{transition:font-weight 1.6s ease .2s}
   <div class="loading" id="loading" data-i18n="loading">地球儀を読み込んでいます…</div>
   <div class="zbar" id="zbar" role="group" data-i18n-aria="zoomGroup" aria-label="拡大"><button type="button" data-stage="earth" data-i18n="zEarth" aria-pressed="true">地球</button><button type="button" data-stage="japan" data-i18n="zJapan" aria-pressed="false">日本</button><button type="button" data-stage="kanto" data-i18n="zKanto" aria-pressed="false">関東</button><button type="button" data-stage="close" data-i18n="zClose" aria-pressed="false">スタジアム</button></div>
   <p class="tcredit"><a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener" data-i18n="tCredit">地図: 国土地理院</a></p>
+  <button type="button" class="rot" id="rot" data-i18n-aria="rotStop" aria-label="回転を止める" hidden><svg class="ico i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg><svg class="ico i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg></button>
   <div class="tip" id="tip" role="status" aria-live="polite"></div>
   <div id="globe" role="img" data-i18n-aria="globeAria" aria-label="回転する地球儀。行った場所にピンが立っています"></div>
  </div>
@@ -249,9 +262,9 @@ h1,.stats strong{transition:font-weight 1.6s ease .2s}
  <button type="button" class="skip" id="skip" data-i18n="skip">スキップ</button>
 
  <aside class="sheet" id="sheet" aria-label="場所の詳細" data-i18n-aria="sheet" aria-hidden="true">
-  <button class="ib x" id="close" data-i18n-aria="close" aria-label="閉じる">✕</button>
+  <button class="ib x" id="close" data-i18n-aria="close" aria-label="閉じる"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
   <div class="shot" id="shot"></div>
-  <div class="ctl"><button class="ib" id="prevP" data-i18n-aria="prevPhoto" aria-label="前の写真">‹</button><span id="count"></span><button class="ib" id="nextP" data-i18n-aria="nextPhoto" aria-label="次の写真">›</button></div>
+  <div class="ctl"><button class="ib" id="prevP" data-i18n-aria="prevPhoto" aria-label="前の写真"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><span id="count"></span><button class="ib" id="nextP" data-i18n-aria="nextPhoto" aria-label="次の写真"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></div>
   <div class="body">
    <h2 id="pName"></h2>
    <p class="meta" id="pMeta"></p>
@@ -280,9 +293,9 @@ h1,.stats strong{transition:font-weight 1.6s ease .2s}
 </section>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="写真" data-i18n-aria="viewer" hidden>
  <div class="lbt" id="lbt"></div>
- <button class="ib lbx" id="lbx" data-i18n-aria="close" aria-label="閉じる">✕</button>
- <button class="ib lbp" id="lbp" data-i18n-aria="prevPhoto" aria-label="前の写真">‹</button>
- <button class="ib lbn" id="lbn" data-i18n-aria="nextPhoto" aria-label="次の写真">›</button>
+ <button class="ib lbx" id="lbx" data-i18n-aria="close" aria-label="閉じる"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+ <button class="ib lbp" id="lbp" data-i18n-aria="prevPhoto" aria-label="前の写真"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+ <button class="ib lbn" id="lbn" data-i18n-aria="nextPhoto" aria-label="次の写真"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
  <p class="lbc"><span id="lbcap"></span><span id="lbnum"></span></p>
 </div>
 <footer data-i18n="footer">旅の地球儀 ・ 地球の画像 NASA Blue Marble ・ 国境データ Natural Earth</footer>
@@ -312,7 +325,7 @@ const T={
   s_hint:'ドラッグで回転 ・ 色のついた国を押すと拡大 ・ ピンを押すと試合の詳細',s_sheet:'試合の詳細',
   s_prevPlace:'← 前の試合',s_nextPlace:'次の試合 →',s_lead:'新しい順に並んでいます。押すと地球儀がそのスタジアムまで回ります。',
   s_nIn:n=>n+'試合:',also:'このスタジアムで観たほかの試合',none:'まだありません。',
-  modeFood:'食べ物',skip:'スキップ',
+  modeFood:'食べ物',skip:'スキップ',rotStop:'地球儀の回転を止める',rotStart:'地球儀の回転を再開する',
   // 食べ物表示のときは f_ 付きの文言が優先される
   f_navPlaces:'行ったお店',f_h1:'食べた味を、地球儀で。',f_intro:'黄色のピンは行ったお店です。押すと、食べたものと写真、ひと言が開きます。',
   f_units:(a,b)=>['軒','か国'],f_globeAria:'回転する地球儀。行った飲食店にピンが立っています',
@@ -335,7 +348,7 @@ const T={
   s_hint:'Drag to spin · Tap a coloured country to zoom in · Tap a pin for the match',s_sheet:'Match details',
   s_prevPlace:'← Previous match',s_nextPlace:'Next match →',s_lead:'Newest first. Tap one to spin the globe to the stadium.',
   s_nIn:n=>n+(n===1?' match: ':' matches: '),also:'Other matches I saw at this stadium',none:'Nothing here yet.',
-  modeFood:'Food',skip:'Skip',
+  modeFood:'Food',skip:'Skip',rotStop:'Pause globe rotation',rotStart:'Resume globe rotation',
   f_navPlaces:'Restaurants',f_h1:'Places I’ve eaten, on a globe.',f_intro:'Yellow pins are restaurants. Tap one to see what I ate, with photos and a few words.',
   f_units:(a,b)=>[a===1?'restaurant':'restaurants',b===1?'country':'countries'],f_globeAria:'A spinning globe with pins on restaurants I’ve visited',
   f_hint:'Drag to spin · Touch or slide over pins for names · Tap a pin for the restaurant',f_sheet:'Restaurant details',
@@ -412,7 +425,7 @@ function introEnd(ms){
  if(introState==='off'||introState==='done')return;
  introState='done';clearTimeout(introT);
  for(const [k,f] of skipOn)removeEventListener(k,f,true);
- if(world){world.pointOfView(IN.to,ms);const c=world.controls();c.enabled=true;c.autoRotate=!reduce}
+ if(world){world.pointOfView(IN.to,ms);const c=world.controls();c.enabled=true;c.autoRotate=!reduce&&!paused}
  root.classList.remove('intro-on','intro-run');root.classList.add('intro-done');
  warp.speed(.02);warp.stop();
 }
@@ -427,7 +440,7 @@ const COL={travel:[255,122,89],soccer:[63,210,139],food:[255,194,61]};
 const rgba=a=>`rgba(${COL[mode].join(',')},${a})`;
 // data: 旅(places.json)・サッカー(matches.json)・食べ物(foods.json)。pins はピン1本ごとのまとまり(試合はスタジアム単位、食べ物はお店単位)
 let data={travel:[],soccer:[],food:[]},been={travel:[],soccer:[],food:[]},pins={travel:[],soccer:[],food:[]};
-let items=[],cur=-1,zc=null,hover=null,resumeT=0;
+let items=[],cur=-1,zc=null,hover=null,resumeT=0,paused=false;
 const fig=$('fig'),el=$('globe');
 let world=null;
 try{
@@ -522,7 +535,12 @@ const scrubEnd=e=>{if(!scrub||e.pointerId!==scrub.id)return;const moved=scrub.mo
 addEventListener('pointerup',scrubEnd);addEventListener('pointercancel',scrubEnd);
 el.addEventListener('pointerdown',()=>{if(!scrub)hideTip()});
 function repaint(){if(world)world.polygonCapColor(world.polygonCapColor()).polygonSideColor(world.polygonSideColor()).polygonStrokeColor(world.polygonStrokeColor()).polygonAltitude(world.polygonAltitude())}
-function scheduleResume(){clearTimeout(resumeT);if(reduce||!world)return;resumeT=setTimeout(()=>{if(cur<0&&!zc&&stage==='earth')world.controls().autoRotate=true},3000)}
+// 自動で回る地球儀を止める/再開するボタン(動きを減らす設定のときは回らないので出さない)
+{const b=$('rot');if(world&&!reduce)b.hidden=false;
+ b.onclick=()=>{paused=!paused;b.setAttribute('aria-pressed',paused);b.dataset.i18nAria=paused?'rotStart':'rotStop';b.setAttribute('aria-label',t(b.dataset.i18nAria));
+  if(!world)return;const c=world.controls();clearTimeout(resumeT);
+  if(paused)c.autoRotate=false;else if(cur<0&&!zc&&stage==='earth')c.autoRotate=true}}
+function scheduleResume(){clearTimeout(resumeT);if(reduce||!world||paused)return;resumeT=setTimeout(()=>{if(cur<0&&!zc&&stage==='earth')world.controls().autoRotate=true},3000)}
 // 近づいたら国土地理院の航空写真タイルに切り替える(遠いときは同梱の衛星画像)
 const GSI=(x,y,l)=>`https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/${l}/${x}/${y}.jpg`;
 let tiles=false,stage='earth';

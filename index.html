@@ -5,12 +5,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>旅の地球儀</title>
 <script>
-// オープニング(宇宙から地球儀へ近づく)を出すときは、文字がちらつかないよう最初から隠しておく。
+// オープニング(宇宙から地球儀へ近づく。初回はその前に富士山)を出すときは、文字がちらつかないよう最初から隠しておく。
 // 場所への直接リンク(#kyoto など)と「動きを減らす」設定のときは出さない。8秒たっても始まらなければ必ず表示に戻す。
 (function(){var d=document.documentElement;
  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!/^#?(soccer|food)?$/.test(location.hash))return;
  d.classList.add('intro-on');
- setTimeout(function(){if(!d.classList.contains('intro-run')&&!d.classList.contains('intro-done'))d.classList.remove('intro-on')},8000);
+ // 富士山のオープニング(fuji.js)は毎回(本人の希望)。?opening=space なら宇宙の短い演出だけ
+ var f=!/[?&]opening=space\b/.test(location.search);
+ if(f)d.classList.add('fuji-on');
+ setTimeout(function(){if(!d.classList.contains('intro-run')&&!d.classList.contains('intro-done'))d.classList.remove('intro-on','fuji-on')},f?30000:8000);
 })();
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -228,10 +231,42 @@ h1,.stats strong{transition:font-weight 1.6s ease .2s}
 .skip{position:absolute;z-index:7;right:max(4vw,16px);bottom:16px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(16,22,43,.55);color:#eceef4;font-size:14px;opacity:0;pointer-events:none;transition:opacity .4s}
 .intro-on .skip{opacity:1;pointer-events:auto}
 .skip:hover{border-color:var(--acc)}
+/* 富士山オープニング(fuji.js): 画面全体を覆う。読み込み画面 → 富士山の3D → 光のトンネル */
+.fuji{position:fixed;inset:0;z-index:60;background:#070b18;color:#eceef4;transition:opacity .9s ease;display:none}
+.fuji-on .fuji,.fuji.out{display:block}
+.fuji-on body{overflow:hidden}
+.fuji.out{opacity:0;pointer-events:none}
+.fuji canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fload{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;background:radial-gradient(ellipse at 50% 120%,#1b2a52 0%,#070b18 62%);transition:opacity .8s ease;text-align:center}
+.fuji.live .fload{opacity:0;pointer-events:none}
+.fl-site{font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:#a5abba}
+.fl-mt{width:min(240px,56vw);height:auto;overflow:visible}
+.fl-pct{font:200 clamp(34px,7vw,52px)/1 "Newsreader",serif;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.fl-msg{font-size:14px;color:#a5abba;margin:0}
+.fcap{position:absolute;left:max(4vw,18px);bottom:max(5vh,28px);color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.45);opacity:0;transform:translateY(10px);transition:opacity 1s ease,transform 1s ease;pointer-events:none}
+.fcap.on{opacity:1;transform:none}
+.fc-name{display:block;font:300 clamp(30px,5vw,52px)/1.1 "Newsreader","Noto Serif JP",serif;letter-spacing:.08em}
+.fc-sub{display:block;margin-top:6px;font-size:13px;letter-spacing:.14em;opacity:.85}
+.fuji-on .skip{position:fixed;z-index:61}
 @media(prefers-reduced-motion:reduce){.pin .ring{animation:none;opacity:0}.sheet,.lb,.card,h1,.stats strong,.mode button,.zbar button,.top nav a{transition:none}}
 </style>
 </head>
 <body>
+<div class="fuji" id="fuji" aria-hidden="true">
+ <canvas id="fujiCv"></canvas><canvas id="fujiFx"></canvas>
+ <div class="fload">
+  <span class="fl-site">旅の地球儀</span>
+  <svg class="fl-mt" viewBox="0 0 240 100" aria-hidden="true">
+   <defs><clipPath id="flClip"><path d="M0 100 L86 22 Q93 16 100 19 L108 15 Q114 12 121 17 L131 14 Q139 14 146 21 L240 100Z"/></clipPath></defs>
+   <path d="M0 100 L86 22 Q93 16 100 19 L108 15 Q114 12 121 17 L131 14 Q139 14 146 21 L240 100" fill="none" stroke="rgba(236,238,244,.35)" stroke-width="1.2"/>
+   <g clip-path="url(#flClip)"><rect id="flFill" x="0" y="100" width="240" height="100" fill="#ff7a59" opacity=".85"/>
+    <path d="M58 48 L86 22 Q93 16 100 19 L108 15 Q114 12 121 17 L131 14 Q139 14 146 21 L174 48 L160 42 L150 50 L138 40 L124 49 L112 39 L100 50 L88 41 L74 50Z" fill="#f4f6fb" opacity=".9"/></g>
+  </svg>
+  <span class="fl-pct">0%</span>
+  <p class="fl-msg">富士山へ向かっています…</p>
+ </div>
+ <p class="fcap"><span class="fc-name">富士山</span><span class="fc-sub">3,776 m ・ 35°21′N 138°44′E</span></p>
+</div>
 <header class="top">
  <b data-i18n="site">旅の地球儀</b>
  <div class="right">
@@ -298,8 +333,9 @@ h1,.stats strong{transition:font-weight 1.6s ease .2s}
  <button class="ib lbn" id="lbn" data-i18n-aria="nextPhoto" aria-label="次の写真"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
  <p class="lbc"><span id="lbcap"></span><span id="lbnum"></span></p>
 </div>
-<footer data-i18n="footer">旅の地球儀 ・ 地球の画像 NASA Blue Marble ・ 国境データ Natural Earth</footer>
+<footer data-i18n="footer">旅の地球儀 ・ 地球の画像 NASA Blue Marble ・ 国境データ Natural Earth ・ 富士山 Copernicus Sentinel-2 / AWS Terrain Tiles</footer>
 
+<script type="module" src="fuji.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/globe.gl@2.46.2/dist/globe.gl.min.js"></script>
@@ -314,7 +350,7 @@ const T={
   back:'← 地球全体へ',loading:'地球儀を読み込んでいます…',globeAria:'回転する地球儀。行った場所にピンが立っています',
   hint:'ドラッグで回転 ・ 色のついた国を押すと拡大 ・ ピンを押すと詳細',sheet:'場所の詳細',close:'閉じる',prevPhoto:'前の写真',nextPhoto:'次の写真',enlarge:'写真を大きく表示',viewer:'写真',
   prevPlace:'← 前の場所',nextPlace:'次の場所 →',lead:'新しい順に並んでいます。押すと地球儀がその場所まで回ります。',
-  footer:'旅の地球儀 ・ 地球の画像 NASA Blue Marble ・ 国境データ Natural Earth',
+  footer:'旅の地球儀 ・ 地球の画像 NASA Blue Marble ・ 国境データ Natural Earth ・ 富士山 Copernicus Sentinel-2 / AWS Terrain Tiles',
   noPhotos:'写真はまだありません',sample:'仮',nIn:n=>n+'か所:',sep:'、',noGL:'この端末では地球儀を表示できませんでした(WebGL が必要です)。',
   loadErr:'データを読み込めませんでした。再読み込みしてください。',
   date:(y,m,d)=>m?(d?`${y}年${m}月${d}日`:`${y}年${m}月`):`${y}年`,
@@ -338,7 +374,7 @@ const T={
   back:'← Whole globe',loading:'Loading the globe…',globeAria:'A spinning globe with pins on the places I’ve visited',
   hint:'Drag to spin · Tap a coloured country to zoom in · Tap a pin for details',sheet:'Place details',close:'Close',prevPhoto:'Previous photo',nextPhoto:'Next photo',enlarge:'View photo full screen',viewer:'Photo',
   prevPlace:'← Previous place',nextPlace:'Next place →',lead:'Newest first. Tap one to spin the globe to it.',
-  footer:'Travel Globe · Earth imagery: NASA Blue Marble · Borders: Natural Earth',
+  footer:'Travel Globe · Earth imagery: NASA Blue Marble · Borders: Natural Earth · Mt. Fuji: Copernicus Sentinel-2 / AWS Terrain Tiles',
   noPhotos:'No photos yet',sample:'Draft',nIn:n=>n+(n===1?' place: ':' places: '),sep:', ',noGL:'This device can’t show the globe (WebGL is required).',
   loadErr:'Couldn’t load the data. Please reload the page.',
   date:(y,m,d)=>m?new Date(Date.UTC(y,m-1,d||1)).toLocaleDateString('en-US',{year:'numeric',month:'short',day:d?'numeric':undefined,timeZone:'UTC'}):String(y),
@@ -380,7 +416,10 @@ if(INTRO)root.classList.add('intro-run');
 const IN={from:{lat:6,lng:-15,altitude:40},to:{lat:30,lng:135,altitude:FAR},ms:3400};
 const ease=p=>p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;      // ゆっくり出て、ゆっくり着く
 const easeV=p=>p<.5?12*p*p:3*Math.pow(-2*p+2,2);        // その速さ(星の流れる速さに使う)
-let introState=INTRO?'wait':'off',introT=0;
+let introState=INTRO?'wait':'off',introT=0,globeReady=false;
+// 初回は富士山のオープニング(fuji.js)が先。終わったら(fuji:done)ここから宇宙の場面へ続く
+let fujiOn=root.classList.contains('fuji-on');
+document.addEventListener('fuji:done',()=>{fujiOn=false;if(globeReady)introStart();else{clearTimeout(introT);introT=setTimeout(introStart,4000)}});
 // 星が奥から手前へ流れる層。カメラが速く動くほど長い線になる
 const warp=(()=>{
  const cv=$('warp');if(!INTRO||!cv||!cv.getContext)return {speed:()=>0,stop(){}};
@@ -409,7 +448,7 @@ const warp=(()=>{
  return {speed(n){v=n},stop(){setTimeout(()=>{alive=false;cancelAnimationFrame(raf);ctx.clearRect(0,0,w,h)},1000)}};
 })();
 function introStart(){
- if(introState!=='wait'||!world)return;
+ if(introState!=='wait'||!world||fujiOn)return;
  introState='run';const t0=performance.now();
  const step=now=>{
   if(introState!=='run')return;
@@ -424,6 +463,7 @@ function introStart(){
 function introEnd(ms){
  if(introState==='off'||introState==='done')return;
  introState='done';clearTimeout(introT);
+ if(fujiOn){fujiOn=false;document.dispatchEvent(new Event('fuji:skip'))}
  for(const [k,f] of skipOn)removeEventListener(k,f,true);
  if(world){world.pointOfView(IN.to,ms);const c=world.controls();c.enabled=true;c.autoRotate=!reduce&&!paused}
  root.classList.remove('intro-on','intro-run');root.classList.add('intro-done');
@@ -433,7 +473,7 @@ const skipOn=[['pointerdown',e=>introEnd(e.target.closest&&e.target.closest('#gl
 if(INTRO){
  for(const [k,f] of skipOn)addEventListener(k,f,{capture:true,passive:true});
  // 地球の画像がなかなか読み込めないときも6秒で始める
- introT=setTimeout(introStart,6000);
+ if(!fujiOn)introT=setTimeout(introStart,6000);
 }
 
 const COL={travel:[255,122,89],soccer:[63,210,139],food:[255,194,61]};
@@ -469,7 +509,7 @@ try{
    return b;
   })
   .htmlElementVisibilityModifier((e,v)=>{e.style.opacity=v?1:0;e.style.pointerEvents=v?'auto':'none'})
-  .onGlobeReady(()=>{const l=$('loading');if(l)l.remove();introStart()});
+  .onGlobeReady(()=>{const l=$('loading');if(l)l.remove();globeReady=true;introStart()});
  world.pointOfView(INTRO?IN.from:{lat:30,lng:135,altitude:FAR});
  const c=world.controls();c.autoRotate=!reduce&&!INTRO;c.enabled=!INTRO;c.autoRotateSpeed=.35;c.enableZoom=false;c.minDistance=100.4;c.zoomSpeed=.6;
  world.onZoom(onZoom);

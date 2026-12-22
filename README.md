@@ -87,3 +87,17 @@ Googleドライブ「旅の地球儀 写真/追加する写真」の中の「旅
 3. ドライブの「追加する写真」フォルダを、サービスアカウントのメールアドレスに「閲覧者」で共有する。
 4. GitHub のリポジトリの Settings → Secrets and variables → Actions で、Secret `GOOGLE_SA_JSON`(鍵の JSON をそのまま貼る)と Variable `INBOX_FOLDER_ID`(「追加する写真」フォルダの ID)を登録する。
 5. Settings → Actions → General → Workflow permissions で「Allow GitHub Actions to create and approve pull requests」をオンにする。
+
+## 一覧の見せ方
+下の一覧は表示ごとに形が違う(`index.html` の `listHTML`)。
+- 旅: 1か所が1本の写真の帯。帯の写真を押すと全画面、「地球儀で見る」で地球儀がその場所へ飛ぶ。
+- サッカー: 試合結果の表と成績。勝ち・引き分け・負けは `const MY=['横浜F・マリノス','日本']` のチームから見て、`score` から自動で数える(PK 戦は引き分け扱い)。
+- 食べ物: 料理の写真と料理名。`photos` の1枚目が表紙になるので、料理の写真を先頭に書く。
+
+## 小さい写真(photos/thumb/)
+一覧とパネルの小さい写真は、軽くするために `photos/thumb/` の縮小版を使う。写真を手で足したら `python tools/thumbs.py` を動かす(自動取り込みでは勝手に作られる)。作り忘れても、元の写真がそのまま表示される。
+
+## 地球儀の昼と夜(daynight.js)
+太陽の位置を現在時刻から計算し、夜の側に街明かり(`img/earth-lights.jpg`)を灯す。拡大すると夜の側も明るくなる。URL に `?now=2026-12-21T21:00+09:00` のように付けると、その時刻の見え方を確かめられる。
+
+シェアしたときの画像は `img/share.jpg`、タブのアイコンは `img/icon.svg` と `img/icon-180.png`。

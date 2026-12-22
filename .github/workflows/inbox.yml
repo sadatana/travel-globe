@@ -46,7 +46,7 @@ jobs:
           python-version: "3.12"
 
       - name: 必要なものを入れる
-        run: pip install pillow pillow-heif requests google-api-python-client google-auth
+        run: pip install pillow pillow-heif requests google-api-python-client google-auth opencv-python-headless==4.10.0.84
 
       - name: 写真を取り込む
         env:

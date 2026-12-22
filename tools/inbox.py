@@ -19,6 +19,8 @@ from datetime import datetime, timedelta, timezone
 import requests
 from PIL import Image, ImageOps
 
+from thumbs import make_thumbs
+
 try:
     import pillow_heif
     pillow_heif.register_heif_opener()
@@ -448,6 +450,7 @@ def main():
                 items.insert(i, x)
             save_json(os.path.join(ROOT, f), items)
         save_json(PROCESSED, processed)
+        make_thumbs()  # 一覧用の小さい写真
 
     lines = []
     if added:

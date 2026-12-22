@@ -706,6 +706,11 @@
   "text": "",
   "photos": [
    {
+    "src": "photos/food-20260501-kanazawa-4.jpg",
+    "caption": "まぐろ",
+    "caption_en": "Tuna"
+   },
+   {
     "src": "photos/food-20260501-kanazawa-1.jpg",
     "caption": "注文のタブレット",
     "caption_en": "Ordering tablet"
@@ -719,11 +724,6 @@
     "src": "photos/food-20260501-kanazawa-3.jpg",
     "caption": "店内",
     "caption_en": "Inside the restaurant"
-   },
-   {
-    "src": "photos/food-20260501-kanazawa-4.jpg",
-    "caption": "まぐろ",
-    "caption_en": "Tuna"
    },
    {
     "src": "photos/food-20260501-kanazawa-5.jpg",

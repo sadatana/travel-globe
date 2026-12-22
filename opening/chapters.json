@@ -1,0 +1,12 @@
+{
+"known":["hakone", "kyoto-2025-12", "hakkeijima-2025-12", "pokepark-2026-03", "kanazawa-2026-05", "disneysea-2026-08", "20260807-kashima", "20260822-kobe", "20260826-fukushima", "20260902-kyoto", "20260906-kawasaki-shimizu", "20260919-mito", "20261007-kyoto-sangyo", "20261021-verdy", "20261028-hiroshima", "20261101-kawasaki", "20261107-okayama", "20261108-kobe-urawa", "20261111-kashima", "20261129-fctokyo", "20261213-nagasaki", "20251014-brazil", "20260531-iceland", "20261001-ecuador", "20261210-kokumaro-futakotamagawa", "20261207-niboshika", "20261201-uokuni-odawara", "20261116-hanayama-nihonbashi", "20261111-torakichiya-hakuraku", "20261108-minato", "20261102-minatobashi", "20261029-kitayama", "20261001-negishi-shinyokohama", "20260912-hungry-tiger", "20260911-soup-stock", "20260515-yokohama", "20260502-kanazawa", "20260501-kanazawa", "20260501-kanazawa-2", "20260419-shibuya"],
+"chapters":[
+{"id":"hakone","glow":"#2c5f9e","photos":["hakone-3.jpg","hakone-7.jpg"]},
+{"id":"kyoto-2025-12","glow":"#4a4a8c","photos":["kyoto-2025-12-1.jpg","kyoto-2025-12-7.jpg","kyoto-2025-12-9.jpg"]},
+{"id":"hakkeijima-2025-12","glow":"#0b63b8","photos":["hakkeijima-2025-12-1.jpg","hakkeijima-2025-12-6.jpg","hakkeijima-2025-12-4.jpg"]},
+{"id":"kanazawa-2026-05","glow":"#3f7a4a","photos":["kanazawa-2026-05-4.jpg","kanazawa-2026-05-7.jpg"]},
+{"id":"pokepark-2026-03","glow":"#3a7fae","photos":["pokepark-2026-03-7.jpg","pokepark-2026-03-4.jpg"]},
+{"id":"soccer","glow":"#1f8a5c","photos":["match-20260807-kashima-2.jpg","match-20261028-hiroshima-1.jpg","match-20251014-brazil-1.jpg"]},
+{"id":"food","glow":"#a8691f","photos":["food-20261210-kokumaro-futakotamagawa-1.jpg","food-20260501-kanazawa-2-1.jpg","food-20261201-uokuni-odawara-1.jpg"]},
+{"id":"disneysea-2026-08","glow":"#7a2f8c","photos":["disneysea-2026-08-1.jpg","disneysea-2026-08-3.jpg"]}
+]}

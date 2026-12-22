@@ -108,5 +108,8 @@ Googleドライブ「旅の地球儀 写真/追加する写真」の中の「旅
 - `?opening=fuji` 富士山: `fuji.js`
 - `?opening=space` 宇宙から近づく短い演出だけ
 
-写真トンネルで近くを通る写真と順番は `opening/chapters.json`(名前は `photos/` のファイル名、`glow` は背景の光の色)。最初の1枚は `opening/first-2400.jpg` とスマホ用の `first-1080.jpg`。
-最後に地球儀へ集まる小さな写真は `photos/thumb/atlas.jpg`(`tools/thumbs.py` が全部の写真から作る。出したくない写真は `ATLAS_SKIP` に書く)。
+写真を追加すると、オープニングも変わる(`tools/thumbs.py` を動かしたあと。自動取り込みでは勝手に動く)。
+- **大きく通り抜ける写真**: 新しく追加した場所(顔らしいものが無い写真を優先)、試合・お店(それぞれ1枚目)が自動で先に入る。場所は全部で8か所まで、試合とお店は3枚ずつで、あふれたら前からのものを外す。前からのものは `opening/chapters.json` の `chapters` で選んだ写真(`glow` は背景の光の色)。`known` は「前からある」とみなす id の一覧。
+- **まわりの小さな写真と最後の球**: `photos/thumb/atlas.jpg`。どの場所・試合・お店も入るように最大208枚を選ぶ。
+- **最初の1枚**: `opening/first-2400.jpg` とスマホ用の `first-1080.jpg`(固定)。
+- **顔が大きく写った写真**: 自動で外す。判定は `photos/thumb/faces.json`(0=なし、1=あるかも、2=出さない)で、数字は手で直せる。見逃すこともあるので、出したくない写真は `tools/thumbs.py` の `ATLAS_SKIP` に書く。調べるには `pip install opencv-python-headless==4.10.0.84` が必要で、入っていないと新しい写真はオープニングに出ない。

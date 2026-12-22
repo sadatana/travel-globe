@@ -1,6 +1,6 @@
 // 写真トンネルのオープニング: 1枚の写真いっぱいの景色 → 写真が宇宙に浮かぶ → 旅の写真の間を飛び抜ける → 写真が集まって球になる → 本物の地球儀に変わる。
 // <head> のスクリプトが出すかどうかを決める(tunnel-on)。押す・キー・スクロールでいつでも終わる(index.html の introEnd が opening:skip を出す)。
-// 近くを通る写真と順番は opening/chapters.json、最初の1枚は opening/first-*.jpg、まわりの小さな写真は photos/thumb/atlas.jpg(tools/thumbs.py が作る)。
+// 近くを通る写真は plan() が選ぶ(元は opening/chapters.json。追加した場所は自動で入る)、最初の1枚は opening/first-*.jpg、まわりの小さな写真は photos/thumb/atlas.jpg(tools/thumbs.py が作る)。
 const root = document.documentElement;
 const ov = document.getElementById('tunnel');
 const $ = s => ov.querySelector(s);
@@ -17,6 +17,37 @@ function finish(quick) {
 }
 document.addEventListener('opening:skip', () => finish(true));
 if (root.classList.contains('tunnel-on')) run().catch(err => { console.warn('tunnel opening:', err); if (!ended) { finish(false) } });
+
+// 大きく通り抜ける写真を選ぶ。chapters.json の known に無いもの(あとから追加した場所・試合・お店)が自動で先に入る。
+// 顔が大きく写った写真(photos/thumb/atlas.json の ok に無いもの)は選ばない。
+function plan(cfg, meta, places, matches, foods, en) {
+  const known = new Set(cfg.known), ok = new Set(meta.ok), clear = new Set(meta.clear), cfgOf = id => cfg.chapters.find(c => c.id === id);
+  const file = f => f.src.split('/').pop(), isNew = x => !known.has(x.id), newest = (a, b) => a.date < b.date ? 1 : a.date > b.date ? -1 : 0;
+  const own = p => { const a = p.photos.map(file).filter(n => ok.has(n)); return [...a.filter(n => clear.has(n)), ...a.filter(n => !clear.has(n))] };
+  const pick = c => (c ? c.photos : []).filter(n => ok.has(n));
+
+  // 旅: 最初の1枚の箱根のあと、新しく追加した場所 → 前からの場所。全部で8か所まで、あふれたら前からの場所の古い順に外す
+  const usable = places.filter(p => p.name !== '名前未設定' && own(p).length), start = usable.filter(p => p.id === 'hakone');
+  const added = usable.filter(isNew).sort(newest).slice(0, 8 - start.length);
+  const old = usable.filter(p => !isNew(p) && p.id !== 'hakone').sort(newest).slice(0, 8 - start.length - added.length);
+  const order = cfg.chapters.map(c => c.id), per = start.length + added.length + old.length > 6 ? 2 : 3;
+  const trip = p => {
+    const c = cfgOf(p.id), names = pick(c);
+    return { id: p.id, glow: c && c.glow, photos: (names.length ? names : own(p)).slice(0, per), name: en && p.name_en || p.name, sub: p.date.replace('-', '.') };
+  };
+  const trips = [...start.map(trip), ...added.map(trip), ...old.sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id)).map(trip)];
+
+  // サッカーと食べ物: 新しく追加した試合・お店の1枚目を先に、残りは選んである写真
+  const mix = (id, arr, name, sub) => {
+    const names = [...arr.filter(isNew).sort(newest).map(p => own(p)[0]).filter(Boolean), ...pick(cfgOf(id))];
+    return arr.length && names.length ? [{ id, glow: cfgOf(id).glow, photos: names.slice(0, 3), name, sub }] : [];
+  };
+  const others = [
+    ...mix('soccer', matches, en ? 'Football' : 'サッカー観戦', en ? `${matches.length} matches` : `${matches.length}試合`),
+    ...mix('food', foods, en ? 'Food' : '食べ物', en ? `${foods.length} places` : `${foods.length}軒`),
+  ];
+  return trips.length > 1 ? [...trips.slice(0, -1), ...others, trips[trips.length - 1]] : [...trips, ...others];
+}
 
 async function run() {
   const en = root.lang === 'en', mobile = matchMedia('(max-width: 700px)').matches;
@@ -46,14 +77,7 @@ async function run() {
   ]);
   if (ended) return;
 
-  // 章ごとの見出し(場所の名前と年月、サッカーと食べ物は数)。データから消えた場所の章は飛ばす
-  const list = [];
-  for (const c of chapters) {
-    const p = places.find(x => x.id === c.id);
-    if (p) list.push({ ...c, name: en && p.name_en || p.name, sub: p.date.replace('-', '.') });
-    else if (c.id === 'soccer') list.push({ ...c, name: en ? 'Football' : 'サッカー観戦', sub: en ? `${matches.length} matches` : `${matches.length}試合` });
-    else if (c.id === 'food') list.push({ ...c, name: en ? 'Food' : '食べ物', sub: en ? `${foods.length} places` : `${foods.length}軒` });
-  }
+  const list = plan(chapters, meta, places, matches, foods, en);
   const heroes = list.flatMap((c, ch) => c.photos.map(name => ({ name, ch })));
   const EDGE = mobile ? 900 : 1280, FIRST = 7;
   heroes.forEach((h, i) => { h.load = (i < FIRST ? photo('photos/' + h.name, EDGE) : null) });
@@ -65,6 +89,14 @@ async function run() {
   ]);
   if (ended) return;
   heroes.forEach((h, i) => { if (i >= FIRST) h.load = photo('photos/' + h.name, EDGE) });
+
+  // 光の色が決まっていない章は、その章の1枚目の写真の色から作る
+  const one = document.createElement('canvas').getContext('2d', { willReadFrequently: true }); one.canvas.width = one.canvas.height = 1;
+  for (const c of list) if (!c.glow) {
+    const i = Math.max(0, meta.names.indexOf(c.photos[0])), k = atlasBmp.width / (meta.cols * meta.cell) * meta.cell;
+    one.drawImage(atlasBmp, i % meta.cols * k, Math.floor(i / meta.cols) * k, k, k, 0, 0, 1, 1);
+    c.rgb = [...one.getImageData(0, 0, 1, 1).data].slice(0, 3).map(v => v / 255);
+  }
 
   // ---- 場面。単位は地球の半径 = 100。カメラは +z から原点(地球)へ向かって飛び、最後は本物の地球儀のカメラと同じ 330 の位置で止まる ----
   const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), lerp = (a, b, x) => a + (b - a) * x;
@@ -91,7 +123,13 @@ async function run() {
   const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(60, 1, 1, 3000);
   const ANI = renderer.capabilities.getMaxAnisotropy();
   const texture = bmp => { const x = new THREE.Texture(bmp); x.flipY = false; x.colorSpace = THREE.NoColorSpace; x.anisotropy = Math.min(8, ANI); x.needsUpdate = true; return x };
-  const U = { fog: { value: new THREE.Color('#0a0f1f') }, glow: { value: new THREE.Color(list[0].glow) }, bg: { value: 1 }, c: { value: new THREE.Vector2() }, dest: { value: 0 }, res: { value: new THREE.Vector2(1, 1) }, vel: { value: 0 }, star: { value: 1 }, px: { value: DPR }, near: { value: new THREE.Vector2(8, 24) } };
+  const U = { fog: { value: new THREE.Color('#0a0f1f') }, glow: { value: new THREE.Color() }, bg: { value: 1 }, c: { value: new THREE.Vector2() }, dest: { value: 0 }, res: { value: new THREE.Vector2(1, 1) }, vel: { value: 0 }, star: { value: 1 }, px: { value: DPR }, near: { value: new THREE.Vector2(8, 24) } };
+
+  for (const c of list) {
+    c.color = new THREE.Color(c.glow || '#000');
+    if (c.rgb) { const h = c.color.setRGB(...c.rgb).getHSL({}); c.color.setHSL(h.h, Math.min(.65, Math.max(.35, h.s * 1.6)), .37) }
+  }
+  U.glow.value.copy(list[0].color);
 
   // 背景: 夜空色。飛んでいる章の色が奥からほんのり光る。最後に透けて、下の本物の地球儀が見える
   const bgm = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({
@@ -153,7 +191,9 @@ async function run() {
   });
 
   // 小さな写真: 遠くを取り巻き、最後に集まって球になる。球の上では緯度ごとに並ぶ
-  const n = meta.names.length, tiles = [], ROWS = 13;
+  const n = meta.names.length, gcd = (a, b) => b ? gcd(b, a % b) : a;
+  let hop = Math.max(1, Math.round(n * .4)); while (gcd(hop, n) > 1) hop++;   // n と互いに素な間隔で取ると、どの写真も必ず1回は出る
+  const tiles = [], ROWS = 13;
   for (let r = 0; r < ROWS; r++) {
     const lat = (-90 + (r + .5) * 180 / ROWS) * Math.PI / 180, k = Math.max(3, Math.round(2 * Math.PI * Math.cos(lat) / (Math.PI / ROWS)));
     for (let j = 0; j < k; j++) tiles.push({ lat, lng: (j + (r % 2) / 2) / k * Math.PI * 2 });
@@ -171,7 +211,7 @@ async function run() {
   const cell = new Float32Array(NT * 2), lit = new Float32Array(NT), scol = new Float32Array(NT * 3), spos = new Float32Array(NT * 3), ssz = new Float32Array(NT);
   const inst = new THREE.PlaneGeometry(1, 1);
   tiles.forEach((T, i) => {
-    const id = (i * 61) % n;                                   // 同じ場所の写真が固まらないように散らす
+    const id = (i * hop) % n;                                   // 同じ場所の写真が固まらないように散らす
     cell[i * 2] = id % meta.cols; cell[i * 2 + 1] = Math.floor(id / meta.cols);
     const nor = new THREE.Vector3(Math.cos(T.lat) * Math.sin(T.lng), Math.sin(T.lat), Math.cos(T.lat) * Math.cos(T.lng));
     const east = Y.clone().cross(nor).normalize();
@@ -272,7 +312,7 @@ async function run() {
       h.mesh.rotation.set(Y0 * .006, -X0 * .0095, h.roll + Math.sin(t * .8 + h.ph) * .03);
     });
     caption(t < GO + .3 ? -1 : t > TG - .2 ? -1 : now);
-    if (now >= 0) U.glow.value.lerp(col.set(list[now].glow), mixK);
+    if (now >= 0) U.glow.value.lerp(list[now].color, mixK);
     if (t > TG) U.glow.value.lerp(col.set('#1b3a6b'), mixK);
 
     // 小さな写真 → 球 → 光になって撮った場所へ

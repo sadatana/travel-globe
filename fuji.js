@@ -1,5 +1,5 @@
 // 富士山オープニング: 読み込み画面 → 雲海から突き出た富士山 → ぐるぐる回りながら火口へ突入 → 光のトンネルを抜けて宇宙の地球儀へ。
-// <head> のスクリプトが出すかどうかを決める(fuji-on)。押す・キー・スクロールでいつでも終わる(index.html の introEnd が fuji:skip を出す)。
+// <head> のスクリプトが出すかどうかを決める(fuji-on)。押す・キー・スクロールでいつでも終わる(index.html の introEnd が opening:skip を出す)。
 // 動きは GSAP のタイムラインで振り付け。富士山の地形: 衛星画像 Copernicus Sentinel-2(2025-01-11)、標高 AWS Terrain Tiles。どちらも img/ に同梱。
 const root = document.documentElement;
 const ov = document.getElementById('fuji');
@@ -12,10 +12,10 @@ function finish(quick) {
   stopLoop();
   root.classList.remove('fuji-on');
   ov.classList.add('out');
-  if (!quick) document.dispatchEvent(new Event('fuji:done'));
+  if (!quick) document.dispatchEvent(new Event('opening:done'));
   setTimeout(() => ov.remove(), quick ? 450 : 1100);
 }
-document.addEventListener('fuji:skip', () => finish(true));
+document.addEventListener('opening:skip', () => finish(true));
 
 async function run() {
   const en = root.lang === 'en';

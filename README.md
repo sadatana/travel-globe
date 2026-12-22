@@ -101,3 +101,12 @@ Googleドライブ「旅の地球儀 写真/追加する写真」の中の「旅
 太陽の位置を現在時刻から計算し、夜の側に街明かり(`img/earth-lights.jpg`)を灯す。拡大すると夜の側も明るくなる。URL に `?now=2026-12-21T21:00+09:00` のように付けると、その時刻の見え方を確かめられる。
 
 シェアしたときの画像は `img/share.jpg`、タブのアイコンは `img/icon.svg` と `img/icon-180.png`。
+
+## オープニング
+開いたときの映像は URL で切り替えられる。指定がなければ写真トンネル。
+- (指定なし) 写真トンネル: `tunnel.js`
+- `?opening=fuji` 富士山: `fuji.js`
+- `?opening=space` 宇宙から近づく短い演出だけ
+
+写真トンネルで近くを通る写真と順番は `opening/chapters.json`(名前は `photos/` のファイル名、`glow` は背景の光の色)。最初の1枚は `opening/first-2400.jpg` とスマホ用の `first-1080.jpg`。
+最後に地球儀へ集まる小さな写真は `photos/thumb/atlas.jpg`(`tools/thumbs.py` が全部の写真から作る。出したくない写真は `ATLAS_SKIP` に書く)。

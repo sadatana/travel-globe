@@ -9,7 +9,7 @@
   合言葉は画面で聞かれる(環境変数 FUTARI_PASS でも渡せる)。
   並び順はファイル名の順。説明を付けるときは、同じフォルダに captions.json を置く: {"01.jpg": "説明"}
 """
-import argparse, base64, getpass, glob, hashlib, io, json, os, secrets, sys, unicodedata
+import argparse, base64, getpass, glob, hashlib, io, json, os, re, secrets, sys, unicodedata
 from PIL import Image, ImageOps
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
@@ -25,7 +25,7 @@ def main():
     a = ap.parse_args()
     y, m, d = map(int, a.date.split("-"))
     word = os.environ.get("FUTARI_PASS") or getpass.getpass("合言葉: ")
-    word = unicodedata.normalize("NFKC", word.strip())
+    word = re.sub(r"[\s・]", "", unicodedata.normalize("NFKC", word)).lower()   # futari.js と同じそろえ方
     if len(word) < 8:
         sys.exit("合言葉は8文字以上にしてください(短いと、総当たりで破られます)")
     try:

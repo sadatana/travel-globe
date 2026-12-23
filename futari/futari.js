@@ -35,7 +35,7 @@ async function unlock(box){
  return new Promise(done=>{f.onsubmit=async e=>{
   e.preventDefault();const btn=f.querySelector('button');btn.disabled=true;$('gateMsg').textContent='';
   try{
-   const base=await crypto.subtle.importKey('raw',new TextEncoder().encode($('pw').value.trim().normalize('NFKC')),'PBKDF2',false,['deriveBits']);
+   const base=await crypto.subtle.importKey('raw',new TextEncoder().encode($('pw').value.normalize('NFKC').replace(/[\s・]/g,'').toLowerCase()),'PBKDF2',false,['deriveBits']);
    const raw=new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:b64(box.salt),iterations:box.iter},base,256));
    const a=await read(raw);save(STORE,btoa(String.fromCharCode(...raw)));f.hidden=true;$('pw').value='';done(a);
   }catch(err){$('gateMsg').textContent='合言葉がちがうようです。もう一度入れてください。';$('pw').select()}

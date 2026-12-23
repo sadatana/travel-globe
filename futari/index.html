@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ふたり</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0a0f1f">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* IDEA: 結婚して一年で、地球は太陽をひとまわりする。ふたつの光が輪を描き、夜の空が朝になるまでをスクロールで進む。
+   COLOUR: 地球儀の夜空 #0a0f1f から始まり、藤色 #6b6596、桃色 #f0b3a6 を通って朝の空 #a9cbec へ。光は金 #ffd98a。
+   TYPE: しっぽり明朝だけ。大きさの差で見せる。 */
+:root{--night:#0a0f1f;--gold:#ffd98a;--rose:#ffc4b8;--ink:#1b2647;--tone:#ffd98a}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{background:var(--night)}
+body{margin:0;color:#f3f1ee;font:400 17px/1.9 "Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;font-feature-settings:"palt";letter-spacing:.04em;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,p{margin:0;font-weight:400}
+a,button{color:inherit;font:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+#sky,#fx{position:fixed;inset:0;width:100%;height:100%;height:100lvh}
+#sky{z-index:-1}#fx{z-index:4;pointer-events:none}
+
+/* 1. 輪 */
+.open{height:100vh;height:100svh;display:grid;place-content:center;justify-items:center;text-align:center}
+.open h1{font-size:clamp(30px,min(6.4vw,7.4vh),68px);line-height:1.35;letter-spacing:.1em;margin-right:-.1em}
+.open h1 b{font-weight:400;font-size:1.9em;line-height:1;letter-spacing:0;padding:0 .06em}
+.open p{font-size:clamp(15px,2vw,20px);letter-spacing:.14em}
+.open h1,.open p{transition:opacity 1.4s ease,filter 1.4s ease}
+.pre .open h1,.pre .open p{opacity:0;filter:blur(8px)}
+.open .anniv{margin-top:.5em;color:var(--tone)}
+
+/* 2. 写真: 輪にそって並び、スクロールで順番に手前へ来る */
+.album{position:relative}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;perspective:1400px}
+.stage button{position:absolute;left:50%;top:50%;margin:0;padding:0;border:0;background:#fff;color:var(--ink);cursor:pointer;box-shadow:0 30px 70px rgba(6,10,30,.38);will-change:transform;text-align:left;border-radius:2px}
+.stage img{display:block;width:100%;height:calc(100% - var(--cap));object-fit:cover;border:var(--b) solid #fff;border-bottom:0;background:#dfe3ee}
+.stage span{display:block;height:var(--cap);padding:0 calc(var(--b) + 4px);line-height:var(--cap);font-size:clamp(14px,1.5vw,18px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* 3. 軌道: 1年でひとまわり。過ぎた年の数だけ輪が増える */
+.orbit{position:relative;min-height:100vh;min-height:100svh;padding:max(9vh,64px) max(5vw,20px) 40px;color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(16px,3vh,36px);text-align:center}
+#dial{width:min(1080px,100%);height:min(50vh,56vw);min-height:250px}
+.orbit h2{font-size:clamp(24px,3.6vw,44px);line-height:1.5;letter-spacing:.06em;text-wrap:balance}
+.orbit h2 b{font-weight:500;font-size:1.5em;letter-spacing:0;padding:0 .08em;font-variant-numeric:tabular-nums}
+.orbit p{max-width:34em;word-break:auto-phrase;text-wrap:balance}
+.orbit a{display:inline-block;padding:10px 4px;font-size:15px;text-underline-offset:.35em}
+.orbit a:hover{text-decoration-thickness:2px}
+.mock{font-size:14px}
+
+/* 合言葉 */
+.gate{position:fixed;inset:0;z-index:6;display:grid;place-content:center;justify-items:center;gap:16px;padding:20px;text-align:center}
+.gate label{font-size:clamp(20px,3vw,28px)}
+.gate input{width:min(300px,78vw);height:52px;padding:0 14px;border:0;border-bottom:1px solid var(--gold);border-radius:0;background:transparent;color:#fff;font:inherit;font-size:20px;text-align:center}
+.gate button{min-height:48px;padding:0 30px;border:0;border-radius:24px;background:var(--gold);color:var(--night);cursor:pointer}
+.gate button:disabled{opacity:.6}
+.gate p{min-height:1.9em;color:var(--rose)}
+
+/* 動きを減らす設定: 写真は上から順に並べるだけ */
+.calm .album{height:auto!important}
+.calm .stage{position:static;height:auto;display:grid;gap:40px;justify-items:center;padding:0 16px;perspective:none}
+.calm .stage button{position:static;transform:none!important;opacity:1!important;visibility:visible!important}
+.calm .open h1,.calm .open p{transition:none}
+</style>
+</head>
+<body class="pre">
+<canvas id="sky" aria-hidden="true"></canvas>
+<canvas id="fx" aria-hidden="true"></canvas>
+<form class="gate" id="gate" hidden>
+ <label for="pw">ふたりの合言葉</label>
+ <input id="pw" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" required>
+ <button type="submit">ひらく</button>
+ <p id="gateMsg" role="alert"></p>
+</form>
+<main id="main" hidden>
+ <section class="open">
+  <h1 id="ttl"></h1>
+  <p id="sub"></p>
+  <p id="anniv" class="anniv" hidden></p>
+ </section>
+ <section class="album" id="album" aria-label="ふたりの写真"><div class="stage" id="stage"></div></section>
+ <section class="orbit">
+  <canvas id="dial" role="img"></canvas>
+  <h2 id="count"></h2>
+  <p id="lap"></p>
+  <p id="mock" class="mock" hidden>写真と結婚した年は仮のものです。</p>
+  <a href="../">地球儀にもどる</a>
+ </section>
+</main>
+<script src="futari.js"></script>
+</body>
+</html>

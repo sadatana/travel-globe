@@ -1,0 +1,13 @@
+{
+ "sample": true,
+ "date": "2025-10-01",
+ "photos": [
+  {"src": "../photos/kyoto-2025-12-8.jpg", "caption": "ランタンの夜", "w": 768, "h": 1024},
+  {"src": "../photos/disneysea-2026-08-3.jpg", "caption": "空へのぼる灯り", "w": 900, "h": 1600},
+  {"src": "../photos/hakkeijima-2025-12-1.jpg", "caption": "青い海の底で", "w": 768, "h": 1024},
+  {"src": "../photos/kyoto-2025-12-7.jpg", "caption": "金色の輪", "w": 768, "h": 1024},
+  {"src": "../photos/hakone-7.jpg", "caption": "夜明け前の湖", "w": 1024, "h": 768},
+  {"src": "../photos/hakone-1.jpg", "caption": "芦ノ湖と富士山", "w": 768, "h": 1024},
+  {"src": "../photos/kyoto-2025-12-5.jpg", "caption": "朝の鴨川", "w": 768, "h": 1024}
+ ]
+}

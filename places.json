@@ -655,6 +655,109 @@
   ]
  },
  {
+  "id": "new-zealand-2024-12-6",
+  "name": "オークランド",
+  "name_en": "",
+  "country": "ニュージーランド",
+  "country_en": "New Zealand",
+  "lat": -36.8496,
+  "lng": 174.7627,
+  "date": "2024-12",
+  "text": "",
+  "text_en": "",
+  "photos": [
+   {
+    "src": "photos/new-zealand-2024-12-6-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/new-zealand-2024-12-6-2.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/new-zealand-2024-12-6-3.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/new-zealand-2024-12-6-4.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/new-zealand-2024-12-6-5.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "new-zealand-2024-12-7",
+  "name": "ロトルア",
+  "name_en": "",
+  "country": "ニュージーランド",
+  "country_en": "New Zealand",
+  "lat": -38.132,
+  "lng": 176.2557,
+  "date": "2024-12",
+  "text": "",
+  "text_en": "",
+  "photos": [
+   {
+    "src": "photos/new-zealand-2024-12-7-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/new-zealand-2024-12-7-2.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/new-zealand-2024-12-7-3.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/new-zealand-2024-12-7-4.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/new-zealand-2024-12-7-5.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/new-zealand-2024-12-7-6.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/new-zealand-2024-12-7-7.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/new-zealand-2024-12-7-8.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/new-zealand-2024-12-7-9.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/new-zealand-2024-12-7-10.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
   "id": "new-zealand-2024-12-4",
   "name": "トンガリロ",
   "name_en": "",

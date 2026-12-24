@@ -124,7 +124,8 @@ body:not(.soccer):not(.food) .zbar [data-stage=close]{display:none}
 .rot .ico{width:18px;height:18px}.rot .i-play{fill:currentColor;stroke-width:1.5}
 .rot .i-play,.rot[aria-pressed=true] .i-pause{display:none}.rot[aria-pressed=true] .i-play{display:block}
 #pName:focus{outline:none}
-.film{display:grid;grid-template-columns:repeat(auto-fill,minmax(68px,1fr));gap:6px;padding:12px 22px 4px}
+/* 写真が多い場所でも名前と説明が見えるように、小さい写真は2段半までにして中でスクロールする */
+.film{display:grid;grid-template-columns:repeat(auto-fill,minmax(68px,1fr));gap:6px;padding:12px 22px 4px;position:relative;max-height:206px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
 .film button{padding:0;border:0;border-radius:4px;overflow:hidden;aspect-ratio:1;background:var(--line);opacity:.6;transition:opacity .2s}.film button:hover,.film button[aria-current=true]{opacity:1}
 .film button[aria-current=true]{outline:2px solid var(--acc);outline-offset:1px}
 .film img{display:block;width:100%;height:100%;object-fit:cover}
@@ -802,7 +803,7 @@ function hideSheet(){cur=-1;const s=$('sheet'),had=s.contains(document.activeEle
  if(had&&sheetFrom&&sheetFrom.isConnected)sheetFrom.focus({preventScroll:true});sheetFrom=null}
 // パネルの小さい写真: いま見えている写真に印を付ける
 function filmSync(){const sc=$('shot'),i=Math.round(sc.scrollLeft/Math.max(1,sc.clientWidth)),fm=$('film');
- [...fm.children].forEach((b,k)=>{if(k===i){if(b.getAttribute('aria-current')!=='true'){b.setAttribute('aria-current','true');fm.scrollTo({left:b.offsetLeft-fm.clientWidth/2+30,behavior:reduce?'auto':'smooth'})}}else b.removeAttribute('aria-current')})}
+ [...fm.children].forEach((b,k)=>{if(k===i){if(b.getAttribute('aria-current')!=='true'){b.setAttribute('aria-current','true');fm.scrollTo({left:b.offsetLeft-fm.clientWidth/2+30,top:b.offsetTop-fm.clientHeight/2+30,behavior:reduce?'auto':'smooth'})}}else b.removeAttribute('aria-current')})}
 $('film').addEventListener('click',e=>{const b=e.target.closest('button');if(b){const sc=$('shot');sc.scrollTo({left:sc.clientWidth*b.dataset.k,behavior:reduce?'auto':'smooth'})}});
 function close(){
  hideSheet();setHash(modeHash(mode));

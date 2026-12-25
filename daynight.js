@@ -13,7 +13,7 @@ function sunAt(ms) {
 
 function dayNight(world, now = Date.now) {
   const mat = world.globeMaterial();
-  const U = { uSun: { value: { x: 0, y: 1, z: 0 } }, uLights: { value: null }, uCity: { value: 0 }, uLift: { value: 0 } };
+  const U = { uSun: { value: { x: 0, y: 1, z: 0 } }, uLights: { value: null }, uCity: { value: 0 }, uLift: { value: 0 }, uPatch: { value: null }, uBox: { value: { x: 0, y: 0, z: 1, w: 1 } }, uPatchOn: { value: 0 } };
   const update = () => {
     const s = sunAt(now()), p = world.getCoords(s.lat, s.lng, 0), r = Math.hypot(p.x, p.y, p.z);
     U.uSun.value = { x: p.x / r, y: p.y / r, z: p.z / r };
@@ -28,7 +28,14 @@ function dayNight(world, now = Date.now) {
       .replace('#include <common>', '#include <common>\nvarying vec3 vGN;varying vec3 vGW;')
       .replace('#include <begin_vertex>', '#include <begin_vertex>\nvGN=normalize(mat3(modelMatrix)*position);vGW=(modelMatrix*vec4(position,1.)).xyz;');
     sh.fragmentShader = sh.fragmentShader
-      .replace('#include <common>', '#include <common>\nvarying vec3 vGN;varying vec3 vGW;uniform vec3 uSun;uniform sampler2D uLights;uniform float uCity,uLift;')
+      .replace('#include <common>', '#include <common>\nvarying vec3 vGN;varying vec3 vGW;uniform vec3 uSun;uniform sampler2D uLights;uniform float uCity,uLift,uPatchOn;uniform sampler2D uPatch;uniform vec4 uBox;float pch=0.;')
+      // 拡大した国だけ、細かい衛星写真を重ねる(四角の端はぼかしてなじませる)
+      .replace('#include <map_fragment>', `#include <map_fragment>
+        if(uPatchOn>0.){
+          vec2 pq=(vMapUv-uBox.xy)/(uBox.zw-uBox.xy),pe=smoothstep(vec2(0.),vec2(.09),min(pq,1.-pq));
+          vec3 pc=texture2D(uPatch,clamp(pq,0.,1.)).rgb;pch=pe.x*pe.y*uPatchOn;
+          diffuseColor.rgb=mix(diffuseColor.rgb,pc,pch);
+        }`)
       .replace('#include <opaque_fragment>', `
         vec3 gn=normalize(vGN),gv=normalize(cameraPosition-vGW),gt=diffuseColor.rgb;
         float gd=dot(gn,uSun);                                           // 太陽の高さ
@@ -45,6 +52,7 @@ function dayNight(world, now = Date.now) {
         c+=vec3(1.,.72,.38)*pow(city*1.7,1.2)*2.4*uCity*(1.-day)*(1.-uLift*.75);
         float rim=pow(1.-max(dot(gn,gv),0.),3.2);
         c+=vec3(.22,.48,1.)*rim*(.12+.6*day);                           // 大気のふち
+        c=mix(c,gt*1.3+vec3(.22,.48,1.)*rim*.12,pch);                    // 重ねた写真は昼夜にかかわらず同じ明るさで見せる
         outgoingLight=c;
         #include <opaque_fragment>`);
   };
@@ -63,8 +71,28 @@ function dayNight(world, now = Date.now) {
     };
     im.src = 'img/earth-lights.jpg';
   };
+  // 国の衛星写真を重ねる。m={src,box:[西,南,東,北]}、null で元に戻す
+  let patchSrc = '', patchRaf = 0;
+  const patch = m => {
+    const fade = to => {
+      cancelAnimationFrame(patchRaf); const from = U.uPatchOn.value, t0 = performance.now();
+      const f = n => { const p = Math.min(1, Math.max(0, (n - t0) / 700)); U.uPatchOn.value = from + (to - from) * p; if (p < 1) patchRaf = requestAnimationFrame(f) };
+      patchRaf = requestAnimationFrame(f);
+    };
+    if (!m) { patchSrc = ''; fade(0); return }
+    patchSrc = m.src; const im = new Image();
+    im.onload = () => {
+      if (patchSrc !== m.src || !mat.map) return;
+      const tx = new mat.map.constructor(im), [w, s, e, n] = m.box;
+      tx.colorSpace = mat.map.colorSpace; tx.anisotropy = 8; tx.needsUpdate = true;
+      if (U.uPatch.value) U.uPatch.value.dispose();
+      U.uPatch.value = tx; U.uBox.value = { x: (w + 180) / 360, y: (s + 90) / 180, z: (e + 180) / 360, w: (n + 90) / 180 };
+      fade(1);
+    };
+    im.src = m.src;
+  };
   return {
-    lights,
+    lights, patch,
     zoom(alt) { U.uLift.value = Math.max(0, Math.min(1, (1.5 - alt) / .9)) },
     // その場所はいま昼か夜か(1=昼, 0=朝夕, -1=夜)
     at(lat, lng) {

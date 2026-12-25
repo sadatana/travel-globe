@@ -1291,6 +1291,85 @@
   ]
  },
  {
+  "id": "australia-2024-11",
+  "name": "ディズニークルーズ・ワンダー メルボルン→オークランド",
+  "name_en": "",
+  "country": "オーストラリア",
+  "country_en": "Australia",
+  "lat": -37.8442,
+  "lng": 144.9306,
+  "date": "2024-11",
+  "text": "",
+  "text_en": "",
+  "photos": [
+   {
+    "src": "photos/australia-2024-11-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/australia-2024-11-2.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/australia-2024-11-3.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/australia-2024-11-4.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/australia-2024-11-5.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/australia-2024-11-6.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/australia-2024-11-7.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/australia-2024-11-8.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/australia-2024-11-9.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/australia-2024-11-10.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/australia-2024-11-11.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/australia-2024-11-12.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/australia-2024-11-13.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
   "id": "auckland-2024-11",
   "name": "オークランド",
   "name_en": "Auckland",

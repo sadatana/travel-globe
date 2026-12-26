@@ -93,14 +93,14 @@ h1{font-size:clamp(30px,3.6vw,48px);line-height:1.3;margin:0 0 14px;text-wrap:ba
 .pin.on .dot{background:#fff;border-color:var(--been);border-width:4px}
 @keyframes pulse{from{transform:scale(1);opacity:.9}to{transform:scale(2.6);opacity:0}}
 .zbar{position:absolute;z-index:4;right:max(4vw,16px);bottom:14px;display:none;gap:2px;padding:3px;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:rgba(16,22,43,.8)}
-.zbar{display:flex}
+.zbar{display:flex;flex-wrap:wrap;justify-content:flex-end;max-width:min(60vw,860px);border-radius:26px}
 body:not(.soccer):not(.food) .zbar [data-stage=close]{display:none}
 .zbar button{min-height:40px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:#eceef4;font-size:14px;font-weight:500}
 .zbar button[aria-pressed=true]{background:var(--acc);color:#10162b}
 .tcredit{position:absolute;z-index:3;right:max(4vw,16px);bottom:66px;margin:0;font-size:11px;color:#c3c8d6;text-shadow:0 0 3px #000;display:none}
 .tiles .tcredit{display:block}
 .tiles .intro,.tiles .hint{text-shadow:0 0 4px #000,0 0 10px #000,0 0 18px #000}
-.hint{position:absolute;z-index:3;left:calc(max(4vw,16px) + 58px);bottom:26px;font-size:13px;color:#a5abba;margin:0}
+.hint{position:absolute;z-index:3;left:max(4vw,16px);bottom:72px;pointer-events:none;font-size:13px;color:#a5abba;margin:0}
 .loading{position:absolute;inset:0;display:grid;place-items:center;color:#a5abba;font-size:15px}
 .sheet{position:absolute;z-index:6;top:76px;right:max(2vw,12px);bottom:20px;width:min(clamp(400px,36vw,500px),92vw);background:var(--card);color:var(--ink);border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.45);overflow-y:auto;transform:translateX(30px);opacity:0;pointer-events:none;transition:transform .35s,opacity .35s}
 .sheet.open{transform:none;opacity:1;pointer-events:auto}
@@ -209,7 +209,9 @@ html.lb-open{overflow:hidden}
  .mode button{flex:1}
  .intro{position:relative;top:auto;left:auto;max-width:none;padding:8px max(4vw,16px) 0}
  .fig{position:relative;height:min(100vw,560px)}
- .zbar{bottom:10px;right:10px}.rot{left:10px;bottom:10px}.tcredit{bottom:62px;right:12px}
+ /* 国が増えて入りきらない分は横に送る。左下の回転停止ボタンには重ねない */
+ .zbar{bottom:10px;right:10px;flex-wrap:nowrap;justify-content:flex-start;max-width:calc(100% - 76px);overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}.zbar::-webkit-scrollbar{display:none}.zbar button{flex:none;white-space:nowrap}
+ .rot{left:10px;bottom:10px}.tcredit{bottom:62px;right:12px}
  .hint{position:relative;left:auto;bottom:auto;padding:0 max(4vw,16px) 18px}
  .sheet{position:fixed;top:auto;left:0;right:0;bottom:0;width:auto;max-height:78vh;border-radius:18px 18px 0 0;transform:translateY(40px)}
 }
@@ -227,7 +229,7 @@ html.lb-open{overflow:hidden}
  .stats{flex:none;gap:14px;margin:0}
  .stats div{font-size:13px;line-height:1.3;text-align:center}.stats strong{font-size:26px}
  .hint{display:none}
- .zbar button{min-height:36px;padding:0 11px;font-size:13px}
+ .zbar button{min-height:38px;padding:0 11px;font-size:13px}
  .cbar small{display:none}.cbar{max-width:calc(100% - 20px);padding:6px 8px;gap:4px 10px}.cbar button{min-height:38px;padding:0 10px;font-size:13px}.cbar b{font-size:16px}
  .skip{bottom:12px;right:12px}
  .sheet{max-height:72svh}
@@ -258,6 +260,7 @@ html.lb-open{overflow:hidden}
  /* 指で押す範囲を 44px 以上に(見た目の大きさはそのまま、透明な当たり判定を上下に広げる) */
  .lang button,.mode button,.zbar button,.cbar button,.ctl .ib,.lbp,.lbn{position:relative}
  .lang button::after,.mode button::after,.zbar button::after,.cbar button::after,.ctl .ib::after,.lbp::after,.lbn::after{content:'';position:absolute;inset:-6px 0}
+ .zbar button::after{inset:-3px 0}
  .ctl .ib::after,.lbp::after,.lbn::after{inset:-3px}
 }
 /* オープニング: 星が流れる中を遠くから地球儀へ近づき、着いたら文字とピンが現れる */
@@ -360,7 +363,7 @@ h1,.stats strong{transition:font-weight 1.6s ease .2s}
  <div class="fig" id="fig">
   <div class="cbar" id="cbar" aria-live="polite"><button id="back" data-i18n="back">← 地球全体へ</button><b id="cName"></b><small id="cPlaces"></small></div>
   <div class="loading" id="loading" data-i18n="loading">地球儀を読み込んでいます…</div>
-  <div class="zbar" id="zbar" role="group" data-i18n-aria="zoomGroup" aria-label="拡大"><button type="button" data-stage="earth" data-i18n="zEarth" aria-pressed="true">地球</button><button type="button" data-stage="japan" data-i18n="zJapan" aria-pressed="false">日本</button><button type="button" data-stage="kanto" data-i18n="zKanto" aria-pressed="false">関東</button><button type="button" data-stage="close" data-i18n="zClose" aria-pressed="false">スタジアム</button></div>
+  <div class="zbar" id="zbar" role="group" data-i18n-aria="zoomGroup" aria-label="拡大"><button type="button" data-stage="earth" data-i18n="zEarth" aria-pressed="true">地球</button><button type="button" data-stage="kanto" data-i18n="zKanto" aria-pressed="false">関東</button><button type="button" data-stage="close" data-i18n="zClose" aria-pressed="false">スタジアム</button></div>
   <p class="tcredit"><a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener" data-i18n="tCredit">地図: 国土地理院</a></p>
   <button type="button" class="rot" id="rot" data-i18n-aria="rotStop" aria-label="回転を止める" hidden><svg class="ico i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg><svg class="ico i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg></button>
   <div class="tip" id="tip" role="status" aria-live="polite"></div>
@@ -434,7 +437,7 @@ const T={
   noPhotos:'写真はまだありません',sample:'仮',nIn:n=>n+'か所:',sep:'、',noGL:'この端末では地球儀を表示できませんでした(WebGL が必要です)。',
   loadErr:'データを読み込めませんでした。再読み込みしてください。',
   date:(y,m,d)=>m?(d?`${y}年${m}月${d}日`:`${y}年${m}月`):`${y}年`,
-  units:(a,b)=>['か所','か国'],zoomGroup:'拡大',zEarth:'地球',zJapan:'日本',zKanto:'関東',zClose:'スタジアム',tCredit:'地図: 国土地理院',modeGroup:'表示の切り替え',modeTravel:'旅',modeSoccer:'サッカー観戦',
+  units:(a,b)=>['か所','か国'],zoomGroup:'拡大',zEarth:'地球',zKanto:'関東',zClose:'スタジアム',tCredit:'地図: 国土地理院',modeGroup:'表示の切り替え',modeTravel:'旅',modeSoccer:'サッカー観戦',
   // サッカー表示のときは s_ 付きの文言が優先される
   s_navPlaces:'観た試合',s_h1:'観た試合を、地球儀で。',s_intro:'緑のピンはスタジアムです。押すと、その試合のスコアと写真、観戦の思い出が開きます。',
   s_units:(a,b)=>['試合','スタジアム'],s_globeAria:'回転する地球儀。サッカーを観たスタジアムにピンが立っています',
@@ -460,7 +463,7 @@ const T={
   noPhotos:'No photos yet',sample:'Draft',nIn:n=>n+(n===1?' place: ':' places: '),sep:', ',noGL:'This device can’t show the globe (WebGL is required).',
   loadErr:'Couldn’t load the data. Please reload the page.',
   date:(y,m,d)=>m?new Date(Date.UTC(y,m-1,d||1)).toLocaleDateString('en-US',{year:'numeric',month:'short',day:d?'numeric':undefined,timeZone:'UTC'}):String(y),
-  units:(a,b)=>[a===1?'place':'places',b===1?'country':'countries'],zoomGroup:'Zoom',zEarth:'Globe',zJapan:'Japan',zKanto:'Kanto',zClose:'Stadiums',tCredit:'Imagery: GSI Japan',modeGroup:'View',modeTravel:'Travel',modeSoccer:'Football',
+  units:(a,b)=>[a===1?'place':'places',b===1?'country':'countries'],zoomGroup:'Zoom',zEarth:'Globe',zKanto:'Kanto',zClose:'Stadiums',tCredit:'Imagery: GSI Japan',modeGroup:'View',modeTravel:'Travel',modeSoccer:'Football',
   s_navPlaces:'Matches',s_h1:'Matches I’ve watched, on a globe.',s_intro:'Green pins are stadiums. Tap one to open the score, photos and memories from the match.',
   s_units:(a,b)=>[a===1?'match':'matches',b===1?'stadium':'stadiums'],s_globeAria:'A spinning globe with pins on stadiums where I’ve watched football',
   s_hint:'Drag to spin · Tap a coloured country to zoom in · Tap a pin for the match',s_sheet:'Match details',
@@ -687,16 +690,40 @@ function onZoom(v){
  if(near!==tiles){tiles=near;world.globeTileEngineUrl(near?GSI:null).polygonsData(near?[]:been[mode]);fig.closest('.hero').classList.toggle('tiles',near)}
  fig.classList.toggle('zoomed',(!!zc&&mode==='travel')||v.altitude<(mode==='food'?.03:.12));
 }
-function setStage(k){
- stage=k;fig.closest('.hero').classList.toggle('near',k!=='earth');for(const b of document.querySelectorAll('.zbar button'))b.setAttribute('aria-pressed',b.dataset.stage===k);
+// 右下の切り替え: 旅・試合・お店の記録がある国を places.json などから拾って並べる(日本が先、あとは新しい順)
+// stage は earth(地球)/ japan(国ひとつ。どの国かは land)/ kanto / close
+let land='';
+const JP='日本';
+function landButtons(){
+ const bar=$('zbar');for(const b of bar.querySelectorAll('[data-land]'))b.remove();
+ for(const [c,p] of new Map(items.map(p=>[p.country,p]))){
+  const b=document.createElement('button');b.type='button';b.dataset.stage='japan';b.dataset.land=c;b.textContent=L(p,'country');
+  if(c===JP)bar.querySelector('[data-stage=kanto]').before(b);else bar.append(b);
+ }
+ markStage();
+}
+function markStage(){
+ for(const b of document.querySelectorAll('.zbar button')){
+  const on=b.dataset.stage===stage&&(!b.dataset.land||b.dataset.land===land);b.setAttribute('aria-pressed',on);
+  if(on){const z=$('zbar');z.scrollTo({left:b.offsetLeft-(z.clientWidth-b.offsetWidth)/2,behavior:reduce?'auto':'smooth'})}
+ }
+}
+function setStage(k,name){
+ stage=k;land=name||(zc&&(items.find(p=>p.cid===zc.id)||{}).country)||'';fig.closest('.hero').classList.toggle('near',k!=='earth');markStage();
  const c=world&&world.controls();if(c)c.enableZoom=k!=='earth';
 }
-function goStage(k){
+function goStage(k,name){
  if(!world)return;
  if(k==='earth'){if(zc)zoomOut();else{setStage('earth');const v=world.pointOfView();world.pointOfView({lat:Math.max(-30,Math.min(30,v.lat)),lng:v.lng,altitude:FAR},MS);scheduleResume()}return}
- const jp=been[mode].find(f=>f.id===(items[0]||{}).cid);
- if(k==='japan'){if(jp)zoomCountry(jp);setStage('japan');return}
- if(jp&&!zc){zc=jp;repaint()}
+ const shape=c=>been[mode].find(f=>items.some(p=>p.country===c&&p.cid===f.id));
+ if(k==='japan'){
+  const f=shape(name);if(f){zoomCountry(f);return}
+  // 国境データに形がない小さな国(シンガポールなど)は、ピンの真ん中へ寄る
+  const ps=items.filter(p=>p.country===name);if(zc)clearZoom();
+  flyTo({lat:d3.mean(ps,p=>p.lat),lng:d3.mean(ps,p=>p.lng)},.3);setStage('japan',name);return;
+ }
+ const jp=shape(JP);
+ if(jp&&zc!==jp){if(zc)clearZoom();zc=jp;repaint()}
  $('cbar').classList.remove('open');
  const asp=Math.max(1,fig.clientHeight/Math.max(1,fig.clientWidth)*1.3);
  // 食べ物: お店は東京・横浜に固まっているので、真ん中あたりのお店に絞って寄る(遠くの店は外す)
@@ -709,7 +736,7 @@ function goStage(k){
  else fit(pins[mode],.05);
  setStage(k);
 }
-for(const b of document.querySelectorAll('.zbar button'))b.onclick=()=>goStage(b.dataset.stage);
+$('zbar').onclick=e=>{const b=e.target.closest('button');if(b)goStage(b.dataset.stage,b.dataset.land)};
 // 自動回転を止めるときは、回転の惰性(damping)も消す。残っていると、寄った後に地球がじわじわ西へずれ、
 // 寄る先が狭い(食べ物の「横浜」など)ほどピンが画面の端へ流れてしまう
 function stopRotate(){if(!world)return;const c=world.controls();c.autoRotate=false;clearTimeout(resumeT);const d=c.enableDamping;c.enableDamping=false;c.update();c.enableDamping=d}
@@ -904,6 +931,7 @@ const listHTML={
 };
 
 function render(){
+ landButtons();
  const n1=mode==='food'?pins.food.length:items.length,n2=mode==='soccer'?pins.soccer.length:new Set(items.map(p=>p.country)).size,[u1,u2]=t('units')(n1,n2);
  $('nPlaces').textContent=n1;$('nCountries').textContent=n2;
  document.querySelector('[data-i18n=unitPlaces]').textContent=u1;document.querySelector('[data-i18n=unitCountries]').textContent=u2;
@@ -948,7 +976,10 @@ Promise.all([fetch('places.json').then(r=>r.json()),fetch('matches.json').then(r
  pins.food=[...sh.values()];
  for(const k in data){
   const ids=new Set();
-  for(const p of data[k]){const c=countries.find(f=>d3.geoContains(f,[p.lng,p.lat]));if(c){ids.add(c.id);p.cid=c.id}}
+  // 国境は粗いので、海辺の場所(エアリービーチなど)は形から外れることがある。そのときは国名で探す
+  // 逆に、形のないシンガポールはマレーシアの形に入ってしまう。マレーシアの記録もあるときは国を分ける
+  const named=new Set(data[k].map(p=>p.country_en));
+  for(const p of data[k]){const c=countries.find(f=>f.properties.name===p.country_en)||countries.find(f=>d3.geoContains(f,[p.lng,p.lat])&&!named.has(f.properties.name));if(c){ids.add(c.id);p.cid=c.id}}
   been[k]=countries.filter(f=>ids.has(f.id));
  }
  const h=decodeURIComponent(location.hash.slice(1));

@@ -195,6 +195,43 @@ html.lb-open{overflow:hidden}
 .lbc{display:flex;justify-content:space-between;gap:16px;margin:0;padding:8px max(3vw,16px) calc(14px + env(safe-area-inset-bottom));font-size:14px;line-height:1.6;color:#c3c8d6}
 .lbc span:last-child{flex:none;font-variant-numeric:tabular-nums}
 @media(max-width:600px){.lbt figure{padding:56px 0 4px}.lbp,.lbn{width:40px;height:40px;font-size:20px;background:rgba(16,22,43,.45)}.lbp{left:6px}.lbn{right:6px}.lbc{font-size:13px}}
+/* キャンピングカーの旅(tour.js): 地図の上に道のりと車、左下(スマホは下)に写真のカード */
+.tour{position:absolute;inset:0;z-index:3;pointer-events:none;opacity:0;transition:opacity .5s}.tour.show{opacity:1}
+.troute{position:absolute;inset:0;width:100%;height:100%}
+.tcar{position:absolute;left:0;top:0;width:0;height:0;will-change:transform}
+.tcar i{position:absolute;left:-54px;top:-60px;width:108px;height:108px;background:url(img/camper.webp) 0 0/800% 600%}
+.tcar.fly i{background-image:url(img/plane.webp);filter:drop-shadow(4px var(--sh,3px) 4px rgba(0,0,0,.45))}
+.tpanel{position:absolute;left:max(4vw,16px);bottom:18px;width:min(340px,38vw);pointer-events:auto;background:rgba(16,22,43,.9);border:1px solid rgba(255,255,255,.14);border-radius:16px;overflow:hidden;color:#fff;transition:opacity .3s}
+.tour.held .tpanel{opacity:0;visibility:hidden}
+.tshots{position:relative;aspect-ratio:3/2;background:#0a0f1f;cursor:pointer;overflow:hidden}
+.tshots img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .6s,transform 3s ease-out}.tshots img.on{opacity:1;transform:none}
+.tour[data-phase=move] .tshots{filter:brightness(.62) saturate(.8)}.tshots{transition:filter .5s}
+.ttext{padding:10px 16px 0}
+.tnum{margin:0;font-size:13px;line-height:1.5;color:#ffb7a3;font-variant-numeric:lining-nums tabular-nums}
+.tname{margin:0;font-size:21px;line-height:1.35;font-weight:460}
+.tsub{margin:2px 0 0;font-size:13px;line-height:1.55;min-height:1.55em;color:#c3c8d6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tall{min-height:44px;margin:0;padding:0;border:0;background:none;color:#ffb7a3;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.tour[data-phase=done] .tshots,.tour[data-phase=done] .tsub,.tour[data-phase=done] .tall{display:none}
+.tbar{display:flex;align-items:center;gap:2px;padding:0 8px 8px}
+.tbar>button{flex:none;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;display:grid;place-items:center}.tbar>button:hover{background:rgba(255,255,255,.1)}.tbar>button:disabled{opacity:.3;cursor:default;background:none}
+.tplay svg{display:none}.tplay[data-k=tourPause] .i-pause,.tplay[data-k=tourPlay] .i-play,.tplay[data-k=tourAgain] .i-again{display:block}.tplay .i-play{fill:currentColor}
+.tdots{flex:1;display:flex;justify-content:space-between;align-items:center;margin:0 6px}
+.tdots button{flex:1;height:32px;padding:0;border:0;background:none;position:relative}.tdots button::before{content:'';position:absolute;left:50%;top:50%;width:7px;height:7px;margin:-3.5px;border-radius:50%;background:rgba(255,255,255,.3);transition:background-color .3s}
+.tdots .past::before{background:#ff7a59}.tdots [aria-current]::before{background:#fff;box-shadow:0 0 0 3px #ff7a59}
+.flying .pin:not(.next) .lab{opacity:0}
+.pin.here .lab,.pin.here .ring{opacity:0;animation:none}
+.cbar{width:max-content}.cbar .tgo{border-color:#ff7a59;background:#ff7a59;color:#10162b;font-weight:600}
+.touring .hint,.touring .rot,.touring .zbar,.touring .tgo,.touring #cPlaces{display:none}
+@media(min-width:901px){.touring .intro{opacity:0;visibility:hidden}}
+@media(max-width:900px){
+ .tpanel{left:10px;right:10px;bottom:10px;width:auto;display:grid;grid-template-columns:112px minmax(0,1fr);max-width:520px;margin:0 auto}
+ .tshots{aspect-ratio:auto;grid-row:1/3}
+ .ttext{padding:8px 12px 0}.tname{font-size:17px}.tsub{font-size:12px}
+ .tall{min-height:32px;font-size:13px;position:relative}.tall::after{content:'';position:absolute;inset:-6px 0}
+ .tbar{padding:0 4px 2px}.tbar>button{width:40px;height:44px}.tdots{margin:0;pointer-events:none}
+ .tour[data-phase=done] .ttext,.tour[data-phase=done] .tbar{grid-column:1/-1}
+ .tcar i{width:88px;height:88px;left:-44px;top:-49px}
+}
 /* 寄っているときは説明文を引っ込めて、地球を広く見せる */
 @media(min-width:901px){.near .intro p,.near .hint{opacity:0}.reading .intro,.reading .hint,.reading .zbar{opacity:0;pointer-events:none;visibility:hidden}}
 .intro p{transition:opacity .4s}
@@ -361,15 +398,23 @@ h1,.stats strong{transition:font-weight 1.6s ease .2s}
   <div class="stats"><div><strong id="nPlaces">–</strong><span data-i18n="unitPlaces">か所</span></div><div><strong id="nCountries">–</strong><span data-i18n="unitCountries">か国</span></div></div>
  </div>
  <div class="fig" id="fig">
-  <div class="cbar" id="cbar" aria-live="polite"><button id="back" data-i18n="back">← 地球全体へ</button><b id="cName"></b><small id="cPlaces"></small></div>
+  <div class="cbar" id="cbar" aria-live="polite"><button id="back" data-i18n="back">← 地球全体へ</button><b id="cName"></b><small id="cPlaces"></small><button type="button" class="tgo" id="tourGo" data-i18n="tourGo" hidden>キャンピングカーで巡る</button></div>
   <div class="loading" id="loading" data-i18n="loading">地球儀を読み込んでいます…</div>
   <div class="zbar" id="zbar" role="group" data-i18n-aria="zoomGroup" aria-label="拡大"><button type="button" data-stage="earth" data-i18n="zEarth" aria-pressed="true">地球</button><button type="button" data-stage="kanto" data-i18n="zKanto" aria-pressed="false">関東</button><button type="button" data-stage="close" data-i18n="zClose" aria-pressed="false">スタジアム</button></div>
   <p class="tcredit"><a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener" data-i18n="tCredit">地図: 国土地理院</a></p>
   <button type="button" class="rot" id="rot" data-i18n-aria="rotStop" aria-label="回転を止める" hidden><svg class="ico i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg><svg class="ico i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg></button>
   <div class="tip" id="tip" role="status" aria-live="polite"></div>
   <div id="globe" role="img" data-i18n-aria="globeAria" aria-label="回転する地球儀。行った場所にピンが立っています"></div>
+  <div class="tour" id="tour" role="region" data-i18n-aria="tourRegion" aria-label="キャンピングカーの旅" hidden>
+   <canvas class="troute" aria-hidden="true"></canvas>
+   <div class="tcar" aria-hidden="true"><i></i></div>
+   <div class="tpanel"><div class="tshots"></div>
+    <div class="ttext"><div aria-live="polite"><p class="tnum"></p><p class="tname"></p></div><p class="tsub"></p><button type="button" class="tall"></button></div>
+    <div class="tbar"><button type="button" class="tprev" data-i18n-aria="tourPrev" aria-label="前の場所へ"><svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 9 12l9 6zM6 6v12"/></svg></button><button type="button" class="tplay"><svg class="ico i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg><svg class="ico i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg><svg class="ico i-again" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.6-5.9M4 4v4.5h4.5"/></svg></button><button type="button" class="tnext" data-i18n-aria="tourNextStop" aria-label="次の場所へ"><svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 9 6-9 6zM18 6v12"/></svg></button><div class="tdots"></div><button type="button" class="tx" data-i18n-aria="tourEnd" aria-label="旅を終える"><svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div>
+   </div>
+  </div>
  </div>
- <p class="hint"><span id="now"></span><span data-i18n="hint">ドラッグで回転 ・ 色のついた国を押すと拡大 ・ ピンを押すと詳細</span></p>
+<p class="hint"><span id="now"></span><span data-i18n="hint">ドラッグで回転 ・ 色のついた国を押すと拡大 ・ ピンを押すと詳細</span></p>
  <button type="button" class="skip" id="skip" data-i18n="skip">スキップ</button>
 
  <aside class="sheet" id="sheet" aria-label="場所の詳細" data-i18n-aria="sheet" inert>
@@ -420,6 +465,7 @@ else if(c.contains('fuji-on'))import('./fuji.js').catch(()=>document.dispatchEve
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/globe.gl@2.46.2/dist/globe.gl.min.js"></script>
 <script src="daynight.js"></script>
+<script src="tour.js"></script>
 <script>
 {
 const $=id=>document.getElementById(id);
@@ -432,7 +478,7 @@ const T={
   back:'← 地球全体へ',loading:'地球儀を読み込んでいます…',globeAria:'回転する地球儀。行った場所にピンが立っています',
   hint:'ドラッグで回転 ・ 色のついた国を押すと拡大 ・ ピンを押すと詳細',sheet:'場所の詳細',close:'閉じる',prevPhoto:'前の写真',nextPhoto:'次の写真',enlarge:'写真を大きく表示',viewer:'写真',
   prevPlace:'← 前の場所',nextPlace:'次の場所 →',
-  footer:'旅の地球儀 ・ 地球の画像 NASA Blue Marble / Black Marble ・ 国境データ Natural Earth ・ 富士山 Copernicus Sentinel-2 / AWS Terrain Tiles',
+  footer:'旅の地球儀 ・ 地球の画像 NASA Blue Marble / Black Marble ・ 国境データ Natural Earth ・ 富士山 Copernicus Sentinel-2 / AWS Terrain Tiles ・ ニュージーランド © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021)',
   toGlobe:'地球儀で見る',photoN:(n,k)=>`${n}の写真 ${k}`,W:'勝',D:'分',L:'敗',rec:(w,d,l)=>[[w,'勝'],[d,'分'],[l,'敗']],
   noPhotos:'写真はまだありません',sample:'仮',nIn:n=>n+'か所:',sep:'、',noGL:'この端末では地球儀を表示できませんでした(WebGL が必要です)。',
   loadErr:'データを読み込めませんでした。再読み込みしてください。',
@@ -451,14 +497,17 @@ const T={
   f_hint:'ドラッグで回転 ・ ピンに触れる(なぞる)と店名 ・ 押すとお店の詳細',f_sheet:'お店の詳細',
   f_prevPlace:'← 前のお店',f_nextPlace:'次のお店 →',
   f_nIn:n=>n+'軒:',f_also:'このお店のほかの記録',f_zKanto:'東京・横浜',f_zClose:'横浜',f_none:'お店はまだありません。',dishLabel:'食べたもの',
-  about:'これまでに旅した場所、スタジアムで観たサッカーの試合、行った飲食店を、地球儀の上にまとめていく個人のサイトです。増えるたびに、ピンと写真を足していきます。'},
+  about:'これまでに旅した場所、スタジアムで観たサッカーの試合、行った飲食店を、地球儀の上にまとめていく個人のサイトです。増えるたびに、ピンと写真を足していきます。',
+  // キャンピングカーの旅(tour.js)
+  tourGo:'キャンピングカーで巡る',tourRegion:'キャンピングカーの旅',tourNext:'つぎの場所へ',tourFly:'飛行機で移動',tourGoal:'ゴール',tourDone:n=>`${n}か所をめぐりました`,tourPhotos:n=>`写真を見る(${n}枚)`,
+  tourPause:'一時停止',tourPlay:'再生',tourAgain:'もう一度めぐる',tourPrev:'前の場所へ',tourNextStop:'次の場所へ',tourEnd:'旅を終えて地図を見る'},
  en:{title:'Travel Globe',site:'Travel Globe',navPlaces:'Places',navAbout:'About',globeSec:'Globe',h1:'Places I’ve been, on a globe.',
   intro:'Tap a glowing pin to open photos and memories from that place. Drag to spin the globe.',unitPlaces:'places',unitCountries:'countries',
   now:(k,h)=>`It’s ${{'1':'daytime','0':h<12?'morning':'evening','-1':'night'}[k]} in Japan now. Day and night on the globe follow the real time. `,
   back:'← Whole globe',loading:'Loading the globe…',globeAria:'A spinning globe with pins on the places I’ve visited',
   hint:'Drag to spin · Tap a coloured country to zoom in · Tap a pin for details',sheet:'Place details',close:'Close',prevPhoto:'Previous photo',nextPhoto:'Next photo',enlarge:'View photo full screen',viewer:'Photo',
   prevPlace:'← Previous place',nextPlace:'Next place →',
-  footer:'Travel Globe · Earth imagery: NASA Blue Marble / Black Marble · Borders: Natural Earth · Mt. Fuji: Copernicus Sentinel-2 / AWS Terrain Tiles',
+  footer:'Travel Globe · Earth imagery: NASA Blue Marble / Black Marble · Borders: Natural Earth · Mt. Fuji: Copernicus Sentinel-2 / AWS Terrain Tiles · New Zealand: © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021)',
   toGlobe:'Show on globe',photoN:(n,k)=>`${n}, photo ${k}`,W:'W',D:'D',L:'L',rec:(w,d,l)=>[[w,'won'],[d,'drawn'],[l,'lost']],
   noPhotos:'No photos yet',sample:'Draft',nIn:n=>n+(n===1?' place: ':' places: '),sep:', ',noGL:'This device can’t show the globe (WebGL is required).',
   loadErr:'Couldn’t load the data. Please reload the page.',
@@ -475,7 +524,9 @@ const T={
   f_hint:'Drag to spin · Touch or slide over pins for names · Tap a pin for the restaurant',f_sheet:'Restaurant details',
   f_prevPlace:'← Previous restaurant',f_nextPlace:'Next restaurant →',
   f_nIn:n=>n+(n===1?' restaurant: ':' restaurants: '),f_also:'Other visits to this restaurant',f_zKanto:'Tokyo–Yokohama',f_zClose:'Yokohama',f_none:'No restaurants yet.',dishLabel:'What I ate',
-  about:'A personal site collecting the places I’ve travelled to, the football matches I’ve watched in stadiums and the restaurants I’ve eaten at, on a globe. Each time I add a new one, I add a pin and some photos.'}
+  about:'A personal site collecting the places I’ve travelled to, the football matches I’ve watched in stadiums and the restaurants I’ve eaten at, on a globe. Each time I add a new one, I add a pin and some photos.',
+  tourGo:'Tour by campervan',tourRegion:'Campervan tour',tourNext:'Next stop',tourFly:'By plane',tourGoal:'Journey’s end',tourDone:n=>`${n} places visited`,tourPhotos:n=>`See photos (${n})`,
+  tourPause:'Pause',tourPlay:'Play',tourAgain:'Play again',tourPrev:'Previous stop',tourNextStop:'Next stop',tourEnd:'End the tour and explore the map'}
 };
 let lang=(()=>{const q=new URLSearchParams(location.search).get('lang');if(q in T)return q;try{const s=localStorage.getItem('lang');if(s in T)return s}catch(e){}return /^ja\b/i.test(navigator.language||'ja')?'ja':'en'})();
 let mode='travel';
@@ -684,10 +735,16 @@ const GSI=(x,y,l)=>`https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/${l}/${x}
 let tiles=false,stage='earth';
 // 航空写真が読めない環境(通信の制限や障害)では切り替えず、同梱の衛星画像のままにする(地球が真っ黒になるのを防ぐ)
 let tileOK=null;{const im=new Image();im.onload=()=>{tileOK=true;if(world)onZoom(world.pointOfView())};im.onerror=()=>{tileOK=false};im.src=GSI(29,12,5)}
+// キャンピングカーの旅(tours.json)がある国。拡大中はその国の細かい衛星写真を出すので、国の塗りは外す
+let tours=[],tour=null;
+const tourOf=f=>f&&mode==='travel'?tours.find(x=>x.cid===f.id):undefined;
+const lands=()=>tourOf(zc)?been[mode].filter(f=>f!==zc):been[mode];
+function tourLayout(){fig.closest('.hero').classList.toggle('touring',!!tour&&tour.on);size()}
+function endTour(){if(tour&&tour.on){tour.end();tourLayout()}else if(tour)tour.end()}
 function onZoom(v){
  if(sky)sky.zoom(introState==='run'||introState==='wait'?9:v.altitude);
- const near=v.altitude<.3&&tileOK===true;
- if(near!==tiles){tiles=near;world.globeTileEngineUrl(near?GSI:null).polygonsData(near?[]:been[mode]);fig.closest('.hero').classList.toggle('tiles',near)}
+ const near=v.altitude<.3&&tileOK===true&&!tourOf(zc);
+ if(near!==tiles){tiles=near;world.globeTileEngineUrl(near?GSI:null).polygonsData(near?[]:lands());fig.closest('.hero').classList.toggle('tiles',near)}
  fig.classList.toggle('zoomed',(!!zc&&mode==='travel')||v.altitude<(mode==='food'?.03:.12));
 }
 // 右下の切り替え: 旅・試合・お店の記録がある国を places.json などから拾って並べる(日本が先、あとは新しい順)
@@ -744,7 +801,7 @@ function stopRotate(){if(!world)return;const c=world.controls();c.autoRotate=fal
 // パネルを開いたとき、地球の中心を「パネルに隠れていない所」の真ん中へずらす(PCは左へ、スマホは上へ)
 let off=[0,0],offT=[0,0],offRAF=0;
 function offsetFor(){
- if(cur<0)return [0,0];const s=$('sheet');
+ if(cur<0)return !(tour&&tour.on)?[0,0]:innerWidth>900?[Math.round(fig.clientWidth*.12),0]:[0,-Math.round(fig.clientHeight*.13)];const s=$('sheet');
  if(innerWidth>900)return [-Math.round((s.offsetWidth||400)/2),0];
  const f=fig.getBoundingClientRect(),top=Math.max(0,f.top),y=(top+(innerHeight-s.offsetHeight))/2;
  return [0,Math.round(Math.max(-f.height*.45,Math.min(0,y-(f.top+f.height/2))))];
@@ -777,16 +834,21 @@ function zoomCountry(f){
  const w=fig.clientWidth-(innerWidth>900&&cur>=0?420:0),h=fig.clientHeight,t=Math.tan(25*Math.PI/180);
  const alt=Math.max(.12,Math.min(FAR,1.5*Math.max(spanV/(2*t),spanH/(2*t*w/h))));
  flyTo({lat,lng},alt);
+ const tr=tourOf(f);endTour();if(sky)sky.patch(tr?tr.map:null);$('tourGo').hidden=!tr;$('cPlaces').hidden=!!tr;zv={lat,lng,altitude:alt};
+ if(world)world.polygonsData(tiles?[]:lands());
+ if(tr&&cur<0&&!reduce)tour.start(tr,zv);
  cbarText();setStage('japan');
  $('cbar').classList.add('open');fig.classList.toggle('zoomed',mode==='travel');
  repaint();
 }
+let zv=null;
+$('tourGo').onclick=()=>{const tr=tourOf(zc);if(tr)tour.start(tr,zv,0)};
 function cbarText(){
  if(!zc)return;const list=items.filter(p=>p.cid===zc.id);
  $('cName').textContent=list[0]?L(list[0],'country'):'';
  $('cPlaces').textContent=t('nIn')(list.length)+[...new Set(list.map(pinName))].join(t('sep'));
 }
-function clearZoom(){zc=null;setStage('earth');$('cbar').classList.remove('open');fig.classList.remove('zoomed');repaint()}
+function clearZoom(){if(tourOf(zc)&&sky)sky.patch(null);zc=null;endTour();if(world)world.polygonsData(tiles?[]:lands());setStage('earth');$('cbar').classList.remove('open');fig.classList.remove('zoomed');repaint()}
 function zoomOut(){
  if(!zc||!world)return;clearZoom();
  const v=world.pointOfView();world.pointOfView({lat:Math.max(-30,Math.min(30,v.lat)),lng:v.lng,altitude:FAR},MS);
@@ -798,7 +860,7 @@ function setHash(h){if(history.replaceState)history.replaceState(null,'',h?'#'+h
 function markPins(){const p=items[cur];for(const g of pins[mode])if(g._el)g._el.classList.toggle('on',!!p&&g.items.includes(p))}
 function open(i,fly=true){
  if(!items.length)return;
- const prev=cur;cur=(i+items.length)%items.length;
+ const prev=cur;cur=(i+items.length)%items.length;if(tour){if(tour.on)tour.hold();else tour.end()}
  const p=items[cur];
  $('pName').innerHTML=esc(title(p))+(p.sample?`<span class="tag">${esc(t('sample'))}</span>`:'');
  $('pMeta').textContent=meta(p);
@@ -833,7 +895,7 @@ function filmSync(){const sc=$('shot'),i=Math.round(sc.scrollLeft/Math.max(1,sc.
  [...fm.children].forEach((b,k)=>{if(k===i){if(b.getAttribute('aria-current')!=='true'){b.setAttribute('aria-current','true');fm.scrollTo({left:b.offsetLeft-fm.clientWidth/2+30,top:b.offsetTop-fm.clientHeight/2+30,behavior:reduce?'auto':'smooth'})}}else b.removeAttribute('aria-current')})}
 $('film').addEventListener('click',e=>{const b=e.target.closest('button');if(b){const sc=$('shot');sc.scrollTo({left:sc.clientWidth*b.dataset.k,behavior:reduce?'auto':'smooth'})}});
 function close(){
- hideSheet();setHash(modeHash(mode));
+ hideSheet();setHash(modeHash(mode));if(tour)tour.release();
  markPins();size();
  if(world&&!zc&&stage==='earth'){const v=world.pointOfView();world.pointOfView({lat:Math.max(-30,Math.min(30,v.lat)),lng:v.lng,altitude:FAR},MS)}
  scheduleResume();
@@ -935,7 +997,7 @@ function render(){
  const n1=mode==='food'?pins.food.length:items.length,n2=mode==='soccer'?pins.soccer.length:new Set(items.map(p=>p.country)).size,[u1,u2]=t('units')(n1,n2);
  $('nPlaces').textContent=n1;$('nCountries').textContent=n2;
  document.querySelector('[data-i18n=unitPlaces]').textContent=u1;document.querySelector('[data-i18n=unitCountries]').textContent=u2;
- if(world){world.htmlElementsData(pins[mode]).htmlAltitude(.0004).polygonsData(tiles?[]:been[mode]);repaint()}
+ if(world){world.htmlElementsData(pins[mode]).htmlAltitude(.0004).polygonsData(tiles?[]:lands());repaint()}
  $('grid').innerHTML=n1?listHTML[mode]():`<p class="lead">${esc(t('none'))}</p>`;
 }
 $('grid').addEventListener('click',e=>{
@@ -960,7 +1022,7 @@ for(const b of document.querySelectorAll('.mode button'))b.onclick=()=>setMode(b
 
 const byDate=(a,b)=>String(b.date||'').localeCompare(String(a.date||''));
 const ok=p=>isFinite(p.lat)&&isFinite(p.lng);
-Promise.all([fetch('places.json').then(r=>r.json()),fetch('matches.json').then(r=>r.ok?r.json():[]).catch(()=>[]),fetch('foods.json').then(r=>r.ok?r.json():[]).catch(()=>[]),fetch('countries-110m.json').then(r=>r.json()),fetch('photos/thumb/sizes.json').then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([pl,mt,fd,topo,sz])=>{
+Promise.all([fetch('places.json').then(r=>r.json()),fetch('matches.json').then(r=>r.ok?r.json():[]).catch(()=>[]),fetch('foods.json').then(r=>r.ok?r.json():[]).catch(()=>[]),fetch('countries-110m.json').then(r=>r.json()),fetch('photos/thumb/sizes.json').then(r=>r.ok?r.json():{}).catch(()=>({})),fetch('tours.json').then(r=>r.ok?r.json():[]).catch(()=>[])]).then(([pl,mt,fd,topo,sz,tr])=>{
  sizes=sz;
  const countries=topojson.feature(topo,topo.objects.countries).features;
  data.travel=pl.filter(ok).sort(byDate).map(p=>({...p,kind:'place'}));
@@ -982,6 +1044,10 @@ Promise.all([fetch('places.json').then(r=>r.json()),fetch('matches.json').then(r
   for(const p of data[k]){const c=countries.find(f=>f.properties.name===p.country_en)||countries.find(f=>d3.geoContains(f,[p.lng,p.lat])&&!named.has(f.properties.name));if(c){ids.add(c.id);p.cid=c.id}}
   been[k]=countries.filter(f=>ids.has(f.id));
  }
+ // 旅の停車地を places.json の場所と結びつける(見つからない場所がある旅は出さない)
+ if(world&&sky)tours=tr.map(x=>({...x,stops:x.stops.map(s=>({...s,place:data.travel.find(p=>p.id===s.id)}))})).filter(x=>x.stops.every(s=>s.place&&s.place.photos.length));
+ if(tours.length)tour=countryTour({world,sky,fig,root:$('tour'),reduce,onOpen:p=>open(items.indexOf(p),false),onLayout:tourLayout,
+  text:{t,esc,name:p=>L(p,'name'),cap:f=>L(f,'caption'),src:f=>sizes[file(f)]?'photos/thumb/'+file(f):f.src}});
  const h=decodeURIComponent(location.hash.slice(1));
  setMode(h==='soccer'||h.startsWith('match-')?'soccer':h==='food'||h.startsWith('food-')?'food':'travel',true);
  const i=items.findIndex(p=>hashOf(p)===h);
@@ -991,7 +1057,7 @@ Promise.all([fetch('places.json').then(r=>r.json()),fetch('matches.json').then(r
 function setLang(l){
  if(!(l in T)||l===lang)return;lang=l;try{localStorage.setItem('lang',l)}catch(e){}
  const u=new URL(location.href);u.searchParams.delete('lang');if(history.replaceState)history.replaceState(null,'',u);
- applyLang();render();pins[mode].forEach(labelPin);cbarText();if(cur>=0)open(cur,false);
+ applyLang();render();pins[mode].forEach(labelPin);cbarText();if(tour)tour.relabel();if(cur>=0)open(cur,false);
 }
 for(const b of document.querySelectorAll('.lang button'))b.onclick=()=>setLang(b.dataset.lang);
 applyLang();

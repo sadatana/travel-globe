@@ -1,5 +1,40 @@
 [
  {
+  "id": "20261223-yokohamafc",
+  "date": "2026-12-23",
+  "competition": "天皇杯 準々決勝",
+  "competition_en": "Emperor’s Cup, Quarter-final",
+  "home": "横浜FC",
+  "home_en": "Yokohama FC",
+  "away": "横浜F・マリノス",
+  "away_en": "Yokohama F·Marinos",
+  "score": "2 - 1",
+  "stadium": "ニッパツ三ツ沢球技場",
+  "stadium_en": "NHK Spring Mitsuzawa Football Stadium",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.4694,
+  "lng": 139.6034,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20261223-yokohamafc-1.jpg",
+    "caption": "試合前の三ツ沢",
+    "caption_en": "Mitsuzawa before the match"
+   },
+   {
+    "src": "photos/match-20261223-yokohamafc-2.jpg",
+    "caption": "大型ビジョンに横浜ダービーのカード",
+    "caption_en": "The Yokohama derby on the big screen"
+   },
+   {
+    "src": "photos/match-20261223-yokohamafc-3.jpg",
+    "caption": "選手入場",
+    "caption_en": "The teams walk out"
+   }
+  ]
+ },
+ {
   "id": "20260807-kashima",
   "date": "2026-08-07",
   "competition": "明治安田J1リーグ 第1節",
@@ -585,6 +620,142 @@
   ]
  },
  {
+  "id": "20260606-shimizu",
+  "date": "2026-06-06",
+  "competition": "明治安田J1百年構想リーグ プレーオフラウンド 第2戦",
+  "competition_en": "J1 100 Year Vision League, Play-off round, 2nd leg",
+  "home": "横浜F・マリノス",
+  "home_en": "Yokohama F·Marinos",
+  "away": "清水エスパルス",
+  "away_en": "Shimizu S-Pulse",
+  "score": "3 - 0",
+  "stadium": "日産スタジアム",
+  "stadium_en": "Nissan Stadium",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.51,
+  "lng": 139.6063,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20260606-shimizu-1.jpg",
+    "caption": "日差しの中、スタジアムへ",
+    "caption_en": "Heading to the stadium in the sun"
+   },
+   {
+    "src": "photos/match-20260606-shimizu-2.jpg",
+    "caption": "夕方の日産スタジアム",
+    "caption_en": "Nissan Stadium in the early evening"
+   }
+  ]
+ },
+ {
+  "id": "20260517-kawasaki-machida",
+  "date": "2026-05-17",
+  "competition": "明治安田J1百年構想リーグ 第17節",
+  "competition_en": "J1 100 Year Vision League, Matchday 17",
+  "home": "川崎フロンターレ",
+  "home_en": "Kawasaki Frontale",
+  "away": "FC町田ゼルビア",
+  "away_en": "FC Machida Zelvia",
+  "score": "1 - 1",
+  "pk": "5-4",
+  "stadium": "Uvanceとどろきスタジアム",
+  "stadium_en": "Uvance Todoroki Stadium",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.5856,
+  "lng": 139.6527,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20260517-kawasaki-machida-1.jpg",
+    "caption": "夕暮れの等々力",
+    "caption_en": "Todoroki at dusk"
+   },
+   {
+    "src": "photos/match-20260517-kawasaki-machida-2.jpg",
+    "caption": "スタンドからの眺め",
+    "caption_en": "View from the stands"
+   },
+   {
+    "src": "photos/match-20260517-kawasaki-machida-3.jpg",
+    "caption": "PK戦",
+    "caption_en": "The penalty shoot-out"
+   }
+  ]
+ },
+ {
+  "id": "20260322-kawasaki",
+  "date": "2026-03-22",
+  "competition": "明治安田J1百年構想リーグ 第8節",
+  "competition_en": "J1 100 Year Vision League, Matchday 8",
+  "home": "川崎フロンターレ",
+  "home_en": "Kawasaki Frontale",
+  "away": "横浜F・マリノス",
+  "away_en": "Yokohama F·Marinos",
+  "score": "0 - 5",
+  "stadium": "MUFGスタジアム(国立競技場)",
+  "stadium_en": "MUFG Stadium (Japan National Stadium)",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.6778,
+  "lng": 139.7145,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20260322-kawasaki-1.jpg",
+    "caption": "川崎サポーターのスタンド",
+    "caption_en": "The Kawasaki end"
+   },
+   {
+    "src": "photos/match-20260322-kawasaki-2.jpg",
+    "caption": "大型ビジョンに両チームのエンブレム",
+    "caption_en": "Both crests on the big screen"
+   },
+   {
+    "src": "photos/match-20260322-kawasaki-3.jpg",
+    "caption": "大型ビジョンに「スペシャルレース」のオッズ",
+    "caption_en": "“Special race” odds on the big screen"
+   }
+  ]
+ },
+ {
+  "id": "20260318-machida-kashima",
+  "date": "2026-03-18",
+  "competition": "明治安田J1百年構想リーグ 第7節",
+  "competition_en": "J1 100 Year Vision League, Matchday 7",
+  "home": "FC町田ゼルビア",
+  "home_en": "FC Machida Zelvia",
+  "away": "鹿島アントラーズ",
+  "away_en": "Kashima Antlers",
+  "score": "0 - 3",
+  "stadium": "MUFGスタジアム(国立競技場)",
+  "stadium_en": "MUFG Stadium (Japan National Stadium)",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.6778,
+  "lng": 139.7145,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20260318-machida-kashima-1.jpg",
+    "caption": "試合前の国立",
+    "caption_en": "The National Stadium before the match"
+   },
+   {
+    "src": "photos/match-20260318-machida-kashima-2.jpg",
+    "caption": "キックオフ前の光の演出",
+    "caption_en": "Pre-match light show"
+   },
+   {
+    "src": "photos/match-20260318-machida-kashima-3.jpg",
+    "caption": "上の階から見たピッチ",
+    "caption_en": "The pitch from the upper tier"
+   }
+  ]
+ },
+ {
   "id": "20251014-brazil",
   "date": "2025-10-14",
   "competition": "キリンチャレンジカップ2025",
@@ -739,5 +910,385 @@
    }
   ],
   "pk": "5-4"
+ },
+ {
+  "id": "20250730-liverpool",
+  "date": "2025-07-30",
+  "competition": "明治安田Jリーグワールドチャレンジ2025",
+  "competition_en": "J.League World Challenge 2025",
+  "home": "横浜F・マリノス",
+  "home_en": "Yokohama F·Marinos",
+  "away": "リヴァプール",
+  "away_en": "Liverpool",
+  "score": "1 - 3",
+  "stadium": "日産スタジアム",
+  "stadium_en": "Nissan Stadium",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.51,
+  "lng": 139.6063,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20250730-liverpool-1.jpg",
+    "caption": "スタジアムへ向かう道",
+    "caption_en": "On the way to the stadium"
+   },
+   {
+    "src": "photos/match-20250730-liverpool-2.jpg",
+    "caption": "試合前の大型ビジョン",
+    "caption_en": "The big screen before the match"
+   },
+   {
+    "src": "photos/match-20250730-liverpool-3.jpg",
+    "caption": "赤く染まったスタンド",
+    "caption_en": "Stands full of red"
+   },
+   {
+    "src": "photos/match-20250730-liverpool-4.jpg",
+    "caption": "コーナー付近に立つリヴァプールの選手",
+    "caption_en": "A Liverpool player by the corner flag"
+   }
+  ]
+ },
+ {
+  "id": "20241215-elclasico-legends",
+  "date": "2024-12-15",
+  "competition": "エル・クラシコ in 東京(OB戦)",
+  "competition_en": "El Clásico in Tokyo (legends match)",
+  "home": "バルセロナ・レジェンズ",
+  "home_en": "Barcelona Legends",
+  "away": "レアル・マドリード・レジェンズ",
+  "away_en": "Real Madrid Legends",
+  "score": "2 - 1",
+  "stadium": "味の素スタジアム(東京スタジアム)",
+  "stadium_en": "Ajinomoto Stadium (Tokyo Stadium)",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.6641,
+  "lng": 139.5272,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20241215-elclasico-legends-1.jpg",
+    "caption": "味の素スタジアムのピッチ",
+    "caption_en": "On the pitch at Ajinomoto Stadium"
+   },
+   {
+    "src": "photos/match-20241215-elclasico-legends-2.jpg",
+    "caption": "背番号8、イニエスタ",
+    "caption_en": "Number 8, Iniesta"
+   },
+   {
+    "src": "photos/match-20241215-elclasico-legends-3.jpg",
+    "caption": "ピッチに立つ両チームの選手",
+    "caption_en": "Players from both sides on the pitch"
+   },
+   {
+    "src": "photos/match-20241215-elclasico-legends-4.jpg",
+    "caption": "西日の差すピッチ",
+    "caption_en": "Late sun on the pitch"
+   }
+  ]
+ },
+ {
+  "id": "20221202-korea-portugal",
+  "date": "2022-12-02",
+  "competition": "FIFAワールドカップ カタール2022 グループH",
+  "competition_en": "FIFA World Cup Qatar 2022, Group H",
+  "home": "韓国",
+  "home_en": "South Korea",
+  "away": "ポルトガル",
+  "away_en": "Portugal",
+  "score": "2 - 1",
+  "stadium": "エデュケーション・シティ・スタジアム",
+  "stadium_en": "Education City Stadium",
+  "country": "カタール",
+  "country_en": "Qatar",
+  "lat": 25.3108,
+  "lng": 51.4244,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20221202-korea-portugal-1.jpg",
+    "caption": "試合前のスタジアム",
+    "caption_en": "The stadium before the match"
+   },
+   {
+    "src": "photos/match-20221202-korea-portugal-2.jpg",
+    "caption": "スタンドからの眺め",
+    "caption_en": "View from the stands"
+   },
+   {
+    "src": "photos/match-20221202-korea-portugal-3.jpg",
+    "caption": "試合中のピッチ",
+    "caption_en": "The match under way"
+   }
+  ]
+ },
+ {
+  "id": "20221201-japan-spain",
+  "date": "2022-12-01",
+  "competition": "FIFAワールドカップ カタール2022 グループE",
+  "competition_en": "FIFA World Cup Qatar 2022, Group E",
+  "home": "日本",
+  "home_en": "Japan",
+  "away": "スペイン",
+  "away_en": "Spain",
+  "score": "2 - 1",
+  "stadium": "ハリーファ国際スタジアム",
+  "stadium_en": "Khalifa International Stadium",
+  "country": "カタール",
+  "country_en": "Qatar",
+  "lat": 25.2637,
+  "lng": 51.4481,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20221201-japan-spain-1.jpg",
+    "caption": "赤く光るスタジアム",
+    "caption_en": "The stadium lit up in red"
+   },
+   {
+    "src": "photos/match-20221201-japan-spain-2.jpg",
+    "caption": "日本とスペインの国旗",
+    "caption_en": "The flags of Japan and Spain"
+   },
+   {
+    "src": "photos/match-20221201-japan-spain-3.jpg",
+    "caption": "キックオフ直前",
+    "caption_en": "Just before kick-off"
+   }
+  ]
+ },
+ {
+  "id": "20221130-australia-denmark",
+  "date": "2022-11-30",
+  "competition": "FIFAワールドカップ カタール2022 グループD",
+  "competition_en": "FIFA World Cup Qatar 2022, Group D",
+  "home": "オーストラリア",
+  "home_en": "Australia",
+  "away": "デンマーク",
+  "away_en": "Denmark",
+  "score": "1 - 0",
+  "stadium": "アル・ジャヌーブ・スタジアム",
+  "stadium_en": "Al Janoub Stadium",
+  "country": "カタール",
+  "country_en": "Qatar",
+  "lat": 25.1596,
+  "lng": 51.5742,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20221130-australia-denmark-1.jpg",
+    "caption": "デンマークとオーストラリアの国旗",
+    "caption_en": "The flags of Denmark and Australia"
+   },
+   {
+    "src": "photos/match-20221130-australia-denmark-2.jpg",
+    "caption": "キックオフ",
+    "caption_en": "Kick-off"
+   }
+  ]
+ },
+ {
+  "id": "20221129-wales-england",
+  "date": "2022-11-29",
+  "competition": "FIFAワールドカップ カタール2022 グループB",
+  "competition_en": "FIFA World Cup Qatar 2022, Group B",
+  "home": "ウェールズ",
+  "home_en": "Wales",
+  "away": "イングランド",
+  "away_en": "England",
+  "score": "0 - 3",
+  "stadium": "アフメド・ビン・アリ・スタジアム",
+  "stadium_en": "Ahmad bin Ali Stadium",
+  "country": "カタール",
+  "country_en": "Qatar",
+  "lat": 25.3296,
+  "lng": 51.3422,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20221129-wales-england-1.jpg",
+    "caption": "光るスタジアムと集まる人たち",
+    "caption_en": "Crowds outside the glowing stadium"
+   },
+   {
+    "src": "photos/match-20221129-wales-england-2.jpg",
+    "caption": "試合前のスタンド",
+    "caption_en": "The stands before the match"
+   },
+   {
+    "src": "photos/match-20221129-wales-england-3.jpg",
+    "caption": "試合中のピッチ",
+    "caption_en": "The match under way"
+   }
+  ]
+ },
+ {
+  "id": "20221128-cameroon-serbia",
+  "date": "2022-11-28",
+  "competition": "FIFAワールドカップ カタール2022 グループG",
+  "competition_en": "FIFA World Cup Qatar 2022, Group G",
+  "home": "カメルーン",
+  "home_en": "Cameroon",
+  "away": "セルビア",
+  "away_en": "Serbia",
+  "score": "3 - 3",
+  "stadium": "アル・ジャヌーブ・スタジアム",
+  "stadium_en": "Al Janoub Stadium",
+  "country": "カタール",
+  "country_en": "Qatar",
+  "lat": 25.1596,
+  "lng": 51.5742,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20221128-cameroon-serbia-1.jpg",
+    "caption": "試合前のスタジアム",
+    "caption_en": "The stadium before the match"
+   },
+   {
+    "src": "photos/match-20221128-cameroon-serbia-2.jpg",
+    "caption": "カメルーンとセルビアの国旗",
+    "caption_en": "The flags of Cameroon and Serbia"
+   }
+  ]
+ },
+ {
+  "id": "20221127-japan-costarica",
+  "date": "2022-11-27",
+  "competition": "FIFAワールドカップ カタール2022 グループE",
+  "competition_en": "FIFA World Cup Qatar 2022, Group E",
+  "home": "日本",
+  "home_en": "Japan",
+  "away": "コスタリカ",
+  "away_en": "Costa Rica",
+  "score": "0 - 1",
+  "stadium": "アフメド・ビン・アリ・スタジアム",
+  "stadium_en": "Ahmad bin Ali Stadium",
+  "country": "カタール",
+  "country_en": "Qatar",
+  "lat": 25.3296,
+  "lng": 51.3422,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20221127-japan-costarica-1.jpg",
+    "caption": "スタジアムへ向かう日本のサポーター",
+    "caption_en": "Japan fans walking to the stadium"
+   },
+   {
+    "src": "photos/match-20221127-japan-costarica-2.jpg",
+    "caption": "試合前のピッチ",
+    "caption_en": "The pitch before the match"
+   },
+   {
+    "src": "photos/match-20221127-japan-costarica-3.jpg",
+    "caption": "前の席にはカタールの頭巾の人たち",
+    "caption_en": "Fans in Gulf headscarves in the front rows"
+   },
+   {
+    "src": "photos/match-20221127-japan-costarica-4.jpg",
+    "caption": "コーナー前のピッチ",
+    "caption_en": "By the corner flag"
+   }
+  ]
+ },
+ {
+  "id": "20221127-croatia-canada",
+  "date": "2022-11-27",
+  "competition": "FIFAワールドカップ カタール2022 グループF",
+  "competition_en": "FIFA World Cup Qatar 2022, Group F",
+  "home": "クロアチア",
+  "home_en": "Croatia",
+  "away": "カナダ",
+  "away_en": "Canada",
+  "score": "4 - 1",
+  "stadium": "ハリーファ国際スタジアム",
+  "stadium_en": "Khalifa International Stadium",
+  "country": "カタール",
+  "country_en": "Qatar",
+  "lat": 25.2637,
+  "lng": 51.4481,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20221127-croatia-canada-1.jpg",
+    "caption": "カナダとクロアチアの国旗",
+    "caption_en": "The flags of Canada and Croatia"
+   },
+   {
+    "src": "photos/match-20221127-croatia-canada-2.jpg",
+    "caption": "散水されるピッチ",
+    "caption_en": "Sprinklers on the pitch"
+   }
+  ]
+ },
+ {
+  "id": "20191010-mongolia",
+  "date": "2019-10-10",
+  "competition": "FIFAワールドカップ カタール2022 アジア2次予選",
+  "competition_en": "World Cup 2022 Asian qualifying, 2nd round",
+  "home": "日本",
+  "home_en": "Japan",
+  "away": "モンゴル",
+  "away_en": "Mongolia",
+  "score": "6 - 0",
+  "stadium": "埼玉スタジアム2002",
+  "stadium_en": "Saitama Stadium 2002",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.9031,
+  "lng": 139.7175,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20191010-mongolia-1.jpg",
+    "caption": "夕方の埼玉スタジアム",
+    "caption_en": "Saitama Stadium in the evening"
+   },
+   {
+    "src": "photos/match-20191010-mongolia-2.jpg",
+    "caption": "試合前のウォーミングアップ",
+    "caption_en": "Warming up before the match"
+   }
+  ]
+ },
+ {
+  "id": "20190727-mancity",
+  "date": "2019-07-27",
+  "competition": "EUROJAPAN CUP 2019",
+  "competition_en": "EUROJAPAN CUP 2019",
+  "home": "横浜F・マリノス",
+  "home_en": "Yokohama F·Marinos",
+  "away": "マンチェスター・シティ",
+  "away_en": "Manchester City",
+  "score": "1 - 3",
+  "stadium": "日産スタジアム",
+  "stadium_en": "Nissan Stadium",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.51,
+  "lng": 139.6063,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/match-20190727-mancity-1.jpg",
+    "caption": "夕方の日産スタジアム",
+    "caption_en": "Nissan Stadium in the evening"
+   },
+   {
+    "src": "photos/match-20190727-mancity-2.jpg",
+    "caption": "照明に照らされたピッチ",
+    "caption_en": "The pitch under the floodlights"
+   },
+   {
+    "src": "photos/match-20190727-mancity-3.jpg",
+    "caption": "試合後のマンチェスター・シティの選手たち",
+    "caption_en": "Manchester City players after the match"
+   }
+  ]
  }
 ]

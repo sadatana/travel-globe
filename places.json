@@ -2120,45 +2120,6 @@
   ]
  },
  {
-  "id": "kuala-lumpur-2022-11",
-  "name": "クアラルンプール",
-  "name_en": "Kuala Lumpur",
-  "country": "マレーシア",
-  "country_en": "Malaysia",
-  "lat": 2.748,
-  "lng": 101.7135,
-  "date": "2022-11",
-  "text": "",
-  "text_en": "",
-  "photos": [
-   {
-    "src": "photos/kuala-lumpur-2022-11-1.jpg",
-    "caption": "空港のガラスの向こうの緑",
-    "caption_en": "Greenery behind the airport glass"
-   },
-   {
-    "src": "photos/kuala-lumpur-2022-11-2.jpg",
-    "caption": "空港の長い通路",
-    "caption_en": "A long airport walkway"
-   },
-   {
-    "src": "photos/kuala-lumpur-2022-11-3.jpg",
-    "caption": "滑走路を背にしたクリスマスツリー",
-    "caption_en": "A Christmas tree by the runway"
-   },
-   {
-    "src": "photos/kuala-lumpur-2022-11-4.jpg",
-    "caption": "サテーとカレーの軽食",
-    "caption_en": "Satay and curry"
-   },
-   {
-    "src": "photos/kuala-lumpur-2022-11-5.jpg",
-    "caption": "空港のラウンジ",
-    "caption_en": "An airport lounge"
-   }
-  ]
- },
- {
   "id": "brisbane-2022-02",
   "name": "ブリスベン",
   "name_en": "Brisbane",
@@ -2179,25 +2140,6 @@
     "src": "photos/brisbane-2022-02-2.jpg",
     "caption": "ヤシの木の影",
     "caption_en": "The shadow of a palm tree"
-   }
-  ]
- },
- {
-  "id": "singapore-2022-02",
-  "name": "シンガポール",
-  "name_en": "Singapore",
-  "country": "シンガポール",
-  "country_en": "Singapore",
-  "lat": 1.3562,
-  "lng": 103.9861,
-  "date": "2022-02",
-  "text": "",
-  "text_en": "",
-  "photos": [
-   {
-    "src": "photos/singapore-2022-02-1.jpg",
-    "caption": "空港で見た光る壁のお店",
-    "caption_en": "A shop with a glowing wall at the airport"
    }
   ]
  },

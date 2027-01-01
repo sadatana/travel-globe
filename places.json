@@ -64,6 +64,175 @@
   ]
  },
  {
+  "id": "disneysea-2026-08",
+  "name": "東京ディズニーシー",
+  "name_en": "Tokyo DisneySea",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.6267,
+  "lng": 139.8851,
+  "date": "2026-08",
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/disneysea-2026-08-1.jpg",
+    "caption": "アナとエルサのフローズンキングダムのお城",
+    "caption_en": "The castle in Frozen Kingdom"
+   },
+   {
+    "src": "photos/disneysea-2026-08-2.jpg",
+    "caption": "ラプンツェルの塔",
+    "caption_en": "Rapunzel’s tower"
+   },
+   {
+    "src": "photos/disneysea-2026-08-3.jpg",
+    "caption": "ラプンツェルのランタンの灯り",
+    "caption_en": "Rapunzel’s floating lanterns"
+   },
+   {
+    "src": "photos/disneysea-2026-08-4.jpg",
+    "caption": "夕方のメディテレーニアンハーバー",
+    "caption_en": "The harbour in the evening"
+   },
+   {
+    "src": "photos/disneysea-2026-08-5.jpg",
+    "caption": "夜のトイ・ストーリー・マニア!",
+    "caption_en": "Toy Story Mania! at night"
+   },
+   {
+    "src": "photos/disneysea-2026-08-6.jpg",
+    "caption": "2人のスコア",
+    "caption_en": "Our two scores"
+   },
+   {
+    "src": "photos/disneysea-2026-08-7.jpg",
+    "caption": "今日のベストスコア",
+    "caption_en": "Today’s best score"
+   }
+  ]
+ },
+ {
+  "id": "kanazawa-2026-05",
+  "name": "石川・金沢",
+  "name_en": "Kanazawa, Ishikawa",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 36.5613,
+  "lng": 136.6562,
+  "date": "2026-05",
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/kanazawa-2026-05-1.jpg",
+    "caption": "金沢駅の鼓門",
+    "caption_en": "The Tsuzumi Gate at Kanazawa Station"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-2.jpg",
+    "caption": "新緑の玉泉院丸庭園",
+    "caption_en": "Gyokusen’inmaru Garden in fresh green"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-3.jpg",
+    "caption": "金沢城の窓から見下ろした門",
+    "caption_en": "Looking down on a gate from Kanazawa Castle"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-4.jpg",
+    "caption": "尾山神社の神門",
+    "caption_en": "The Shinmon gate of Oyama Shrine"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-5.jpg",
+    "caption": "尾山神社の拝殿",
+    "caption_en": "The main hall of Oyama Shrine"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-6.jpg",
+    "caption": "前田利家公の像",
+    "caption_en": "Statue of Maeda Toshiie"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-7.jpg",
+    "caption": "木々が映る池",
+    "caption_en": "Trees reflected in the pond"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-8.jpg",
+    "caption": "苔むした神社の境内",
+    "caption_en": "A moss-covered shrine ground"
+   },
+   {
+    "src": "photos/kanazawa-2026-05-9.jpg",
+    "caption": "苔の上の石碑",
+    "caption_en": "A stone monument on the moss"
+   }
+  ]
+ },
+ {
+  "id": "pokepark-2026-03",
+  "name": "ポケパーク カントー",
+  "name_en": "PokéPark KANTO",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 35.625,
+  "lng": 139.518,
+  "date": "2026-03",
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/pokepark-2026-03-1.jpg",
+    "caption": "夕方の入口のモニュメント",
+    "caption_en": "The entrance monument at dusk"
+   },
+   {
+    "src": "photos/pokepark-2026-03-2.jpg",
+    "caption": "カヤツリタウンの看板",
+    "caption_en": "The Sedge Town sign"
+   },
+   {
+    "src": "photos/pokepark-2026-03-3.jpg",
+    "caption": "青い屋根のお店に行列",
+    "caption_en": "A queue at the blue-roofed shop"
+   },
+   {
+    "src": "photos/pokepark-2026-03-4.jpg",
+    "caption": "カビゴンに会えた",
+    "caption_en": "Meeting Snorlax"
+   },
+   {
+    "src": "photos/pokepark-2026-03-5.jpg",
+    "caption": "ケーキの前のヤドン",
+    "caption_en": "Slowpoke by the giant cake"
+   },
+   {
+    "src": "photos/pokepark-2026-03-6.jpg",
+    "caption": "銀色に光る巨大なハガネール",
+    "caption_en": "A huge shining Steelix"
+   },
+   {
+    "src": "photos/pokepark-2026-03-7.jpg",
+    "caption": "大迫力のギャラドス",
+    "caption_en": "A dramatic Gyarados"
+   },
+   {
+    "src": "photos/pokepark-2026-03-8.jpg",
+    "caption": "植え込みのリザード",
+    "caption_en": "Charmeleon in the flowerbed"
+   },
+   {
+    "src": "photos/pokepark-2026-03-9.jpg",
+    "caption": "土から顔を出すイシツブテ",
+    "caption_en": "Geodude peeking out of the ground"
+   },
+   {
+    "src": "photos/pokepark-2026-03-10.jpg",
+    "caption": "森の中にピカチュウがたくさん",
+    "caption_en": "Lots of Pikachu in the woods"
+   }
+  ]
+ },
+ {
   "id": "kyoto-2025-12",
   "name": "京都",
   "name_en": "Kyoto",
@@ -170,178 +339,9 @@
   ]
  },
  {
-  "id": "pokepark-2026-03",
-  "name": "ポケパーク カントー",
-  "name_en": "PokéPark KANTO",
-  "country": "日本",
-  "country_en": "Japan",
-  "lat": 35.625,
-  "lng": 139.518,
-  "date": "2026-03",
-  "text": "",
-  "photos": [
-   {
-    "src": "photos/pokepark-2026-03-1.jpg",
-    "caption": "夕方の入口のモニュメント",
-    "caption_en": "The entrance monument at dusk"
-   },
-   {
-    "src": "photos/pokepark-2026-03-2.jpg",
-    "caption": "カヤツリタウンの看板",
-    "caption_en": "The Sedge Town sign"
-   },
-   {
-    "src": "photos/pokepark-2026-03-3.jpg",
-    "caption": "青い屋根のお店に行列",
-    "caption_en": "A queue at the blue-roofed shop"
-   },
-   {
-    "src": "photos/pokepark-2026-03-4.jpg",
-    "caption": "カビゴンに会えた",
-    "caption_en": "Meeting Snorlax"
-   },
-   {
-    "src": "photos/pokepark-2026-03-5.jpg",
-    "caption": "ケーキの前のヤドン",
-    "caption_en": "Slowpoke by the giant cake"
-   },
-   {
-    "src": "photos/pokepark-2026-03-6.jpg",
-    "caption": "銀色に光る巨大なハガネール",
-    "caption_en": "A huge shining Steelix"
-   },
-   {
-    "src": "photos/pokepark-2026-03-7.jpg",
-    "caption": "大迫力のギャラドス",
-    "caption_en": "A dramatic Gyarados"
-   },
-   {
-    "src": "photos/pokepark-2026-03-8.jpg",
-    "caption": "植え込みのリザード",
-    "caption_en": "Charmeleon in the flowerbed"
-   },
-   {
-    "src": "photos/pokepark-2026-03-9.jpg",
-    "caption": "土から顔を出すイシツブテ",
-    "caption_en": "Geodude peeking out of the ground"
-   },
-   {
-    "src": "photos/pokepark-2026-03-10.jpg",
-    "caption": "森の中にピカチュウがたくさん",
-    "caption_en": "Lots of Pikachu in the woods"
-   }
-  ]
- },
- {
-  "id": "kanazawa-2026-05",
-  "name": "石川・金沢",
-  "name_en": "Kanazawa, Ishikawa",
-  "country": "日本",
-  "country_en": "Japan",
-  "lat": 36.5613,
-  "lng": 136.6562,
-  "date": "2026-05",
-  "text": "",
-  "photos": [
-   {
-    "src": "photos/kanazawa-2026-05-1.jpg",
-    "caption": "金沢駅の鼓門",
-    "caption_en": "The Tsuzumi Gate at Kanazawa Station"
-   },
-   {
-    "src": "photos/kanazawa-2026-05-2.jpg",
-    "caption": "新緑の玉泉院丸庭園",
-    "caption_en": "Gyokusen’inmaru Garden in fresh green"
-   },
-   {
-    "src": "photos/kanazawa-2026-05-3.jpg",
-    "caption": "金沢城の窓から見下ろした門",
-    "caption_en": "Looking down on a gate from Kanazawa Castle"
-   },
-   {
-    "src": "photos/kanazawa-2026-05-4.jpg",
-    "caption": "尾山神社の神門",
-    "caption_en": "The Shinmon gate of Oyama Shrine"
-   },
-   {
-    "src": "photos/kanazawa-2026-05-5.jpg",
-    "caption": "尾山神社の拝殿",
-    "caption_en": "The main hall of Oyama Shrine"
-   },
-   {
-    "src": "photos/kanazawa-2026-05-6.jpg",
-    "caption": "前田利家公の像",
-    "caption_en": "Statue of Maeda Toshiie"
-   },
-   {
-    "src": "photos/kanazawa-2026-05-7.jpg",
-    "caption": "木々が映る池",
-    "caption_en": "Trees reflected in the pond"
-   },
-   {
-    "src": "photos/kanazawa-2026-05-8.jpg",
-    "caption": "苔むした神社の境内",
-    "caption_en": "A moss-covered shrine ground"
-   },
-   {
-    "src": "photos/kanazawa-2026-05-9.jpg",
-    "caption": "苔の上の石碑",
-    "caption_en": "A stone monument on the moss"
-   }
-  ]
- },
- {
-  "id": "disneysea-2026-08",
-  "name": "東京ディズニーシー",
-  "name_en": "Tokyo DisneySea",
-  "country": "日本",
-  "country_en": "Japan",
-  "lat": 35.6267,
-  "lng": 139.8851,
-  "date": "2026-08",
-  "text": "",
-  "photos": [
-   {
-    "src": "photos/disneysea-2026-08-1.jpg",
-    "caption": "アナとエルサのフローズンキングダムのお城",
-    "caption_en": "The castle in Frozen Kingdom"
-   },
-   {
-    "src": "photos/disneysea-2026-08-2.jpg",
-    "caption": "ラプンツェルの塔",
-    "caption_en": "Rapunzel’s tower"
-   },
-   {
-    "src": "photos/disneysea-2026-08-3.jpg",
-    "caption": "ラプンツェルのランタンの灯り",
-    "caption_en": "Rapunzel’s floating lanterns"
-   },
-   {
-    "src": "photos/disneysea-2026-08-4.jpg",
-    "caption": "夕方のメディテレーニアンハーバー",
-    "caption_en": "The harbour in the evening"
-   },
-   {
-    "src": "photos/disneysea-2026-08-5.jpg",
-    "caption": "夜のトイ・ストーリー・マニア!",
-    "caption_en": "Toy Story Mania! at night"
-   },
-   {
-    "src": "photos/disneysea-2026-08-6.jpg",
-    "caption": "2人のスコア",
-    "caption_en": "Our two scores"
-   },
-   {
-    "src": "photos/disneysea-2026-08-7.jpg",
-    "caption": "今日のベストスコア",
-    "caption_en": "Today’s best score"
-   }
-  ]
- },
- {
-  "id": "japan-2025-10",
-  "name": "大阪・関西万博EXPO",
-  "name_en": "",
+  "id": "expo-2025-10",
+  "name": "大阪・関西万博",
+  "name_en": "Expo 2025 Osaka, Kansai",
   "country": "日本",
   "country_en": "Japan",
   "lat": 34.6484,
@@ -351,95 +351,81 @@
   "text_en": "",
   "photos": [
    {
-    "src": "photos/japan-2025-10-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/expo-2025-10-1.jpg",
+    "caption": "夜の大屋根リング",
+    "caption_en": "The Grand Ring at night"
    },
    {
-    "src": "photos/japan-2025-10-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/expo-2025-10-2.jpg",
+    "caption": "上から見た会場",
+    "caption_en": "The Expo site from above"
    },
    {
-    "src": "photos/japan-2025-10-3.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/expo-2025-10-3.jpg",
+    "caption": "夜空にドローンで描かれた「We are One.」",
+    "caption_en": "“We are One.” drawn by drones in the night sky"
    },
    {
-    "src": "photos/japan-2025-10-4.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/expo-2025-10-4.jpg",
+    "caption": "夜空にはためく各国の旗",
+    "caption_en": "Flags of the world against the night sky"
    },
    {
-    "src": "photos/japan-2025-10-5.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/expo-2025-10-5.jpg",
+    "caption": "青い光の中の水中建設機械",
+    "caption_en": "An underwater construction machine in blue light"
    },
    {
-    "src": "photos/japan-2025-10-6.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/expo-2025-10-6.jpg",
+    "caption": "未来の農業機械",
+    "caption_en": "A farm machine of the future"
    },
    {
-    "src": "photos/japan-2025-10-7.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/expo-2025-10-7.jpg",
+    "caption": "壁いっぱいに広がる光の映像",
+    "caption_en": "Light flowing across the walls"
    },
    {
-    "src": "photos/japan-2025-10-8.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/expo-2025-10-8.jpg",
+    "caption": "「大吉」の箱に入ったお弁当",
+    "caption_en": "Lunch in “great luck” boxes"
    },
    {
-    "src": "photos/japan-2025-10-9.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/expo-2025-10-9.jpg",
+    "caption": "大屋根リングの向こうの太陽",
+    "caption_en": "The sun behind the Grand Ring"
    },
    {
-    "src": "photos/japan-2025-10-10.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/expo-2025-10-10.jpg",
+    "caption": "会場の花火",
+    "caption_en": "Fireworks over the site"
+   },
+   {
+    "src": "photos/expo-2025-10-11.jpg",
+    "caption": "9月、西ゲートから入場",
+    "caption_en": "Entering by the West Gate in September"
+   },
+   {
+    "src": "photos/expo-2025-10-12.jpg",
+    "caption": "天球を背負うアトラス像",
+    "caption_en": "Atlas carrying the heavens"
+   },
+   {
+    "src": "photos/expo-2025-10-13.jpg",
+    "caption": "王冠を持ったキャラクターの像",
+    "caption_en": "A character statue holding a crown"
+   },
+   {
+    "src": "photos/expo-2025-10-14.jpg",
+    "caption": "9月の夜の花火",
+    "caption_en": "Fireworks on a September night"
    }
   ]
  },
  {
-  "id": "japan-2025-09",
-  "name": "大阪・関西万博EXPO",
-  "name_en": "",
-  "country": "日本",
-  "country_en": "Japan",
-  "lat": 34.6513,
-  "lng": 135.3769,
-  "date": "2025-09",
-  "text": "",
-  "text_en": "",
-  "photos": [
-   {
-    "src": "photos/japan-2025-09-1.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/japan-2025-09-2.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/japan-2025-09-3.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/japan-2025-09-4.jpg",
-    "caption": "",
-    "caption_en": ""
-   }
-  ]
- },
- {
-  "id": "japan-2025-02",
-  "name": "箱根",
-  "name_en": "",
+  "id": "hakone-2025-02",
+  "name": "箱根・小田原",
+  "name_en": "Hakone / Odawara",
   "country": "日本",
   "country_en": "Japan",
   "lat": 35.2465,
@@ -449,86 +435,86 @@
   "text_en": "",
   "photos": [
    {
-    "src": "photos/japan-2025-02-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/hakone-2025-02-1.jpg",
+    "caption": "ロープウェイから見た富士山",
+    "caption_en": "Mt. Fuji from the ropeway"
    },
    {
-    "src": "photos/japan-2025-02-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/hakone-2025-02-2.jpg",
+    "caption": "湯けむりが上がる大涌谷",
+    "caption_en": "Steam rising over Owakudani"
    },
    {
-    "src": "photos/japan-2025-02-3.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/hakone-2025-02-3.jpg",
+    "caption": "きらきら光る芦ノ湖",
+    "caption_en": "Lake Ashi sparkling in the sun"
    },
    {
-    "src": "photos/japan-2025-02-4.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/hakone-2025-02-4.jpg",
+    "caption": "山の向こうに見える海",
+    "caption_en": "The sea beyond the mountains"
    },
    {
-    "src": "photos/japan-2025-02-5.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/hakone-2025-02-5.jpg",
+    "caption": "彫刻の森美術館",
+    "caption_en": "The Hakone Open-Air Museum"
    },
    {
-    "src": "photos/japan-2025-02-6.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/hakone-2025-02-6.jpg",
+    "caption": "水に浮かぶ大きな顔の彫刻",
+    "caption_en": "A giant face resting on the water"
    },
    {
-    "src": "photos/japan-2025-02-7.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/hakone-2025-02-7.jpg",
+    "caption": "庭の迷路のような作品",
+    "caption_en": "A maze-like work in the garden"
    },
    {
-    "src": "photos/japan-2025-02-8.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/hakone-2025-02-8.jpg",
+    "caption": "ピカソ館",
+    "caption_en": "The Picasso Pavilion"
    },
    {
-    "src": "photos/japan-2025-02-9.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/hakone-2025-02-9.jpg",
+    "caption": "木立の前に立つカラフルな彫刻",
+    "caption_en": "A colourful sculpture by the trees"
    },
    {
-    "src": "photos/japan-2025-02-10.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/hakone-2025-02-10.jpg",
+    "caption": "エヴァンゲリオン初号機の像",
+    "caption_en": "A statue of Evangelion Unit-01"
    },
    {
-    "src": "photos/japan-2025-02-11.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/hakone-2025-02-11.jpg",
+    "caption": "川沿いの温泉街",
+    "caption_en": "The hot-spring town along the river"
    },
    {
-    "src": "photos/japan-2025-02-12.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/hakone-2025-02-12.jpg",
+    "caption": "三日月の器に盛られた前菜",
+    "caption_en": "Appetisers on a crescent-moon plate"
    },
    {
-    "src": "photos/japan-2025-02-13.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/hakone-2025-02-13.jpg",
+    "caption": "咲きはじめた梅",
+    "caption_en": "Plum blossoms"
    },
    {
-    "src": "photos/japan-2025-02-14.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/hakone-2025-02-14.jpg",
+    "caption": "小田原城",
+    "caption_en": "Odawara Castle"
    },
    {
-    "src": "photos/japan-2025-02-15.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/hakone-2025-02-15.jpg",
+    "caption": "小田原の街と相模湾",
+    "caption_en": "Odawara and Sagami Bay"
    }
   ]
  },
  {
-  "id": "japan-2025-01",
+  "id": "usj-2025-01",
   "name": "ユニバーサル・スタジオ・ジャパン",
-  "name_en": "",
+  "name_en": "Universal Studios Japan",
   "country": "日本",
   "country_en": "Japan",
   "lat": 34.6679,
@@ -538,83 +524,39 @@
   "text_en": "",
   "photos": [
    {
-    "src": "photos/japan-2025-01-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/usj-2025-01-1.jpg",
+    "caption": "夜のユニバーサル・グローブ",
+    "caption_en": "The Universal Globe at night"
    },
    {
-    "src": "photos/japan-2025-01-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/usj-2025-01-2.jpg",
+    "caption": "パークの入り口",
+    "caption_en": "The park entrance"
    },
    {
-    "src": "photos/japan-2025-01-3.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/usj-2025-01-3.jpg",
+    "caption": "青空の下のゲート",
+    "caption_en": "The gate under a blue sky"
    },
    {
-    "src": "photos/japan-2025-01-4.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/usj-2025-01-4.jpg",
+    "caption": "スーパー・ニンテンドー・ワールド",
+    "caption_en": "Super Nintendo World"
    },
    {
-    "src": "photos/japan-2025-01-5.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/usj-2025-01-5.jpg",
+    "caption": "クッパの像",
+    "caption_en": "The Bowser statue"
    },
    {
-    "src": "photos/japan-2025-01-6.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/usj-2025-01-6.jpg",
+    "caption": "夜の街角と黄色いタクシー",
+    "caption_en": "A yellow taxi on a night street"
    },
    {
-    "src": "photos/japan-2025-01-7.jpg",
-    "caption": "",
-    "caption_en": ""
-   }
-  ]
- },
- {
-  "id": "japan-2025-01-2",
-  "name": "京都",
-  "name_en": "",
-  "country": "日本",
-  "country_en": "Japan",
-  "lat": 34.9691,
-  "lng": 135.7815,
-  "date": "2025-01",
-  "text": "",
-  "text_en": "",
-  "photos": [
-   {
-    "src": "photos/japan-2025-01-2-1.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/japan-2025-01-2-2.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/japan-2025-01-2-3.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/japan-2025-01-2-4.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/japan-2025-01-2-5.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/japan-2025-01-2-6.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/usj-2025-01-7.jpg",
+    "caption": "水辺に映る夜景",
+    "caption_en": "Night lights on the water"
    }
   ]
  },
@@ -1571,150 +1513,46 @@
   ]
  },
  {
-  "id": "australia-2024-11-2",
-  "name": "メルボルン",
-  "name_en": "",
-  "country": "オーストラリア",
-  "country_en": "Australia",
-  "lat": -37.8163,
-  "lng": 144.9691,
-  "date": "2024-11",
+  "id": "kyoto-2024-12",
+  "name": "京都・伏見稲荷",
+  "name_en": "Fushimi Inari, Kyoto",
+  "country": "日本",
+  "country_en": "Japan",
+  "lat": 34.9691,
+  "lng": 135.7815,
+  "date": "2024-12",
   "text": "",
   "text_en": "",
   "photos": [
    {
-    "src": "photos/australia-2024-11-2-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/kyoto-2024-12-1.jpg",
+    "caption": "石段に続く千本鳥居",
+    "caption_en": "Torii gates climbing the stone steps"
    },
    {
-    "src": "photos/australia-2024-11-2-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/kyoto-2024-12-2.jpg",
+    "caption": "稲荷山から見た京都の街",
+    "caption_en": "Kyoto from Mt. Inari"
    },
    {
-    "src": "photos/australia-2024-11-2-3.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/kyoto-2024-12-3.jpg",
+    "caption": "岩のあいだの小さな社",
+    "caption_en": "Small shrines among the rocks"
    },
    {
-    "src": "photos/australia-2024-11-2-4.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/kyoto-2024-12-4.jpg",
+    "caption": "稲荷山で会った三毛猫",
+    "caption_en": "A calico cat on Mt. Inari"
    },
    {
-    "src": "photos/australia-2024-11-2-5.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/kyoto-2024-12-5.jpg",
+    "caption": "京都タワー",
+    "caption_en": "Kyoto Tower"
    },
    {
-    "src": "photos/australia-2024-11-2-6.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/australia-2024-11-2-7.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/australia-2024-11-2-8.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/australia-2024-11-2-9.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/australia-2024-11-2-10.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/australia-2024-11-2-11.jpg",
-    "caption": "",
-    "caption_en": ""
-   }
-  ]
- },
- {
-  "id": "australia-2024-11",
-  "name": "ディズニークルーズ・ワンダー メルボルン→オークランド",
-  "name_en": "",
-  "country": "オーストラリア",
-  "country_en": "Australia",
-  "lat": -37.8442,
-  "lng": 144.9306,
-  "date": "2024-11",
-  "text": "",
-  "text_en": "",
-  "photos": [
-   {
-    "src": "photos/australia-2024-11-1.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/australia-2024-11-2.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/australia-2024-11-3.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/australia-2024-11-4.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/australia-2024-11-5.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/australia-2024-11-6.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/australia-2024-11-7.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/australia-2024-11-8.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/australia-2024-11-9.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/australia-2024-11-10.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/australia-2024-11-11.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/australia-2024-11-12.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/australia-2024-11-13.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/kyoto-2024-12-6.jpg",
+    "caption": "味玉がふたつのったラーメン",
+    "caption_en": "Ramen with two seasoned egg halves"
    }
   ]
  },
@@ -1808,91 +1646,140 @@
   ]
  },
  {
-  "id": "australia-2023-11",
-  "name": "パース",
-  "name_en": "",
+  "id": "melbourne-2024-11",
+  "name": "メルボルン",
+  "name_en": "Melbourne",
   "country": "オーストラリア",
   "country_en": "Australia",
-  "lat": -31.9584,
-  "lng": 115.8584,
-  "date": "2023-11",
+  "lat": -37.8163,
+  "lng": 144.9691,
+  "date": "2024-11",
   "text": "",
   "text_en": "",
   "photos": [
    {
-    "src": "photos/australia-2023-11-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/melbourne-2024-11-1.jpg",
+    "caption": "雨のフリンダース・ストリート駅",
+    "caption_en": "Flinders Street Station in the rain"
    },
    {
-    "src": "photos/australia-2023-11-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/melbourne-2024-11-2.jpg",
+    "caption": "ビクトリア州立図書館",
+    "caption_en": "State Library Victoria"
    },
    {
-    "src": "photos/australia-2023-11-3.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/melbourne-2024-11-3.jpg",
+    "caption": "ストリートアートの路地",
+    "caption_en": "A lane of street art"
    },
    {
-    "src": "photos/australia-2023-11-4.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/melbourne-2024-11-4.jpg",
+    "caption": "壁いっぱいの絵とハート",
+    "caption_en": "Faces and hearts across the walls"
    },
    {
-    "src": "photos/australia-2023-11-5.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/melbourne-2024-11-5.jpg",
+    "caption": "雨にぬれた石畳と壁画",
+    "caption_en": "Murals over wet cobblestones"
+   }
+  ]
+ },
+ {
+  "id": "disney-wonder-2024-11",
+  "name": "ディズニークルーズ・ワンダー メルボルン→オークランド",
+  "name_en": "Disney Wonder cruise, Melbourne to Auckland",
+  "country": "オーストラリア",
+  "country_en": "Australia",
+  "lat": -37.8442,
+  "lng": 144.9306,
+  "date": "2024-11",
+  "text": "",
+  "text_en": "",
+  "photos": [
+   {
+    "src": "photos/disney-wonder-2024-11-1.jpg",
+    "caption": "港に泊まるディズニー・ワンダー号",
+    "caption_en": "The Disney Wonder in port"
    },
    {
-    "src": "photos/australia-2023-11-6.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/disney-wonder-2024-11-2.jpg",
+    "caption": "出航前のデッキパーティー",
+    "caption_en": "The sail-away party on deck"
    },
    {
-    "src": "photos/australia-2023-11-7.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/disney-wonder-2024-11-3.jpg",
+    "caption": "船から見たメルボルンの街",
+    "caption_en": "Melbourne from the ship"
    },
    {
-    "src": "photos/australia-2023-11-8.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/disney-wonder-2024-11-4.jpg",
+    "caption": "乗船前に見上げた船",
+    "caption_en": "Looking up at the ship before boarding"
    },
    {
-    "src": "photos/australia-2023-11-9.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/disney-wonder-2024-11-5.jpg",
+    "caption": "船体の「Disney Wonder」の文字",
+    "caption_en": "The ship’s name on the hull"
    },
    {
-    "src": "photos/australia-2023-11-10.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/disney-wonder-2024-11-6.jpg",
+    "caption": "デッキから港をながめる",
+    "caption_en": "Looking out over the harbour from the deck"
    },
    {
-    "src": "photos/australia-2023-11-11.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/disney-wonder-2024-11-7.jpg",
+    "caption": "クリスマス飾りのロビー",
+    "caption_en": "The atrium dressed for Christmas"
    },
    {
-    "src": "photos/australia-2023-11-12.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/disney-wonder-2024-11-8.jpg",
+    "caption": "ウォルト・ディズニー・シアター",
+    "caption_en": "The Walt Disney Theatre"
    },
    {
-    "src": "photos/australia-2023-11-13.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/disney-wonder-2024-11-9.jpg",
+    "caption": "デッキに集まったマーベルのヒーローたち",
+    "caption_en": "Marvel heroes on the deck stage"
    },
    {
-    "src": "photos/australia-2023-11-14.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/disney-wonder-2024-11-10.jpg",
+    "caption": "海が見えるジム",
+    "caption_en": "The gym with a view of the sea"
    },
    {
-    "src": "photos/australia-2023-11-15.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/disney-wonder-2024-11-11.jpg",
+    "caption": "フック船長とスミー",
+    "caption_en": "Captain Hook and Mr. Smee"
+   },
+   {
+    "src": "photos/disney-wonder-2024-11-12.jpg",
+    "caption": "壁にかかる絵コンテ",
+    "caption_en": "Storyboards on the wall"
+   },
+   {
+    "src": "photos/disney-wonder-2024-11-13.jpg",
+    "caption": "ミッキーのラテ",
+    "caption_en": "A Mickey latte"
+   },
+   {
+    "src": "photos/disney-wonder-2024-11-14.jpg",
+    "caption": "船のディナーのステーキ",
+    "caption_en": "Steak for dinner on board"
+   },
+   {
+    "src": "photos/disney-wonder-2024-11-15.jpg",
+    "caption": "客室のテレビに映る明日の天気",
+    "caption_en": "Tomorrow’s weather on the cabin TV"
+   },
+   {
+    "src": "photos/disney-wonder-2024-11-16.jpg",
+    "caption": "「WELCOME TO MELBOURNE」の桟橋",
+    "caption_en": "The “Welcome to Melbourne” pier"
+   },
+   {
+    "src": "photos/disney-wonder-2024-11-17.jpg",
+    "caption": "くもり空の海とデッキ",
+    "caption_en": "The deck and a cloudy sea"
    }
   ]
  },
@@ -1956,9 +1843,98 @@
   ]
  },
  {
-  "id": "australia-2023-06",
+  "id": "perth-2023-11",
+  "name": "パース/ロットネスト島",
+  "name_en": "Perth / Rottnest Island",
+  "country": "オーストラリア",
+  "country_en": "Australia",
+  "lat": -31.9584,
+  "lng": 115.8584,
+  "date": "2023-11",
+  "text": "",
+  "text_en": "",
+  "photos": [
+   {
+    "src": "photos/perth-2023-11-1.jpg",
+    "caption": "正面を向いたクオッカ",
+    "caption_en": "A quokka looking straight at the camera"
+   },
+   {
+    "src": "photos/perth-2023-11-2.jpg",
+    "caption": "寄りそうクオッカの親子",
+    "caption_en": "A quokka and its young side by side"
+   },
+   {
+    "src": "photos/perth-2023-11-3.jpg",
+    "caption": "ロットネスト島の透きとおる海",
+    "caption_en": "Clear water at Rottnest Island"
+   },
+   {
+    "src": "photos/perth-2023-11-4.jpg",
+    "caption": "エメラルド色の海",
+    "caption_en": "Emerald water"
+   },
+   {
+    "src": "photos/perth-2023-11-5.jpg",
+    "caption": "入り江に浮かぶボート",
+    "caption_en": "Boats in a rocky bay"
+   },
+   {
+    "src": "photos/perth-2023-11-6.jpg",
+    "caption": "島の海岸線",
+    "caption_en": "The island’s coastline"
+   },
+   {
+    "src": "photos/perth-2023-11-7.jpg",
+    "caption": "落ち葉の中のクオッカ",
+    "caption_en": "A quokka among fallen leaves"
+   },
+   {
+    "src": "photos/perth-2023-11-8.jpg",
+    "caption": "エリザベス・キーとビル群",
+    "caption_en": "Elizabeth Quay and the skyline"
+   },
+   {
+    "src": "photos/perth-2023-11-9.jpg",
+    "caption": "ベルタワー",
+    "caption_en": "The Bell Tower"
+   },
+   {
+    "src": "photos/perth-2023-11-10.jpg",
+    "caption": "クリスマス飾りのロンドン・コート",
+    "caption_en": "London Court at Christmas"
+   },
+   {
+    "src": "photos/perth-2023-11-11.jpg",
+    "caption": "キングスパークから見た街",
+    "caption_en": "The city from Kings Park"
+   },
+   {
+    "src": "photos/perth-2023-11-12.jpg",
+    "caption": "キングスパークの戦争記念碑",
+    "caption_en": "The State War Memorial in Kings Park"
+   },
+   {
+    "src": "photos/perth-2023-11-13.jpg",
+    "caption": "砕氷艦しらせ",
+    "caption_en": "The Japanese icebreaker Shirase"
+   },
+   {
+    "src": "photos/perth-2023-11-14.jpg",
+    "caption": "白い花と砂浜",
+    "caption_en": "White flowers by the beach"
+   },
+   {
+    "src": "photos/perth-2023-11-15.jpg",
+    "caption": "海に沈む夕日",
+    "caption_en": "Sunset over the sea"
+   }
+  ]
+ },
+ {
+  "id": "townsville-2023-06",
   "name": "タウンズビル",
-  "name_en": "",
+  "name_en": "Townsville",
   "country": "オーストラリア",
   "country_en": "Australia",
   "lat": -19.2576,
@@ -1968,58 +1944,19 @@
   "text_en": "",
   "photos": [
    {
-    "src": "photos/australia-2023-06-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/townsville-2023-06-1.jpg",
+    "caption": "キャッスルヒルから見た街と海",
+    "caption_en": "The city and sea from Castle Hill"
    },
    {
-    "src": "photos/australia-2023-06-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/townsville-2023-06-2.jpg",
+    "caption": "キャッスルヒルの夕暮れ",
+    "caption_en": "Dusk on Castle Hill"
    },
    {
-    "src": "photos/australia-2023-06-3.jpg",
-    "caption": "",
-    "caption_en": ""
-   }
-  ]
- },
- {
-  "id": "malaysia-2022-11",
-  "name": "クアラルンプール",
-  "name_en": "",
-  "country": "マレーシア",
-  "country_en": "Malaysia",
-  "lat": 2.748,
-  "lng": 101.7135,
-  "date": "2022-11",
-  "text": "",
-  "text_en": "",
-  "photos": [
-   {
-    "src": "photos/malaysia-2022-11-1.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/malaysia-2022-11-2.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/malaysia-2022-11-3.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/malaysia-2022-11-4.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
-    "src": "photos/malaysia-2022-11-5.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/townsville-2023-06-3.jpg",
+    "caption": "街から見上げたキャッスルヒル",
+    "caption_en": "Castle Hill from the city"
    }
   ]
  },
@@ -2183,33 +2120,72 @@
   ]
  },
  {
-  "id": "australia-2022-03",
-  "name": "ブリスベン",
-  "name_en": "",
-  "country": "オーストラリア",
-  "country_en": "Australia",
-  "lat": -27.8515,
-  "lng": 153.363,
-  "date": "2022-03",
+  "id": "kuala-lumpur-2022-11",
+  "name": "クアラルンプール",
+  "name_en": "Kuala Lumpur",
+  "country": "マレーシア",
+  "country_en": "Malaysia",
+  "lat": 2.748,
+  "lng": 101.7135,
+  "date": "2022-11",
   "text": "",
   "text_en": "",
   "photos": [
    {
-    "src": "photos/australia-2022-03-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/kuala-lumpur-2022-11-1.jpg",
+    "caption": "空港のガラスの向こうの緑",
+    "caption_en": "Greenery behind the airport glass"
    },
    {
-    "src": "photos/australia-2022-03-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/kuala-lumpur-2022-11-2.jpg",
+    "caption": "空港の長い通路",
+    "caption_en": "A long airport walkway"
+   },
+   {
+    "src": "photos/kuala-lumpur-2022-11-3.jpg",
+    "caption": "滑走路を背にしたクリスマスツリー",
+    "caption_en": "A Christmas tree by the runway"
+   },
+   {
+    "src": "photos/kuala-lumpur-2022-11-4.jpg",
+    "caption": "サテーとカレーの軽食",
+    "caption_en": "Satay and curry"
+   },
+   {
+    "src": "photos/kuala-lumpur-2022-11-5.jpg",
+    "caption": "空港のラウンジ",
+    "caption_en": "An airport lounge"
+   }
+  ]
+ },
+ {
+  "id": "brisbane-2022-02",
+  "name": "ブリスベン",
+  "name_en": "Brisbane",
+  "country": "オーストラリア",
+  "country_en": "Australia",
+  "lat": -27.8515,
+  "lng": 153.363,
+  "date": "2022-02",
+  "text": "",
+  "text_en": "",
+  "photos": [
+   {
+    "src": "photos/brisbane-2022-02-1.jpg",
+    "caption": "マリーナに泊まる大きなヨット",
+    "caption_en": "A large yacht at the marina"
+   },
+   {
+    "src": "photos/brisbane-2022-02-2.jpg",
+    "caption": "ヤシの木の影",
+    "caption_en": "The shadow of a palm tree"
    }
   ]
  },
  {
   "id": "singapore-2022-02",
   "name": "シンガポール",
-  "name_en": "",
+  "name_en": "Singapore",
   "country": "シンガポール",
   "country_en": "Singapore",
   "lat": 1.3562,
@@ -2220,15 +2196,15 @@
   "photos": [
    {
     "src": "photos/singapore-2022-02-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "空港で見た光る壁のお店",
+    "caption_en": "A shop with a glowing wall at the airport"
    }
   ]
  },
  {
-  "id": "japan-2021-08",
-  "name": "富良野",
-  "name_en": "",
+  "id": "furano-2021-08",
+  "name": "富良野・美瑛",
+  "name_en": "Furano / Biei",
   "country": "日本",
   "country_en": "Japan",
   "lat": 43.3493,
@@ -2238,76 +2214,76 @@
   "text_en": "",
   "photos": [
    {
-    "src": "photos/japan-2021-08-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/furano-2021-08-1.jpg",
+    "caption": "美瑛の青い池",
+    "caption_en": "The Blue Pond in Biei"
    },
    {
-    "src": "photos/japan-2021-08-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/furano-2021-08-2.jpg",
+    "caption": "白ひげの滝",
+    "caption_en": "Shirahige Falls"
    },
    {
-    "src": "photos/japan-2021-08-3.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/furano-2021-08-3.jpg",
+    "caption": "立ち枯れた木と青い池",
+    "caption_en": "Bare trees in the Blue Pond"
    },
    {
-    "src": "photos/japan-2021-08-4.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/furano-2021-08-4.jpg",
+    "caption": "赤と白の花畑",
+    "caption_en": "Rows of red and white flowers"
    },
    {
-    "src": "photos/japan-2021-08-5.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/furano-2021-08-5.jpg",
+    "caption": "ラベンダーと赤い花の畑",
+    "caption_en": "Lavender and red flowers"
    },
    {
-    "src": "photos/japan-2021-08-6.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/furano-2021-08-6.jpg",
+    "caption": "セブンスターの木",
+    "caption_en": "The Seven Stars Tree"
    },
    {
-    "src": "photos/japan-2021-08-7.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/furano-2021-08-7.jpg",
+    "caption": "丘の上の並木",
+    "caption_en": "A line of trees on the hill"
    },
    {
-    "src": "photos/japan-2021-08-8.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/furano-2021-08-8.jpg",
+    "caption": "花畑と雲のかかる山",
+    "caption_en": "Flower fields and cloud-capped mountains"
    },
    {
-    "src": "photos/japan-2021-08-9.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/furano-2021-08-9.jpg",
+    "caption": "富良野の街",
+    "caption_en": "The town of Furano"
    },
    {
-    "src": "photos/japan-2021-08-10.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/furano-2021-08-10.jpg",
+    "caption": "林の中の小道",
+    "caption_en": "A path through the woods"
    },
    {
-    "src": "photos/japan-2021-08-11.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/furano-2021-08-11.jpg",
+    "caption": "石の家",
+    "caption_en": "The stone house"
    },
    {
-    "src": "photos/japan-2021-08-12.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/furano-2021-08-12.jpg",
+    "caption": "風車と石の家",
+    "caption_en": "A windmill and the stone house"
    },
    {
-    "src": "photos/japan-2021-08-13.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/furano-2021-08-13.jpg",
+    "caption": "森の中の木の小屋",
+    "caption_en": "Wooden cabins in the woods"
    }
   ]
  },
  {
-  "id": "japan-2020-10",
+  "id": "izumo-2020-10",
   "name": "出雲",
-  "name_en": "",
+  "name_en": "Izumo",
   "country": "日本",
   "country_en": "Japan",
   "lat": 35.3997,
@@ -2317,86 +2293,86 @@
   "text_en": "",
   "photos": [
    {
-    "src": "photos/japan-2020-10-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/izumo-2020-10-1.jpg",
+    "caption": "稲佐の浜の弁天島",
+    "caption_en": "Bentenjima on Inasa Beach"
    },
    {
-    "src": "photos/japan-2020-10-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/izumo-2020-10-2.jpg",
+    "caption": "出雲大社の拝殿",
+    "caption_en": "The worship hall of Izumo Taisha"
    },
    {
-    "src": "photos/japan-2020-10-3.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/izumo-2020-10-3.jpg",
+    "caption": "出雲大社の鳥居",
+    "caption_en": "The torii of Izumo Taisha"
    },
    {
-    "src": "photos/japan-2020-10-4.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/izumo-2020-10-4.jpg",
+    "caption": "出雲大社の本殿",
+    "caption_en": "The main hall of Izumo Taisha"
    },
    {
-    "src": "photos/japan-2020-10-5.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/izumo-2020-10-5.jpg",
+    "caption": "垣根ごしの本殿",
+    "caption_en": "The main hall beyond the fence"
    },
    {
-    "src": "photos/japan-2020-10-6.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/izumo-2020-10-6.jpg",
+    "caption": "本殿を見上げるうさぎの像",
+    "caption_en": "Rabbit statues facing the main hall"
    },
    {
-    "src": "photos/japan-2020-10-7.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/izumo-2020-10-7.jpg",
+    "caption": "松並木の参道",
+    "caption_en": "The pine-lined approach"
    },
    {
-    "src": "photos/japan-2020-10-8.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/izumo-2020-10-8.jpg",
+    "caption": "参道にかかる橋",
+    "caption_en": "A bridge on the approach"
    },
    {
-    "src": "photos/japan-2020-10-9.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/izumo-2020-10-9.jpg",
+    "caption": "ムスビの御神像",
+    "caption_en": "The Musubi statue"
    },
    {
-    "src": "photos/japan-2020-10-10.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/izumo-2020-10-10.jpg",
+    "caption": "弁天島の鳥居",
+    "caption_en": "The torii on Bentenjima"
    },
    {
-    "src": "photos/japan-2020-10-11.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/izumo-2020-10-11.jpg",
+    "caption": "日御碕神社の石段",
+    "caption_en": "Steps at Hinomisaki Shrine"
    },
    {
-    "src": "photos/japan-2020-10-12.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/izumo-2020-10-12.jpg",
+    "caption": "松の間の日御碕神社",
+    "caption_en": "Hinomisaki Shrine among the pines"
    },
    {
-    "src": "photos/japan-2020-10-13.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/izumo-2020-10-13.jpg",
+    "caption": "赤い鳥居とお稲荷さん",
+    "caption_en": "Red torii and fox statues"
    },
    {
-    "src": "photos/japan-2020-10-14.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/izumo-2020-10-14.jpg",
+    "caption": "出雲日御碕灯台",
+    "caption_en": "Izumo Hinomisaki Lighthouse"
    },
    {
-    "src": "photos/japan-2020-10-15.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/izumo-2020-10-15.jpg",
+    "caption": "灯台のそばの海岸",
+    "caption_en": "The coast near the lighthouse"
    }
   ]
  },
  {
-  "id": "japan-2020-07",
+  "id": "toya-2020-07",
   "name": "札幌・洞爺湖",
-  "name_en": "",
+  "name_en": "Sapporo / Lake Toya",
   "country": "日本",
   "country_en": "Japan",
   "lat": 42.5592,
@@ -2406,81 +2382,81 @@
   "text_en": "",
   "photos": [
    {
-    "src": "photos/japan-2020-07-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/toya-2020-07-1.jpg",
+    "caption": "高台から見た洞爺湖",
+    "caption_en": "Lake Toya from above"
    },
    {
-    "src": "photos/japan-2020-07-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/toya-2020-07-2.jpg",
+    "caption": "洞爺湖八景の看板",
+    "caption_en": "The “Eight Views of Lake Toya” sign"
    },
    {
-    "src": "photos/japan-2020-07-3.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/toya-2020-07-3.jpg",
+    "caption": "湖畔の光",
+    "caption_en": "Light over the lakeshore"
    },
    {
-    "src": "photos/japan-2020-07-4.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/toya-2020-07-4.jpg",
+    "caption": "昭和新山",
+    "caption_en": "Showa-shinzan"
    },
    {
-    "src": "photos/japan-2020-07-5.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/toya-2020-07-5.jpg",
+    "caption": "有珠山の火口原展望台",
+    "caption_en": "The Usu crater observatory"
    },
    {
-    "src": "photos/japan-2020-07-6.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/toya-2020-07-6.jpg",
+    "caption": "有珠山から見た昭和新山",
+    "caption_en": "Showa-shinzan from Mt. Usu"
    },
    {
-    "src": "photos/japan-2020-07-7.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/toya-2020-07-7.jpg",
+    "caption": "有珠山から見た洞爺湖",
+    "caption_en": "Lake Toya from Mt. Usu"
    },
    {
-    "src": "photos/japan-2020-07-8.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/toya-2020-07-8.jpg",
+    "caption": "有珠山の記念の看板",
+    "caption_en": "The Mt. Usu sign"
    },
    {
-    "src": "photos/japan-2020-07-9.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/toya-2020-07-9.jpg",
+    "caption": "ポロト湖",
+    "caption_en": "Lake Poroto"
    },
    {
-    "src": "photos/japan-2020-07-10.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/toya-2020-07-10.jpg",
+    "caption": "国立アイヌ民族博物館",
+    "caption_en": "The National Ainu Museum"
    },
    {
-    "src": "photos/japan-2020-07-11.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/toya-2020-07-11.jpg",
+    "caption": "博物館の熊の展示",
+    "caption_en": "A bear exhibit in the museum"
    },
    {
-    "src": "photos/japan-2020-07-12.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/toya-2020-07-12.jpg",
+    "caption": "窓から見たポロト湖",
+    "caption_en": "Lake Poroto through the window"
    },
    {
-    "src": "photos/japan-2020-07-13.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/toya-2020-07-13.jpg",
+    "caption": "アイヌの伝統的な家、チセ",
+    "caption_en": "A cise, a traditional Ainu house"
    },
    {
-    "src": "photos/japan-2020-07-14.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/toya-2020-07-14.jpg",
+    "caption": "道ばたの花畑",
+    "caption_en": "Roadside flowers"
    }
   ]
  },
  {
-  "id": "australia-2020-03",
+  "id": "melbourne-2020-03",
   "name": "メルボルン",
-  "name_en": "",
+  "name_en": "Melbourne",
   "country": "オーストラリア",
   "country_en": "Australia",
   "lat": -37.8073,
@@ -2490,71 +2466,71 @@
   "text_en": "",
   "photos": [
    {
-    "src": "photos/australia-2020-03-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/melbourne-2020-03-1.jpg",
+    "caption": "フリンダース・ストリート駅",
+    "caption_en": "Flinders Street Station"
    },
    {
-    "src": "photos/australia-2020-03-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/melbourne-2020-03-2.jpg",
+    "caption": "ビクトリア州立図書館",
+    "caption_en": "State Library Victoria"
    },
    {
-    "src": "photos/australia-2020-03-3.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/melbourne-2020-03-3.jpg",
+    "caption": "ストリートアートの路地",
+    "caption_en": "A lane of street art"
    },
    {
-    "src": "photos/australia-2020-03-4.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/melbourne-2020-03-4.jpg",
+    "caption": "青い壁画",
+    "caption_en": "A blue mural"
    },
    {
-    "src": "photos/australia-2020-03-5.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/melbourne-2020-03-5.jpg",
+    "caption": "旧メルボルン監獄",
+    "caption_en": "Old Melbourne Gaol"
    },
    {
-    "src": "photos/australia-2020-03-6.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/melbourne-2020-03-6.jpg",
+    "caption": "監獄の独房の扉",
+    "caption_en": "A cell door in the gaol"
    },
    {
-    "src": "photos/australia-2020-03-7.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/melbourne-2020-03-7.jpg",
+    "caption": "時計塔のある建物",
+    "caption_en": "A building with a clock tower"
    },
    {
-    "src": "photos/australia-2020-03-8.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/melbourne-2020-03-8.jpg",
+    "caption": "マーベル・スタジアム",
+    "caption_en": "Marvel Stadium"
    },
    {
-    "src": "photos/australia-2020-03-9.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/melbourne-2020-03-9.jpg",
+    "caption": "ONE OK ROCK の公演を知らせる劇場の看板",
+    "caption_en": "A theatre sign for ONE OK ROCK"
    },
    {
-    "src": "photos/australia-2020-03-10.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/melbourne-2020-03-10.jpg",
+    "caption": "山と森の風景画",
+    "caption_en": "A painting of mountains and forest"
    },
    {
-    "src": "photos/australia-2020-03-11.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/melbourne-2020-03-11.jpg",
+    "caption": "焼きたてのクロワッサン",
+    "caption_en": "A croissant"
    },
    {
-    "src": "photos/australia-2020-03-12.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/melbourne-2020-03-12.jpg",
+    "caption": "アーモンドクロワッサン",
+    "caption_en": "An almond croissant"
    }
   ]
  },
  {
-  "id": "australia-2020-02",
+  "id": "sydney-2020-02",
   "name": "シドニー",
-  "name_en": "",
+  "name_en": "Sydney",
   "country": "オーストラリア",
   "country_en": "Australia",
   "lat": -33.8714,
@@ -2564,86 +2540,86 @@
   "text_en": "",
   "photos": [
    {
-    "src": "photos/australia-2020-02-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/sydney-2020-02-1.jpg",
+    "caption": "オペラハウス",
+    "caption_en": "Sydney Opera House"
    },
    {
-    "src": "photos/australia-2020-02-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/sydney-2020-02-2.jpg",
+    "caption": "夕暮れのハーバーブリッジ",
+    "caption_en": "Sydney Harbour Bridge at dusk"
    },
    {
-    "src": "photos/australia-2020-02-3.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/sydney-2020-02-3.jpg",
+    "caption": "青い夕闇のオペラハウス",
+    "caption_en": "The Opera House in the blue hour"
    },
    {
-    "src": "photos/australia-2020-02-4.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/sydney-2020-02-4.jpg",
+    "caption": "花の映像が映るオペラハウス",
+    "caption_en": "Flowers projected onto the Opera House"
    },
    {
-    "src": "photos/australia-2020-02-5.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/sydney-2020-02-5.jpg",
+    "caption": "ボンダイビーチ",
+    "caption_en": "Bondi Beach"
    },
    {
-    "src": "photos/australia-2020-02-6.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/sydney-2020-02-6.jpg",
+    "caption": "ボンダイの海とプール",
+    "caption_en": "The sea and the ocean pool at Bondi"
    },
    {
-    "src": "photos/australia-2020-02-7.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/sydney-2020-02-7.jpg",
+    "caption": "海に張り出すプール",
+    "caption_en": "The pool on the edge of the sea"
    },
    {
-    "src": "photos/australia-2020-02-8.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/sydney-2020-02-8.jpg",
+    "caption": "セント・メアリー大聖堂",
+    "caption_en": "St Mary’s Cathedral"
    },
    {
-    "src": "photos/australia-2020-02-9.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/sydney-2020-02-9.jpg",
+    "caption": "公園から見た大聖堂",
+    "caption_en": "The cathedral from the park"
    },
    {
-    "src": "photos/australia-2020-02-10.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/sydney-2020-02-10.jpg",
+    "caption": "時計塔のある通り",
+    "caption_en": "A street with a clock tower"
    },
    {
-    "src": "photos/australia-2020-02-11.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/sydney-2020-02-11.jpg",
+    "caption": "ダーリング・ハーバー",
+    "caption_en": "Darling Harbour"
    },
    {
-    "src": "photos/australia-2020-02-12.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/sydney-2020-02-12.jpg",
+    "caption": "海沿いの遊歩道",
+    "caption_en": "The harbourside walk"
    },
    {
-    "src": "photos/australia-2020-02-13.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/sydney-2020-02-13.jpg",
+    "caption": "サーキュラー・キーの夜景",
+    "caption_en": "Circular Quay at night"
    },
    {
-    "src": "photos/australia-2020-02-14.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/sydney-2020-02-14.jpg",
+    "caption": "ライトアップされた橋",
+    "caption_en": "The bridge lit up"
    },
    {
-    "src": "photos/australia-2020-02-15.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/sydney-2020-02-15.jpg",
+    "caption": "海の上から見た夜のオペラハウス",
+    "caption_en": "The Opera House at night from the water"
    }
   ]
  },
  {
-  "id": "australia-2019-11",
+  "id": "cairns-2019-11",
   "name": "ケアンズ",
-  "name_en": "",
+  "name_en": "Cairns",
   "country": "オーストラリア",
   "country_en": "Australia",
   "lat": -16.9202,
@@ -2653,21 +2629,21 @@
   "text_en": "",
   "photos": [
    {
-    "src": "photos/australia-2019-11-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/cairns-2019-11-1.jpg",
+    "caption": "夜のラグーンプール",
+    "caption_en": "The lagoon pool at night"
    },
    {
-    "src": "photos/australia-2019-11-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/cairns-2019-11-2.jpg",
+    "caption": "青く照らされた海辺",
+    "caption_en": "The shore lit in blue"
    }
   ]
  },
  {
-  "id": "taiwan-2018-10",
+  "id": "taipei-2018-10",
   "name": "台北",
-  "name_en": "",
+  "name_en": "Taipei",
   "country": "台湾",
   "country_en": "Taiwan",
   "lat": 25.0359,
@@ -2677,54 +2653,54 @@
   "text_en": "",
   "photos": [
    {
-    "src": "photos/taiwan-2018-10-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/taipei-2018-10-1.jpg",
+    "caption": "忠烈祠の衛兵交代",
+    "caption_en": "The changing of the guard at the Martyrs’ Shrine"
    },
    {
-    "src": "photos/taiwan-2018-10-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/taipei-2018-10-2.jpg",
+    "caption": "中正紀念堂",
+    "caption_en": "Chiang Kai-shek Memorial Hall"
    },
    {
-    "src": "photos/taiwan-2018-10-3.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/taipei-2018-10-3.jpg",
+    "caption": "中正紀念堂から見た夕方の広場",
+    "caption_en": "The square from the memorial hall at dusk"
    },
    {
-    "src": "photos/taiwan-2018-10-4.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/taipei-2018-10-4.jpg",
+    "caption": "蒋介石の像",
+    "caption_en": "The statue of Chiang Kai-shek"
    },
    {
-    "src": "photos/taiwan-2018-10-5.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/taipei-2018-10-5.jpg",
+    "caption": "白い大忠門",
+    "caption_en": "The white Gate of Great Loyalty"
    },
    {
-    "src": "photos/taiwan-2018-10-6.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/taipei-2018-10-6.jpg",
+    "caption": "忠烈祠の門",
+    "caption_en": "The gate of the Martyrs’ Shrine"
    },
    {
-    "src": "photos/taiwan-2018-10-7.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/taipei-2018-10-7.jpg",
+    "caption": "忠烈祠の門と旗",
+    "caption_en": "A flag at the shrine gate"
    },
    {
-    "src": "photos/taiwan-2018-10-8.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/taipei-2018-10-8.jpg",
+    "caption": "彫刻が美しいお寺",
+    "caption_en": "A temple with fine carvings"
    },
    {
-    "src": "photos/taiwan-2018-10-9.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/taipei-2018-10-9.jpg",
+    "caption": "街の向こうの台北101",
+    "caption_en": "Taipei 101 down the street"
    },
    {
-    "src": "photos/taiwan-2018-10-10.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/taipei-2018-10-10.jpg",
+    "caption": "石のブタ",
+    "caption_en": "A stone pig"
    }
   ]
  }

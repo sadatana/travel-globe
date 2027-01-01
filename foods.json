@@ -2,13 +2,13 @@
  {
   "id": "20261223-minato",
   "name": "銀座 篝",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "港区",
-  "area_en": "Minato",
+  "name_en": "Ginza Kagari",
+  "dish": "あっさりスープのラーメンと肉のせご飯",
+  "dish_en": "Clear-broth ramen and a pork rice bowl",
+  "genre": "ラーメン",
+  "genre_en": "Ramen",
+  "area": "東京・六本木",
+  "area_en": "Roppongi, Tokyo",
   "country": "日本",
   "country_en": "Japan",
   "date": "2026-12-23",
@@ -17,26 +17,26 @@
   "text": "",
   "photos": [
    {
-    "src": "photos/food-20261223-minato-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/food-20261223-minato-2.jpg",
+    "caption": "鶏と牡蠣がのった澄んだスープのラーメン",
+    "caption_en": "Clear-broth ramen with chicken and oyster"
    },
    {
-    "src": "photos/food-20261223-minato-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/food-20261223-minato-1.jpg",
+    "caption": "薄切りの肉をのせた小さなご飯",
+    "caption_en": "A small bowl of rice topped with sliced pork"
    }
   ]
  },
  {
   "id": "20261218-yokohama",
   "name": "TAKANO 中華そば",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "横浜市",
+  "name_en": "TAKANO Chuka Soba",
+  "dish": "中華そばと和え麺",
+  "dish_en": "Chuka soba and sauced noodles",
+  "genre": "ラーメン",
+  "genre_en": "Ramen",
+  "area": "横浜",
   "area_en": "Yokohama",
   "country": "日本",
   "country_en": "Japan",
@@ -46,19 +46,19 @@
   "text": "",
   "photos": [
    {
-    "src": "photos/food-20261218-yokohama-1.jpg",
-    "caption": "",
-    "caption_en": ""
-   },
-   {
     "src": "photos/food-20261218-yokohama-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "味玉とチャーシューの中華そば",
+    "caption_en": "Chuka soba with a seasoned egg and chashu"
    },
    {
     "src": "photos/food-20261218-yokohama-3.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "レモンを添えた和え麺",
+    "caption_en": "Sauced noodles with lemon"
+   },
+   {
+    "src": "photos/food-20261218-yokohama-1.jpg",
+    "caption": "お店の看板",
+    "caption_en": "The shop sign"
    }
   ]
  },
@@ -342,39 +342,39 @@
   ]
  },
  {
-  "id": "20260827-yokohama",
+  "id": "20260827-sapporo",
   "name": "麺鍾馗",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "横浜市",
-  "area_en": "Yokohama",
+  "name_en": "Men Shoki (Sapporo)",
+  "dish": "チャーシューと岩のりのラーメン",
+  "dish_en": "Ramen with chashu and seaweed",
+  "genre": "ラーメン",
+  "genre_en": "Ramen",
+  "area": "札幌",
+  "area_en": "Sapporo",
   "country": "日本",
   "country_en": "Japan",
   "date": "2026-08-27",
-  "lat": 35.4658,
-  "lng": 139.6208,
+  "lat": 43.0936,
+  "lng": 141.3489,
   "text": "",
   "photos": [
    {
-    "src": "photos/food-20260827-yokohama-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/food-20260827-sapporo-1.jpg",
+    "caption": "大きなチャーシューと刻み玉ねぎ、岩のり",
+    "caption_en": "A large slice of chashu with chopped onion and seaweed"
    }
   ]
  },
  {
   "id": "20260811-yokohama",
   "name": "中国ラーメン揚州商人 新横浜店",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "横浜市",
-  "area_en": "Yokohama",
+  "name_en": "Chugoku Ramen Yoshu Shonin (Shin-Yokohama)",
+  "dish": "ワンタン入りのラーメン",
+  "dish_en": "Ramen with wontons",
+  "genre": "ラーメン",
+  "genre_en": "Ramen",
+  "area": "横浜・新横浜",
+  "area_en": "Shin-Yokohama",
   "country": "日本",
   "country_en": "Japan",
   "date": "2026-08-11",
@@ -384,21 +384,21 @@
   "photos": [
    {
     "src": "photos/food-20260811-yokohama-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "ワンタンとひき肉がのったラーメン",
+    "caption_en": "Ramen with wontons and minced meat"
    }
   ]
  },
  {
   "id": "20260731-yokohama",
   "name": "おぼんdeごはん みなとみらい店",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "横浜市",
-  "area_en": "Yokohama",
+  "name_en": "Obon de Gohan (Minato Mirai)",
+  "dish": "小鉢が並ぶ定食",
+  "dish_en": "A set meal with many small dishes",
+  "genre": "和食",
+  "genre_en": "Japanese",
+  "area": "横浜・みなとみらい",
+  "area_en": "Minato Mirai, Yokohama",
   "country": "日本",
   "country_en": "Japan",
   "date": "2026-07-31",
@@ -408,20 +408,20 @@
   "photos": [
    {
     "src": "photos/food-20260731-yokohama-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "鮭と温泉卵、小鉢の定食",
+    "caption_en": "A set meal with salmon, a soft egg and small dishes"
    }
   ]
  },
  {
   "id": "20260719-hayama",
   "name": "TRATTORIA PIZZERIA 207 葉山本店",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "葉山町",
+  "name_en": "Trattoria Pizzeria 207 (Hayama)",
+  "dish": "窯焼きピザ",
+  "dish_en": "Wood-fired pizza",
+  "genre": "イタリアン",
+  "genre_en": "Italian",
+  "area": "葉山",
   "area_en": "Hayama",
   "country": "日本",
   "country_en": "Japan",
@@ -431,26 +431,26 @@
   "text": "",
   "photos": [
    {
-    "src": "photos/food-20260719-hayama-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/food-20260719-hayama-2.jpg",
+    "caption": "タイル張りのピザ窯",
+    "caption_en": "The tiled pizza oven"
    },
    {
-    "src": "photos/food-20260719-hayama-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/food-20260719-hayama-1.jpg",
+    "caption": "お店から見た葉山の海",
+    "caption_en": "The sea at Hayama from the restaurant"
    }
   ]
  },
  {
   "id": "20260626-yokohama",
   "name": "活 美登利",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "横浜市",
+  "name_en": "Katsu Midori",
+  "dish": "お寿司",
+  "dish_en": "Sushi",
+  "genre": "寿司",
+  "genre_en": "Sushi",
+  "area": "横浜",
   "area_en": "Yokohama",
   "country": "日本",
   "country_en": "Japan",
@@ -461,21 +461,21 @@
   "photos": [
    {
     "src": "photos/food-20260626-yokohama-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "金色のお皿に並ぶにぎり",
+    "caption_en": "Nigiri on golden plates"
    }
   ]
  },
  {
   "id": "20260621-yokohama",
   "name": "焼肉料理屋 わんこ",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "横浜市",
-  "area_en": "Yokohama",
+  "name_en": "Yakiniku Wanko",
+  "dish": "すいかがのった冷麺",
+  "dish_en": "Cold noodles with watermelon",
+  "genre": "焼肉",
+  "genre_en": "Yakiniku",
+  "area": "横浜・白楽",
+  "area_en": "Hakuraku, Yokohama",
   "country": "日本",
   "country_en": "Japan",
   "date": "2026-06-21",
@@ -485,21 +485,21 @@
   "photos": [
    {
     "src": "photos/food-20260621-yokohama-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "すいかとさくらんぼがのった冷麺",
+    "caption_en": "Cold noodles topped with watermelon and a cherry"
    }
   ]
  },
  {
   "id": "20260612-yokohama",
   "name": "Shake Shack みなとみらい店",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "横浜市",
-  "area_en": "Yokohama",
+  "name_en": "Shake Shack (Minato Mirai)",
+  "dish": "ハンバーガーとチーズポテト",
+  "dish_en": "Burgers and cheese fries",
+  "genre": "ハンバーガー",
+  "genre_en": "Burgers",
+  "area": "横浜・みなとみらい",
+  "area_en": "Minato Mirai, Yokohama",
   "country": "日本",
   "country_en": "Japan",
   "date": "2026-06-12",
@@ -509,8 +509,8 @@
   "photos": [
    {
     "src": "photos/food-20260612-yokohama-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "ハンバーガーとチーズのかかったポテト",
+    "caption_en": "Burgers and crinkle fries with cheese"
    }
   ]
  },
@@ -643,13 +643,13 @@
  {
   "id": "20260420-yokohama",
   "name": "おぼんdeごはん みなとみらい店",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "横浜市",
-  "area_en": "Yokohama",
+  "name_en": "Obon de Gohan (Minato Mirai)",
+  "dish": "小鉢が並ぶ定食",
+  "dish_en": "A set meal with many small dishes",
+  "genre": "和食",
+  "genre_en": "Japanese",
+  "area": "横浜・みなとみらい",
+  "area_en": "Minato Mirai, Yokohama",
   "country": "日本",
   "country_en": "Japan",
   "date": "2026-04-20",
@@ -659,8 +659,8 @@
   "photos": [
    {
     "src": "photos/food-20260420-yokohama-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "しらすやお味噌汁が並ぶ定食",
+    "caption_en": "A set meal with whitebait and miso soup"
    }
   ]
  },
@@ -696,13 +696,13 @@
  {
   "id": "20260322-shibuya",
   "name": "ブルーボトルコーヒー",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "渋谷区",
-  "area_en": "Shibuya",
+  "name_en": "Blue Bottle Coffee",
+  "dish": "抹茶のドリンク",
+  "dish_en": "A matcha drink",
+  "genre": "カフェ",
+  "genre_en": "Cafe",
+  "area": "東京・渋谷",
+  "area_en": "Shibuya, Tokyo",
   "country": "日本",
   "country_en": "Japan",
   "date": "2026-03-22",
@@ -711,26 +711,26 @@
   "text": "",
   "photos": [
    {
-    "src": "photos/food-20260322-shibuya-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/food-20260322-shibuya-2.jpg",
+    "caption": "抹茶をふった緑の一杯",
+    "caption_en": "A green drink dusted with matcha"
    },
    {
-    "src": "photos/food-20260322-shibuya-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/food-20260322-shibuya-1.jpg",
+    "caption": "青いボトルの看板とお店",
+    "caption_en": "The shop and its blue bottle sign"
    }
   ]
  },
  {
   "id": "20260305-yokohama",
   "name": "龍王",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "横浜市",
+  "name_en": "Ryuo",
+  "dish": "ラーメンとマヨネーズのかかった丼",
+  "dish_en": "Ramen and a rice bowl with mayonnaise",
+  "genre": "ラーメン",
+  "genre_en": "Ramen",
+  "area": "横浜",
   "area_en": "Yokohama",
   "country": "日本",
   "country_en": "Japan",
@@ -741,21 +741,21 @@
   "photos": [
    {
     "src": "photos/food-20260305-yokohama-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "醤油ラーメンと丼のセット",
+    "caption_en": "Soy sauce ramen with a rice bowl"
    }
   ]
  },
  {
   "id": "20260301-machida",
   "name": "ど・みそ 町田店",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "町田市",
-  "area_en": "Machida",
+  "name_en": "Do Miso (Machida)",
+  "dish": "辛い味噌ラーメン",
+  "dish_en": "Spicy miso ramen",
+  "genre": "ラーメン",
+  "genre_en": "Ramen",
+  "area": "東京・町田",
+  "area_en": "Machida, Tokyo",
   "country": "日本",
   "country_en": "Japan",
   "date": "2026-03-01",
@@ -765,21 +765,21 @@
   "photos": [
    {
     "src": "photos/food-20260301-machida-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "もやしと糸唐辛子がのった味噌ラーメン",
+    "caption_en": "Miso ramen with bean sprouts and chilli threads"
    }
   ]
  },
  {
   "id": "20260223-meguro",
   "name": "MIKIYA'S",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "目黒区",
-  "area_en": "Meguro",
+  "name_en": "MIKIYA'S",
+  "dish": "きのこのパスタ",
+  "dish_en": "Mushroom pasta",
+  "genre": "パスタ",
+  "genre_en": "Pasta",
+  "area": "東京・自由が丘",
+  "area_en": "Jiyugaoka, Tokyo",
   "country": "日本",
   "country_en": "Japan",
   "date": "2026-02-23",
@@ -789,20 +789,20 @@
   "photos": [
    {
     "src": "photos/food-20260223-meguro-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "きのこのクリームパスタ",
+    "caption_en": "Creamy pasta with mushrooms"
    }
   ]
  },
  {
   "id": "20260220-yokohama",
   "name": "活 美登利",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "横浜市",
+  "name_en": "Katsu Midori",
+  "dish": "お寿司",
+  "dish_en": "Sushi",
+  "genre": "寿司",
+  "genre_en": "Sushi",
+  "area": "横浜",
   "area_en": "Yokohama",
   "country": "日本",
   "country_en": "Japan",
@@ -813,21 +813,21 @@
   "photos": [
    {
     "src": "photos/food-20260220-yokohama-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "まぐろや貝のにぎり",
+    "caption_en": "Tuna and shellfish nigiri"
    }
   ]
  },
  {
   "id": "20260128-yokohama",
   "name": "ラーメン 末廣家",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "横浜市",
-  "area_en": "Yokohama",
+  "name_en": "Ramen Suehiroya",
+  "dish": "家系ラーメンとチャーシュー丼",
+  "dish_en": "Iekei ramen and a chashu rice bowl",
+  "genre": "ラーメン",
+  "genre_en": "Ramen",
+  "area": "横浜・白楽",
+  "area_en": "Hakuraku, Yokohama",
   "country": "日本",
   "country_en": "Japan",
   "date": "2026-01-28",
@@ -836,27 +836,27 @@
   "text": "",
   "photos": [
    {
-    "src": "photos/food-20260128-yokohama-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/food-20260128-yokohama-2.jpg",
+    "caption": "ほうれん草とチャーシューの家系ラーメン",
+    "caption_en": "Iekei ramen with spinach and chashu"
    },
    {
-    "src": "photos/food-20260128-yokohama-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "src": "photos/food-20260128-yokohama-1.jpg",
+    "caption": "マヨネーズのかかったチャーシュー丼",
+    "caption_en": "A chashu rice bowl with mayonnaise"
    }
   ]
  },
  {
   "id": "20260125-bunkyo",
   "name": "MENSHO TOKYO",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "文京区",
-  "area_en": "Bunkyō",
+  "name_en": "MENSHO TOKYO (Korakuen)",
+  "dish": "肉がたっぷりのラーメン",
+  "dish_en": "Ramen piled with meat",
+  "genre": "ラーメン",
+  "genre_en": "Ramen",
+  "area": "東京・後楽園",
+  "area_en": "Korakuen, Tokyo",
   "country": "日本",
   "country_en": "Japan",
   "date": "2026-01-25",
@@ -866,20 +866,20 @@
   "photos": [
    {
     "src": "photos/food-20260125-bunkyo-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "ピンク色のお肉とチャーシュー、味玉のラーメン",
+    "caption_en": "Ramen with rosy sliced meat, chashu and a seasoned egg"
    }
   ]
  },
  {
   "id": "20260110-yokohama",
   "name": "蒙古タンメン中本",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "横浜市",
+  "name_en": "Moko Tanmen Nakamoto",
+  "dish": "蒙古タンメン",
+  "dish_en": "Moko tanmen (spicy tofu ramen)",
+  "genre": "ラーメン",
+  "genre_en": "Ramen",
+  "area": "横浜",
   "area_en": "Yokohama",
   "country": "日本",
   "country_en": "Japan",
@@ -890,20 +890,20 @@
   "photos": [
    {
     "src": "photos/food-20260110-yokohama-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "麻婆豆腐がのったラーメンとご飯",
+    "caption_en": "Ramen topped with mapo tofu, with rice"
    }
   ]
  },
  {
   "id": "20251211-yokohama",
   "name": "一蘭",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "横浜市",
+  "name_en": "Ichiran",
+  "dish": "とんこつラーメン",
+  "dish_en": "Tonkotsu ramen",
+  "genre": "ラーメン",
+  "genre_en": "Ramen",
+  "area": "横浜",
   "area_en": "Yokohama",
   "country": "日本",
   "country_en": "Japan",
@@ -914,20 +914,20 @@
   "photos": [
    {
     "src": "photos/food-20251211-yokohama-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "赤いたれのとんこつラーメン",
+    "caption_en": "Tonkotsu ramen with red sauce"
    }
   ]
  },
  {
   "id": "20251121-yokohama",
   "name": "蒙古タンメン中本",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "横浜市",
+  "name_en": "Moko Tanmen Nakamoto",
+  "dish": "辛いラーメンとご飯",
+  "dish_en": "Spicy ramen with rice",
+  "genre": "ラーメン",
+  "genre_en": "Ramen",
+  "area": "横浜",
   "area_en": "Yokohama",
   "country": "日本",
   "country_en": "Japan",
@@ -938,20 +938,20 @@
   "photos": [
    {
     "src": "photos/food-20251121-yokohama-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "ゆで卵とねぎがのった真っ赤なラーメン",
+    "caption_en": "Fiery red ramen with egg and leek"
    }
   ]
  },
  {
   "id": "20251119-yokohama",
   "name": "活 美登利",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "横浜市",
+  "name_en": "Katsu Midori",
+  "dish": "まぐろのお寿司",
+  "dish_en": "Tuna sushi",
+  "genre": "寿司",
+  "genre_en": "Sushi",
+  "area": "横浜",
   "area_en": "Yokohama",
   "country": "日本",
   "country_en": "Japan",
@@ -962,21 +962,21 @@
   "photos": [
    {
     "src": "photos/food-20251119-yokohama-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "大きなまぐろのにぎり",
+    "caption_en": "Generous slices of tuna nigiri"
    }
   ]
  },
  {
   "id": "20251105-kyoto",
   "name": "kako to ima",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "京都市",
-  "area_en": "Kyoto",
+  "name_en": "kako to ima",
+  "dish": "ワッフルとソーセージのプレート",
+  "dish_en": "A waffle and sausage plate",
+  "genre": "カフェ",
+  "genre_en": "Cafe",
+  "area": "京都・嵐山",
+  "area_en": "Arashiyama, Kyoto",
   "country": "日本",
   "country_en": "Japan",
   "date": "2025-11-05",
@@ -986,26 +986,26 @@
   "photos": [
    {
     "src": "photos/food-20251105-kyoto-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "ワッフル、目玉焼き、アボカドのプレート",
+    "caption_en": "Waffles, a fried egg and avocado"
    },
    {
     "src": "photos/food-20251105-kyoto-2.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "赤いのれんの入り口",
+    "caption_en": "The entrance with its red noren"
    }
   ]
  },
  {
   "id": "20251027-osaka",
   "name": "なにわ麺次郎 雅",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "大阪市",
-  "area_en": "Osaka",
+  "name_en": "Naniwa Menjiro Miyabi",
+  "dish": "醤油ラーメンと牛肉のご飯",
+  "dish_en": "Soy sauce ramen and a beef rice bowl",
+  "genre": "ラーメン",
+  "genre_en": "Ramen",
+  "area": "大阪・梅田",
+  "area_en": "Umeda, Osaka",
   "country": "日本",
   "country_en": "Japan",
   "date": "2025-10-27",
@@ -1015,21 +1015,21 @@
   "photos": [
    {
     "src": "photos/food-20251027-osaka-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "2種類のチャーシューのラーメンと肉ご飯",
+    "caption_en": "Ramen with two kinds of chashu and a meat rice bowl"
    }
   ]
  },
  {
   "id": "20251021-meguro",
   "name": "Ramen Jazzy Beats",
-  "name_en": "",
-  "dish": "",
-  "dish_en": "",
-  "genre": "",
-  "genre_en": "",
-  "area": "目黒区",
-  "area_en": "Meguro",
+  "name_en": "Ramen Jazzy Beats",
+  "dish": "白いスープのラーメン",
+  "dish_en": "Creamy white-broth ramen",
+  "genre": "ラーメン",
+  "genre_en": "Ramen",
+  "area": "東京・中目黒",
+  "area_en": "Nakameguro, Tokyo",
   "country": "日本",
   "country_en": "Japan",
   "date": "2025-10-21",
@@ -1039,8 +1039,8 @@
   "photos": [
    {
     "src": "photos/food-20251021-meguro-1.jpg",
-    "caption": "",
-    "caption_en": ""
+    "caption": "ワンタンと味玉、大きなチャーシューのラーメン",
+    "caption_en": "Ramen with wontons, a seasoned egg and a large slice of chashu"
    }
   ]
  }

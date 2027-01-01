@@ -1,5 +1,68 @@
 [
  {
+  "id": "20261223-minato",
+  "name": "銀座 篝",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "港区",
+  "area_en": "Minato",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-12-23",
+  "lat": 35.6616,
+  "lng": 139.7295,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20261223-minato-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20261223-minato-2.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20261218-yokohama",
+  "name": "TAKANO 中華そば",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-12-18",
+  "lat": 35.4914,
+  "lng": 139.6459,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20261218-yokohama-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20261218-yokohama-2.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20261218-yokohama-3.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
   "id": "20261210-kokumaro-futakotamagawa",
   "name": "博多濃麻呂 二子玉川店",
   "name_en": "Hakata Kokumaro (Futako-Tamagawa)",
@@ -279,6 +342,179 @@
   ]
  },
  {
+  "id": "20260827-yokohama",
+  "name": "麺鍾馗",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-08-27",
+  "lat": 35.4658,
+  "lng": 139.6208,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260827-yokohama-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20260811-yokohama",
+  "name": "中国ラーメン揚州商人 新横浜店",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-08-11",
+  "lat": 35.5101,
+  "lng": 139.6171,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260811-yokohama-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20260731-yokohama",
+  "name": "おぼんdeごはん みなとみらい店",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-07-31",
+  "lat": 35.4575,
+  "lng": 139.6313,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260731-yokohama-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20260719-hayama",
+  "name": "TRATTORIA PIZZERIA 207 葉山本店",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "葉山町",
+  "area_en": "Hayama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-07-19",
+  "lat": 35.2665,
+  "lng": 139.5715,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260719-hayama-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20260719-hayama-2.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20260626-yokohama",
+  "name": "活 美登利",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-06-26",
+  "lat": 35.4642,
+  "lng": 139.6247,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260626-yokohama-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20260621-yokohama",
+  "name": "焼肉料理屋 わんこ",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-06-21",
+  "lat": 35.4895,
+  "lng": 139.6276,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260621-yokohama-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20260612-yokohama",
+  "name": "Shake Shack みなとみらい店",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-06-12",
+  "lat": 35.4559,
+  "lng": 139.6326,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260612-yokohama-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
   "id": "20260515-yokohama",
   "name": "家系総本山 吉村家",
   "name_en": "Yoshimuraya",
@@ -405,6 +641,30 @@
   ]
  },
  {
+  "id": "20260420-yokohama",
+  "name": "おぼんdeごはん みなとみらい店",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-04-20",
+  "lat": 35.4574,
+  "lng": 139.6313,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260420-yokohama-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
   "id": "20260419-shibuya",
   "name": "ゴールドラッシュ 渋谷店",
   "name_en": "Gold Rush (Shibuya)",
@@ -430,6 +690,357 @@
     "src": "photos/food-20260419-shibuya-2.jpg",
     "caption": "鉄板のハンバーグ",
     "caption_en": "Hamburg steaks on a sizzling plate"
+   }
+  ]
+ },
+ {
+  "id": "20260322-shibuya",
+  "name": "ブルーボトルコーヒー",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "渋谷区",
+  "area_en": "Shibuya",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-03-22",
+  "lat": 35.6661,
+  "lng": 139.7047,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260322-shibuya-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20260322-shibuya-2.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20260305-yokohama",
+  "name": "龍王",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-03-05",
+  "lat": 35.464,
+  "lng": 139.6201,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260305-yokohama-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20260301-machida",
+  "name": "ど・みそ 町田店",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "町田市",
+  "area_en": "Machida",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-03-01",
+  "lat": 35.5404,
+  "lng": 139.4493,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260301-machida-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20260223-meguro",
+  "name": "MIKIYA'S",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "目黒区",
+  "area_en": "Meguro",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-02-23",
+  "lat": 35.6093,
+  "lng": 139.6692,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260223-meguro-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20260220-yokohama",
+  "name": "活 美登利",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-02-20",
+  "lat": 35.4641,
+  "lng": 139.6247,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260220-yokohama-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20260128-yokohama",
+  "name": "ラーメン 末廣家",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-01-28",
+  "lat": 35.488,
+  "lng": 139.6247,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260128-yokohama-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20260128-yokohama-2.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20260125-bunkyo",
+  "name": "MENSHO TOKYO",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "文京区",
+  "area_en": "Bunkyō",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-01-25",
+  "lat": 35.7083,
+  "lng": 139.7515,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260125-bunkyo-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20260110-yokohama",
+  "name": "蒙古タンメン中本",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2026-01-10",
+  "lat": 35.4654,
+  "lng": 139.6194,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20260110-yokohama-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20251211-yokohama",
+  "name": "一蘭",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2025-12-11",
+  "lat": 35.4645,
+  "lng": 139.6187,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20251211-yokohama-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20251121-yokohama",
+  "name": "蒙古タンメン中本",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2025-11-21",
+  "lat": 35.4654,
+  "lng": 139.6194,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20251121-yokohama-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20251119-yokohama",
+  "name": "活 美登利",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "横浜市",
+  "area_en": "Yokohama",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2025-11-19",
+  "lat": 35.4642,
+  "lng": 139.6246,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20251119-yokohama-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20251105-kyoto",
+  "name": "kako to ima",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "京都市",
+  "area_en": "Kyoto",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2025-11-05",
+  "lat": 35.0183,
+  "lng": 135.6782,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20251105-kyoto-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   },
+   {
+    "src": "photos/food-20251105-kyoto-2.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20251027-osaka",
+  "name": "なにわ麺次郎 雅",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "大阪市",
+  "area_en": "Osaka",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2025-10-27",
+  "lat": 34.7029,
+  "lng": 135.4932,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20251027-osaka-1.jpg",
+    "caption": "",
+    "caption_en": ""
+   }
+  ]
+ },
+ {
+  "id": "20251021-meguro",
+  "name": "Ramen Jazzy Beats",
+  "name_en": "",
+  "dish": "",
+  "dish_en": "",
+  "genre": "",
+  "genre_en": "",
+  "area": "目黒区",
+  "area_en": "Meguro",
+  "country": "日本",
+  "country_en": "Japan",
+  "date": "2025-10-21",
+  "lat": 35.6429,
+  "lng": 139.6972,
+  "text": "",
+  "photos": [
+   {
+    "src": "photos/food-20251021-meguro-1.jpg",
+    "caption": "",
+    "caption_en": ""
    }
   ]
  }
